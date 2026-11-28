@@ -1,0 +1,126 @@
+{
+  "id": "20261129-1200",
+  "created_at": "2026-11-29T08:02:50.944177+09:00",
+  "publish_at": "2026-11-29T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "가전 보증서·영수증 정리법",
+  "kind": "살림 꿀팁",
+  "angle": "12월 3일 소비자의 날을 앞두고 보증서와 구매 내역 정리 기사가 나와, 연말에 가전 영수증과 AS 자료를 한 번에 챙기도록 이었어요",
+  "title": [
+    "가전 AS 걱정 줄이는",
+    "보증서 정리법 6"
+  ],
+  "highlight": "AS 걱정",
+  "subtitle": "영수증, 어디 뒀는지 기억나세요?",
+  "scene": "Bright Korean home kitchen in morning window sunlight, light wood countertop, a white rice cooker as the main appliance on the counter, a small paper envelope and a smartphone nearby, simple clean counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a white rice cooker with big expressive eyes, worried face and tiny arms, holding a crumpled paper receipt, standing on a light wood kitchen counter, realistic warm morning window light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "영수증 사진 찍기",
+      "lines": [
+        "영수증은 받자마자 사진 1장 찍어요",
+        "종이 글씨는 시간 지나면 흐려져요"
+      ],
+      "note": "감열지는 열 닿으면 번져요",
+      "image_prompt": "A hand holding a smartphone taking a photo of a paper receipt laid flat on the counter next to the rice cooker"
+    },
+    {
+      "title": "모델명 라벨 찍기",
+      "lines": [
+        "뒷면 모델명 라벨도 사진 1장 남겨요",
+        "AS 접수 때 모델명 바로 말해요"
+      ],
+      "note": "",
+      "image_prompt": "A hand tilting the rice cooker to photograph the model label on its underside with a smartphone"
+    },
+    {
+      "title": "보증서 한 봉투에",
+      "lines": [
+        "보증서는 봉투 1개에 모아 두세요",
+        "서랍 하나만 열면 다 찾아져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand sliding several warranty paper booklets into a plain kraft envelope on the counter"
+    },
+    {
+      "title": "가전 앨범 만들기",
+      "lines": [
+        "휴대폰에 '가전' 앨범 하나 만드세요",
+        "사진 3장이 한곳에 모여 편해요"
+      ],
+      "note": "",
+      "image_prompt": "A smartphone leaning on the counter showing a blank photo album grid, a finger tapping the screen"
+    },
+    {
+      "title": "보증 만료일 적기",
+      "lines": [
+        "구매일과 보증 1년 만료일 적어요",
+        "만료 전에 이상 점검하기 좋아요"
+      ],
+      "note": "보증기간은 제품마다 달라요",
+      "image_prompt": "A hand writing a date on a small sticky note placed beside the rice cooker, pen in hand"
+    },
+    {
+      "title": "설명서 폰에 저장",
+      "lines": [
+        "설명서는 PDF로 받아 폰에 저장",
+        "종이 설명서 잃어도 걱정 없어요"
+      ],
+      "note": "",
+      "image_prompt": "A hand holding a smartphone displaying a document page next to a thin paper manual on the counter"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 버리지 마세요",
+    "lines": [
+      "보증기간 안에는 박스 속 보증서 버리기 ✗",
+      "영수증을 지갑에 구겨 넣기 ✗",
+      "열 닿는 곳에 영수증 두기 ✗"
+    ],
+    "image_prompt": "A crumpled receipt and torn warranty paper beside an empty cardboard box and a trash bin on the same kitchen counter, no people"
+  },
+  "save_line": "가전 새로 산 친구한테 보내주세요",
+  "caption": "가전 보증서 정리법, 영수증 사진 1장부터 시작했어요 📸\n영수증·모델명 라벨·보증서, 사진 3장만 남겨도 AS 때 훨씬 편해요.\n휴대폰에 '가전' 앨범을 만들고 구매일과 보증 만료일을 적어 두세요.\n보증기간은 제품마다 다르니 꼭 확인하세요.\n저장해두고 가전 새로 살 때 꺼내보세요. 가전 새로 산 가족·친구에게 보내주세요.\n여러분은 영수증 어디에 보관하세요?",
+  "hook": "고장 나면 왜 영수증부터 찾아요?",
+  "hashtags": [
+    "#가전보증서",
+    "#영수증정리",
+    "#살림꿀팁",
+    "#가전꿀팁",
+    "#AS꿀팁"
+  ],
+  "photo_query": "kitchen receipt warranty",
+  "stake": {
+    "title": "영수증 없으면 곤란해요",
+    "lines": [
+      "영수증 글씨는 열과 빛에 흐려져요",
+      "고장 날 때 증빙이 없으면 곤란해요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "고장 나면 왜 영수증부터 찾아요?",
+      "score": 88
+    },
+    {
+      "formula": 19,
+      "text": "12월 3일 전에 영수증 사진",
+      "score": 76
+    },
+    {
+      "formula": 7,
+      "text": "가전 영수증 이렇게 두면 손해",
+      "score": 72
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 영수증 걱정 끝",
+  "image_note": "8장 모두 사진 준비 실패",
+  "message": {
+    "message_id": 1141,
+    "has_photo": false
+  }
+}
