@@ -2,7 +2,7 @@
   "id": "20261129-0700",
   "created_at": "2026-11-28T21:01:27.671409+09:00",
   "publish_at": "2026-11-29T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "전기밥솥 관리법",
@@ -114,5 +114,9 @@
   "message": {
     "message_id": 1125,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18037861451673436",
+  "permalink": "https://www.instagram.com/reel/DgTR9HrhOtY/",
+  "published_at": "2026-11-29T07:02:29.022333+09:00",
+  "story_id": "18120670061109580"
 }
