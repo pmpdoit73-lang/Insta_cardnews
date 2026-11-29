@@ -2,7 +2,7 @@
   "id": "20261129-1200",
   "created_at": "2026-11-29T08:02:50.944177+09:00",
   "publish_at": "2026-11-29T12:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "skill",
   "issue": "가전 보증서·영수증 정리법",
@@ -122,5 +122,9 @@
   "message": {
     "message_id": 1141,
     "has_photo": false
-  }
+  },
+  "instagram_id": "17965910511250727",
+  "permalink": "https://www.instagram.com/reel/DgT0S3AxT6a/",
+  "published_at": "2026-11-29T12:02:14.777697+09:00",
+  "story_id": "18127762366899741"
 }
