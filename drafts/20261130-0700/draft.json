@@ -1,0 +1,109 @@
+{
+  "id": "20261130-0700",
+  "created_at": "2026-11-29T21:01:25.826255+09:00",
+  "publish_at": "2026-11-30T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "에어프라이어 겨울 간식 활용법",
+  "kind": "가전 꿀팁",
+  "angle": "기사에서 귤을 에어프라이어에 넣는 요령이 화제였고, 11월 말 귤·고구마·밤이 제철이라 겨울 간식 만들기에 딱 맞음",
+  "title": [
+    "겨울 간식 뚝딱 만드는",
+    "에어프라이어 활용법 7"
+  ],
+  "highlight": "겨울 간식",
+  "subtitle": "귤은 그냥 까먹기만 하셨죠?",
+  "scene": "A bright Korean home kitchen in morning winter sunlight from a window, a compact white air fryer with its basket slightly open on a light wooden countertop, a small ceramic plate and a wooden cutting board nearby, simple clean lower third of the counter, warm cozy tone",
+  "cover_image_prompt": "A white air fryer on a light wooden countertop in a sunny Korean kitchen, beside it a bowl of fresh tangerines, chestnuts and a sweet potato, warm morning window light, bright and cozy, no text",
+  "tips": [
+    {
+      "title": "따뜻한 귤 구이",
+      "lines": [
+        "껍질째 180도 5분 돌려 보세요",
+        "따뜻해져 새콤달콤함이 진해져요"
+      ],
+      "note": "터질 수 있어 꺼낼 때 조심하세요",
+      "image_prompt": "Several whole tangerines in the open air fryer basket, a hand holding one warm tangerine, steam rising gently"
+    },
+    {
+      "title": "군고구마",
+      "lines": [
+        "중간 크기를 180도 30분 구워요",
+        "중간에 한 번 뒤집으면 고르게 익어요"
+      ],
+      "note": "크기에 따라 시간을 조절하세요",
+      "image_prompt": "Roasted sweet potatoes in the air fryer basket, one split open showing golden flesh, a hand with tongs"
+    },
+    {
+      "title": "군밤 만들기",
+      "lines": [
+        "칼집 낸 밤을 180도 10분 구워요",
+        "터지지 않고 속까지 포슬포슬해요"
+      ],
+      "note": "칼집을 꼭 내야 터지지 않아요",
+      "image_prompt": "Chestnuts with knife cuts roasted in the air fryer basket, a few peeled chestnuts on a small plate"
+    },
+    {
+      "title": "가래떡 구이",
+      "lines": [
+        "가래떡을 180도 8분 구워 보세요",
+        "겉은 바삭하고 속은 쫀득해져요"
+      ],
+      "note": "",
+      "image_prompt": "Golden grilled rice cakes in the air fryer basket, a small bowl of honey beside it, a hand dipping one"
+    },
+    {
+      "title": "냉동 만두 바삭",
+      "lines": [
+        "기름 없이 180도 10분 돌려요",
+        "팬보다 기름이 덜 들고 바삭해요"
+      ],
+      "note": "",
+      "image_prompt": "Crispy golden dumplings in the air fryer basket, a small dipping sauce dish on the counter"
+    },
+    {
+      "title": "마시멜로 구이",
+      "lines": [
+        "식빵 위에 올려 160도 2분 구워요",
+        "겉만 살짝 녹아 달콤한 간식이 돼요"
+      ],
+      "note": "금방 타니 계속 지켜보세요",
+      "image_prompt": "Toasted marshmallows on a slice of bread in the air fryer basket, a hand holding a small plate"
+    },
+    {
+      "title": "식은 밥 누룽지",
+      "lines": [
+        "얇게 편 밥을 180도 10분 구워요",
+        "따로 불 없이 바삭한 누룽지가 돼요"
+      ],
+      "note": "종이호일은 바스켓에 고정하세요",
+      "image_prompt": "Thin crispy rice crust pieces in the air fryer basket with a bowl of cooked rice beside it"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "빈 채로 예열 후 방치하지 마세요",
+      "종이호일만 깔고 돌리지 마세요",
+      "기름 많은 음식은 닦고 쓰세요"
+    ],
+    "image_prompt": "An air fryer on the same counter with a loose piece of parchment paper, a bottle of oil and a dish towel placed nearby, no people"
+  },
+  "save_line": "저장해두고 겨울 간식 만들 때 꺼내보세요",
+  "caption": "에어프라이어로 고구마만 구워 먹었는데 귤도 되더라고요 😅\n귤은 180도 5분이면 따뜻하고 달콤해져요.\n군고구마는 30분, 군밤은 10분이면 충분해요.\n가래떡과 식은 밥도 바삭하게 변신해요.\n저장해두고 겨울 간식 만들 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 겨울 에어프라이어로 뭐 해 드세요?",
+  "hook": "귤을 에어프라이어에? 몰랐다면 손해",
+  "hashtags": [
+    "#에어프라이어",
+    "#에어프라이어간식",
+    "#가전꿀팁",
+    "#겨울간식",
+    "#살림꿀팁"
+  ],
+  "photo_query": "air fryer tangerine",
+  "image_note": "9장 모두 사진 준비 실패",
+  "message": {
+    "message_id": 1156,
+    "has_photo": false
+  }
+}
