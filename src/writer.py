@@ -9,6 +9,7 @@
   캡션 첫 125자에 키워드+숫자, 훅 공식 26개로 첫 화면 문구 3개 → 점수 최고, 마지막 화면 문구(loop_line)
 """
 
+import base64
 import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -238,6 +239,67 @@ def _external_text(external):
              for x in external[-6:]]
     return ("\n\n## 벤치마킹: gil이 고른 인기 카드뉴스의 형식 (가장 중요)\n" + "\n".join(parts)
             + "\n형식만 따라 하고 내용·문장은 절대 베끼지 마.")
+
+
+# ---------- 사진 검수 (2026-11-29: 제미나이 한도 초과로 Pexels 사진을 쓸 때 카드와 맞는 사진만 넣기) ----------
+
+PHOTO_CHECK_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "seen": {"type": "string", "description": "사진에 보이는 것을 한국어로 짧게 (예: 식탁 위 에어프라이어 바스켓)"},
+        "match": {"type": "boolean",
+                  "description": "이 카드의 배경으로 그대로 써도 되면 true. 주인공 물건·상황이 다르거나 카드와 상관없으면 false"},
+        "problem": {"type": "string", "enum": ["없음", "불일치", "워터마크", "글자", "깨진 사진"],
+                    "description": "가장 큰 문제 하나. 문제가 없으면 '없음'"},
+        "reason": {"type": "string", "description": "그렇게 판단한 이유 한 줄 (한국어)"},
+    },
+    "required": ["seen", "match", "problem", "reason"],
+    "additionalProperties": False,
+}
+
+
+def check_photo(image_bytes, title="", lines=(), topic="", intent=""):
+    """카드에 얹을 사진이 그 카드 내용과 어울리는지 Claude가 눈으로 검수한다.
+
+    결과: {seen, match, problem, reason}. 검수 자체가 안 되면 예외를 그대로 올린다(부르는 쪽이 '검수 없이 진행'으로 처리).
+    title·lines·topic: 그 카드의 주제·제목·본문. intent: 원래 그리려던 장면(영어 image_prompt, 참고용).
+    """
+    head = image_bytes[:12]
+    media = ("image/png" if head[:4] == b"\x89PNG" else "image/webp" if head[8:12] == b"WEBP"
+             else "image/gif" if head[:3] == b"GIF" else "image/jpeg")
+    card = []
+    if topic:
+        card.append(f"주제: {topic}")
+    if title:
+        card.append(f"제목: {title}")
+    if lines:
+        card.append("본문:\n" + "\n".join(f"- {ln}" for ln in lines))
+    client = anthropic.Anthropic()
+    extra = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"} if MODEL != LIGHT_MODEL else {}
+    response = client.beta.messages.create(
+        model=MODEL,
+        max_tokens=2000,
+        messages=[{"role": "user", "content": [
+            {"type": "image", "source": {"type": "base64", "media_type": media,
+                                         "data": base64.b64encode(image_bytes).decode()}},
+            {"type": "text", "text": (
+                "이 사진은 인스타그램 카드뉴스 한 장의 배경으로 쓸 무료 사진(Pexels)이야. "
+                "이 카드에 올렸을 때 이상하지 않은지 깐깐하게 검수해 줘.\n"
+                "카드 내용:\n" + "\n".join(card) + "\n\n"
+                + (f"원래 그리려던 장면(영어 설명, 참고만): {intent}\n\n" if intent else "")
+                + "규칙: 사진의 주인공(물건·상황)이 카드 내용과 맞아야 match=true. "
+                "비슷하지만 다른 물건이거나(예: 에어프라이어 카드에 전기오븐, 밥솥 카드에 냄비) "
+                "카드와 상관없는 장면이면 false. 물건이 아주 작거나 잘려서 무엇인지 알아보기 어려워도 false. "
+                "워터마크·로고·읽히는 글자가 크게 있으면 problem은 '워터마크'(글자가 문제면 '글자'), "
+                "깨지거나 잘린 사진이면 '깨진 사진'. 분위기·구도·색감·화질은 따지지 마 "
+                "(카드 글씨는 우리가 위에 얹어).")},
+        ]}],
+        output_config={"effort": "low", "format": {"type": "json_schema", "schema": PHOTO_CHECK_SCHEMA}},
+        **extra,
+    )
+    if response.stop_reason == "refusal":
+        raise RuntimeError("Claude가 사진 검수를 거절했어요.")
+    return json.loads(next(b.text for b in response.content if b.type == "text"))
 
 
 # ---------- 인포그래픽형 (한 장짜리 총정리표, 2026-10-30 gil 요청) ----------

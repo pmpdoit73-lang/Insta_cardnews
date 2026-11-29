@@ -3,6 +3,9 @@
 
 표지 사진을 먼저 만들고, 나머지 카드는 그 사진을 참고 이미지로 넣어 같은 세트장(같은 가전·조리대·햇살)으로 맞춘다.
 
+Pexels로 대체할 때는 검색 결과 여러 장을 받아 Claude가 카드 내용과 맞는 사진을 골라 쓰고(get_image),
+같은 카드뉴스 세트에서 이미 쓴 사진은 다시 쓰지 않는다.
+
 사진에는 글씨를 넣지 않는다. 글씨는 render.py가 얹는다.
 결과는 (사진 바이트, 출처 설명). 둘 다 실패하면 (None, 이유) → render가 시험용 배경을 씀.
 """
@@ -84,23 +87,52 @@ def gemini_image(prompt, scene="", ref=None):
     return _gemini(parts, "4:5")
 
 
-def pexels_photo(query):
+def pexels_photos(query, count=5):
+    """검색 결과 여러 장: [{"id": 사진 번호, "url": 받을 주소, "author": 작가}, ...].
+
+    카드 배경은 세로(4:5)라서 세로 사진으로 먼저 찾고, 세로 사진이 없으면 방향 조건 없이 한 번 더 찾는다
+    (render가 배경을 채우므로 정사각·가로 사진이라도 카드가 비는 것보다 낫다).
+    """
     key = os.environ.get("PEXELS_API_KEY")
     if not key:
         raise RuntimeError("PEXELS_API_KEY 없음")
-    resp = requests.get(
-        "https://api.pexels.com/v1/search",
-        params={"query": query, "per_page": 1, "orientation": "portrait"},
-        headers={"Authorization": key},
-        timeout=30,
-    )
-    resp.raise_for_status()
-    photos = resp.json().get("photos", [])
-    if not photos:
-        raise RuntimeError(f"Pexels 검색 결과 없음: {query}")
-    img = requests.get(photos[0]["src"]["large2x"], timeout=30)
+    query = (query or "").strip()
+    if not query:
+        raise RuntimeError("Pexels 검색어 없음")
+    for orientation in ("portrait", None):
+        params = {"query": query, "per_page": max(1, min(int(count), 80))}
+        if orientation:
+            params["orientation"] = orientation
+        resp = requests.get(
+            "https://api.pexels.com/v1/search",
+            params=params,
+            headers={"Authorization": key},
+            timeout=30,
+        )
+        resp.raise_for_status()
+        photos = []
+        for p in resp.json().get("photos", []):
+            src = p.get("src") or {}
+            url = src.get("large2x") or src.get("large")
+            if url:
+                photos.append({"id": p.get("id") or url, "url": url, "author": p.get("photographer", "")})
+        if photos:
+            return photos
+    raise RuntimeError(f"Pexels 검색 결과 없음: {query}")
+
+
+def pexels_photo(query):
+    """검색 결과 첫 장 (예전 호출부 호환)."""
+    photo = pexels_photos(query, 1)[0]
+    img = requests.get(photo["url"], timeout=30)
     img.raise_for_status()
-    return img.content, photos[0].get("photographer", "")
+    return img.content, photo["author"]
+
+
+def _download(url):
+    img = requests.get(url, timeout=30)
+    img.raise_for_status()
+    return img.content
 
 
 def get_icon(icon_prompt, ref=None):
@@ -248,7 +280,78 @@ def get_hero(prompt, ref=None):
     return None, "없음"
 
 
-def get_image(image_prompt, photo_query, scene="", ref=None):
+PEXELS_CHECKS = 5  # 무료 사진은 최대 5장까지 검수해서 카드와 맞는 것을 고른다
+
+
+def _check_photo(data, card, intent=""):
+    """카드에 쓸 사진이 그 카드 내용과 어울리는지 Claude가 눈으로 본다.
+    검수 자체가 안 되면(키 없음·Anthropic 오류) None → 부르는 쪽이 '검수 없이 진행'으로 처리."""
+    if not card:
+        return None
+    try:
+        import writer  # Claude 호출은 writer에 모여 있음 (서로 부르는 문제를 피해 여기서 부름)
+        verdict = writer.check_photo(data, card.get("title", ""), card.get("lines", ()),
+                                     topic=card.get("topic", ""), intent=intent)
+        print(f"[images] 사진 검수: {'일치' if verdict.get('match') else '불일치'} — "
+              f"사진 속 '{verdict.get('seen', '')}' ({verdict.get('reason', '')})")
+        return verdict
+    except Exception as e:
+        print(f"[images] 사진 검수 실패, 검수 없이 진행: {e}")
+        return None
+
+
+def _pexels_pick(query, card, intent, used, limit=PEXELS_CHECKS):
+    """Pexels 후보를 limit장까지 검수해 카드와 맞는 첫 사진을 고른다 → (사진 바이트, 설명).
+
+    used: 이 카드뉴스 세트에서 사진 번호 → True(이미 쓴 사진) / False(앞 카드에서 안 맞아서 버린 사진) 기록.
+    한번 버린 사진은 다음 카드에서 다시 Claude에게 묻지 않는다(요금 아끼기). 부르는 쪽이 세트마다 {}를 만들어 계속 넘긴다.
+    검수를 못 하거나 끝까지 애매하면 첫 번째로 받은 사진을 쓴다 (카드가 비지 않게).
+    """
+    used = {} if used is None else used
+    try:
+        found = pexels_photos(query, count=limit + len(used))  # 앞 카드가 쓴·버린 사진을 빼도 limit장이 남게
+    except Exception as e:
+        print(f"[images] Pexels 실패: {e}")
+        return None, "사진 준비 실패"
+    first, checked = None, 0
+    for photo in found:
+        before = used.get(photo["id"])
+        if before is True:  # 다른 카드가 이미 쓴 사진
+            continue
+        try:
+            data = _download(photo["url"])
+        except Exception as e:
+            print(f"[images] Pexels 사진 받기 실패: {e}")
+            continue
+        note = f"Pexels ({photo['author']})" if photo["author"] else "Pexels"
+        if first is None:
+            first = (data, note, photo["id"])
+        if before is False:  # 앞 카드에서 이미 '안 맞음'으로 본 사진
+            continue
+        checked += 1
+        verdict = _check_photo(data, card, intent)
+        if verdict is None:  # 검수 자체가 안 됨 → 첫 사진으로 진행
+            used[photo["id"]] = True
+            return first[0], first[1]
+        if verdict.get("match"):
+            used[photo["id"]] = True
+            return data, f"{note} · 일치 확인"
+        used[photo["id"]] = False
+        if checked >= limit:
+            break
+    if first:
+        used[first[2]] = True
+        print(f"[images] Pexels {checked}장 모두 애매 → 첫 사진으로 진행")
+        return first[0], first[1]
+    return None, "사진 준비 실패"
+
+
+def get_image(image_prompt, photo_query, scene="", ref=None, card=None, used=None):
+    """카드 배경 사진 한 장. 제미나이 생성 → 실패하면 Pexels 무료 사진(키가 있을 때만).
+
+    card: {"title", "lines", "topic"} — 있으면 Pexels 후보를 Claude가 검수해 카드 내용과 맞는 것을 고른다.
+    used: 한 카드뉴스 세트에서 쓴·버린 Pexels 사진 기록(dict). 부르는 쪽이 세트마다 {} 하나를 만들어 계속 넘긴다.
+    """
     try:
         return gemini_image(image_prompt, scene, ref), "제미나이"
     except Exception as e:
@@ -258,9 +361,4 @@ def get_image(image_prompt, photo_query, scene="", ref=None):
             return gemini_image(image_prompt, scene), "제미나이"
         except Exception as e:
             print(f"[images] Gemini 재시도 실패: {e}")
-    try:
-        data, author = pexels_photo(photo_query)
-        return data, f"Pexels ({author})"
-    except Exception as e:
-        print(f"[images] Pexels 실패: {e}")
-        return None, "사진 준비 실패"
+    return _pexels_pick(photo_query, card, image_prompt, used)

@@ -217,6 +217,16 @@ def hero_prompt(d):
             "with a worried but cute face, one hand raised up like saying 'stop, don't do that!'")
 
 
+def _photo_cards(d):
+    """사진 검수에 넘길 카드별 문구 — 표지, 팁 순서대로, 경고 (prompts와 같은 순서)."""
+    topic = d.get("issue", "")
+    cover = {"title": " / ".join(d.get("title", [])), "topic": topic,
+             "lines": [d["subtitle"]] if d.get("subtitle") else []}
+    tips = [{"title": t.get("title", ""), "lines": t.get("lines", []), "topic": topic} for t in d["tips"]]
+    warning = {"title": d["warning"].get("title", ""), "lines": d["warning"].get("lines", []), "topic": topic}
+    return [cover] + tips + [warning]
+
+
 def _fill_photos(d):
     """표지 사진을 먼저 만들고, 나머지는 표지를 참고 이미지로 넣어 같은 세트장으로 맞춘다."""
     for old in _numbered(d, "bg"):
@@ -229,9 +239,13 @@ def _fill_photos(d):
         cover += COVER_CHAR_LAYOUT
     prompts = [cover] + [t["image_prompt"] for t in d["tips"]] + [d["warning"]["image_prompt"]]
     scene, query = d.get("scene", ""), d.get("photo_query", "")
+    # 2026-11-29: 제미나이 실패로 Pexels 사진을 쓸 때 카드 내용과 맞는 사진을 고르고(검수),
+    # 같은 세트에서 이미 쓴 사진은 다시 쓰지 않는다 (used 기록을 이 세트 내내 같이 넘김)
+    cards, used = _photo_cards(d), {}
     ref, notes = None, []
     for i, prompt in enumerate(prompts, 1):
-        data, note = images.get_image(prompt, query, scene, ref)
+        data, note = images.get_image(prompt, query, scene, ref,
+                                      card=cards[i - 1] if i <= len(cards) else None, used=used)
         if data:
             (folder(d["id"]) / f"bg{i}.jpg").write_bytes(data)
             if i == 1 and note == "제미나이":
