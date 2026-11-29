@@ -1,0 +1,125 @@
+{
+  "id": "20261130-1200",
+  "created_at": "2026-11-30T08:02:26.900226+09:00",
+  "publish_at": "2026-11-30T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "귤 에어프라이어 활용법",
+  "kind": "가전 꿀팁",
+  "angle": "겨울 귤철에 기사로 화제인 귤 에어프라이어 간식을, 귤이 왜 구우면 달아지는지 원리와 함께 요령으로 묶음",
+  "title": [
+    "달콤하게 구워내는",
+    "귤 에어프라이어 6"
+  ],
+  "highlight": "달콤하게",
+  "subtitle": "귤이 남아서 굴러다니셨죠?",
+  "scene": "A bright Korean home kitchen in winter morning, a white air fryer on a light wood countertop beside a window with soft warm sunlight, a small bowl of fresh mandarin oranges nearby, clean simple counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a mandarin orange with big expressive eyes, curious face and tiny arms, sitting in front of an open air fryer basket, realistic warm Korean kitchen with morning window light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain wooden counter",
+  "tips": [
+    {
+      "title": "껍질째 구워보기",
+      "lines": [
+        "귤을 껍질째 180도 5분 굽기",
+        "열이 닿아 신맛이 줄고 달아져요"
+      ],
+      "note": "처음엔 3분 후 상태를 확인하세요",
+      "image_prompt": "Whole unpeeled mandarins placed in the air fryer basket, a hand sliding the basket in"
+    },
+    {
+      "title": "반 갈라 굽기",
+      "lines": [
+        "귤 반 갈라 180도 5분 구워요",
+        "즙이 졸아 진한 단맛이 나요"
+      ],
+      "note": "",
+      "image_prompt": "Mandarin halves cut side up in the air fryer basket, juicy and glistening"
+    },
+    {
+      "title": "시나몬 한 꼬집",
+      "lines": [
+        "구운 귤에 시나몬 한 꼬집 뿌려요",
+        "향이 더해져 디저트 같아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand sprinkling cinnamon powder over warm roasted mandarin halves on a small plate"
+    },
+    {
+      "title": "꿀 살짝 얹기",
+      "lines": [
+        "구운 귤에 꿀 1작은술 올려요",
+        "새콤함이 눌려 먹기 편해져요"
+      ],
+      "note": "돌 전 아기에겐 꿀을 주지 마세요",
+      "image_prompt": "A spoon drizzling honey onto roasted mandarin halves in a white bowl"
+    },
+    {
+      "title": "차에 띄우기",
+      "lines": [
+        "구운 귤을 따뜻한 물에 넣어요",
+        "귤향이 우러나 귤차가 돼요"
+      ],
+      "note": "",
+      "image_prompt": "A glass mug of hot water with roasted mandarin slices floating, steam rising, air fryer in the background"
+    },
+    {
+      "title": "바스켓 바로 닦기",
+      "lines": [
+        "식은 뒤 젖은 행주로 닦아요",
+        "귤즙이 굳기 전에 쉽게 지워져요"
+      ],
+      "note": "전원을 끄고 식힌 뒤 닦으세요",
+      "image_prompt": "A hand wiping the cooled air fryer basket with a damp cloth, mandarin peel nearby"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "귤에 꼬치·칼집 없이 오래 굽기 X",
+      "너무 오래 구우면 터지거나 타요",
+      "호일로 바스켓 바닥 막기도 X"
+    ],
+    "image_prompt": "A burnt overcooked mandarin and a crumpled aluminum foil sheet on the counter beside the air fryer"
+  },
+  "save_line": "귤 남아도는 친구한테 보내주세요",
+  "caption": "귤 에어프라이어, 5분이면 달라지는 걸 이제 알았어요 😅\n귤을 180도에 5분만 구워도 신맛이 줄어요.\n껍질째, 반 갈라서, 시나몬이나 꿀과 함께 즐겨 보세요.\n굽고 나서는 식은 뒤 바로 바스켓을 닦아 주세요.\n저장해두고 귤이 남을 때 꺼내보세요. 귤 남아도는 가족·친구에게 보내주세요.\n여러분 집엔 귤이 지금 몇 개 남았어요?",
+  "hook": "귤은 왜 구우면 더 달아져요?",
+  "hashtags": [
+    "#귤에어프라이어",
+    "#에어프라이어꿀팁",
+    "#겨울간식",
+    "#주방꿀팁"
+  ],
+  "photo_query": "roasted mandarin air fryer",
+  "stake": {
+    "title": "귤, 왜 구우면 달까요?",
+    "lines": [
+      "열로 수분이 날아가 단맛이 진해져요",
+      "신맛도 줄어 껍질째 구워도 부드러워요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "귤은 왜 구우면 더 달아져요?",
+      "score": 88
+    },
+    {
+      "formula": 18,
+      "text": "귤 에어프라이어에 넣어 보세요",
+      "score": 70
+    },
+    {
+      "formula": 10,
+      "text": "귤 남으면 180도 5분이면 끝",
+      "score": 80
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 귤 구우면 단 이유 끝",
+  "image_note": "8장 모두 사진 준비 실패",
+  "message": {
+    "message_id": 1173,
+    "has_photo": false
+  }
+}
