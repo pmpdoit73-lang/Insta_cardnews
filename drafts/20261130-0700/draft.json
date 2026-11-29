@@ -2,7 +2,7 @@
   "id": "20261130-0700",
   "created_at": "2026-11-29T21:01:25.826255+09:00",
   "publish_at": "2026-11-30T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "에어프라이어 겨울 간식 활용법",
@@ -105,5 +105,9 @@
   "message": {
     "message_id": 1156,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18110795951134017",
+  "permalink": "https://www.instagram.com/reel/DgV20TfpfKI/",
+  "published_at": "2026-11-30T07:03:02.244727+09:00",
+  "story_id": "17876299926640205"
 }
