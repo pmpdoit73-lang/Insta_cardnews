@@ -1,0 +1,136 @@
+{
+  "id": "20261130-1730",
+  "created_at": "2026-11-30T14:02:21.238375+09:00",
+  "publish_at": "2026-11-30T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "겨울철 주방 전기·가스 화재 예방 가전 사용 수칙 총정리",
+  "kind": "가전 소식",
+  "angle": "대치동·부산 아파트 화재 소식이 이어지는 겨울, 주방가전을 쓰는 사람이 꼭 알아야 할 안전 수칙을 한 장으로 정리",
+  "top_badge": "겨울 전에 저장하세요!",
+  "title": [
+    "불 나기 쉬운 겨울",
+    "주방가전 점검 10"
+  ],
+  "highlight": "점검",
+  "basis": "제품 설명서 및 소방 안전수칙 기준 · 겨울철",
+  "items": [
+    {
+      "name": "멀티탭",
+      "badge": "하나에 1대",
+      "hint": "전열기기 문어발 금지",
+      "detail": "전열기기는 벽 콘센트에 하나씩 꽂아요",
+      "emoji": "🔌",
+      "icon_prompt": "a power strip with several plugs"
+    },
+    {
+      "name": "전원 플러그",
+      "badge": "월 1회",
+      "hint": "먼지·습기 닦기",
+      "detail": "마른 천으로 닦아 트래킹 화재를 막아요",
+      "emoji": "🔌",
+      "icon_prompt": "a plug in a wall socket"
+    },
+    {
+      "name": "전선",
+      "badge": "눌림 확인",
+      "hint": "꺾임·피복 벗겨짐",
+      "detail": "가전 뒤로 눌린 전선은 바로 교체해요",
+      "emoji": "🧵",
+      "icon_prompt": "a coiled electric cord"
+    },
+    {
+      "name": "에어프라이어",
+      "badge": "벽에서 10cm",
+      "hint": "뒷면 배기구 띄우기",
+      "detail": "배기구가 막히지 않게 여유를 둬요",
+      "emoji": "🍟",
+      "icon_prompt": "an air fryer on a counter"
+    },
+    {
+      "name": "전기밥솥",
+      "badge": "증기구 확인",
+      "hint": "밥알·물기 닦기",
+      "detail": "증기구에 낀 밥풀은 식힌 뒤 닦아요",
+      "emoji": "🍚",
+      "icon_prompt": "an electric rice cooker"
+    },
+    {
+      "name": "전기포트",
+      "badge": "빈 채 금지",
+      "hint": "공회전 주의",
+      "detail": "물 없이 켜면 과열되니 꼭 물부터 넣어요",
+      "emoji": "🫖",
+      "icon_prompt": "an electric kettle"
+    },
+    {
+      "name": "전자레인지",
+      "badge": "금속 금지",
+      "hint": "전용 용기만 사용",
+      "detail": "금속·은박 용기는 불꽃이 튀어 위험해요",
+      "emoji": "♨️",
+      "icon_prompt": "a microwave oven"
+    },
+    {
+      "name": "인덕션",
+      "badge": "상판 닦기",
+      "hint": "끄고 식은 뒤",
+      "detail": "상판에 물건을 올려두지 말고 식으면 닦아요",
+      "emoji": "🔥",
+      "icon_prompt": "an induction cooktop"
+    },
+    {
+      "name": "가스레인지",
+      "badge": "사용 후 잠금",
+      "hint": "중간밸브 닫기",
+      "detail": "사용 뒤 중간밸브를 꼭 잠가요",
+      "emoji": "🔥",
+      "icon_prompt": "a gas stove burner"
+    },
+    {
+      "name": "김치냉장고",
+      "badge": "뒷면 5cm",
+      "hint": "방열 공간 확보",
+      "detail": "뒷면 먼지를 털고 벽과 간격을 둬요",
+      "emoji": "🧊",
+      "icon_prompt": "a kimchi refrigerator"
+    }
+  ],
+  "save_tile": [
+    "겨울 오기 전",
+    "점검할 때"
+  ],
+  "check": {
+    "title": "점검 전 체크",
+    "lines": [
+      "전원 끄고 뽑기",
+      "식은 뒤 점검",
+      "젖은 손 금지"
+    ]
+  },
+  "footer_line": "저장해두고 가전 쓰기 전 꺼내보세요",
+  "footer_highlight": "꺼내보세요",
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "전원 켠 채 분해하지 마세요",
+      "젖은 손으로 플러그 만지지 마세요",
+      "리콜 가전은 계속 쓰지 마세요"
+    ]
+  },
+  "save_line": "저장해두고 겨울 내내 확인하세요",
+  "caption": "겨울만 되면 주방가전 콘센트부터 다시 보게 돼요 😅\n\n겨울철 주방가전 안전 점검 수칙 정리했어요\n\n멀티탭: 하나에 1대 · 전열기기 문어발은 금지\n전원 플러그: 월 1회 · 마른 천으로 먼지·습기 닦기\n전선: 눌림 확인 · 꺾이거나 벗겨지면 교체\n에어프라이어: 벽에서 10cm · 배기구 막히지 않게\n전기밥솥: 증기구 확인 · 밥풀은 식힌 뒤 닦기\n전기포트: 빈 채 금지 · 물부터 넣기\n전자레인지: 금속 금지 · 전용 용기만 사용\n인덕션: 상판 닦기 · 끄고 식은 뒤 닦기\n가스레인지: 사용 후 잠금 · 중간밸브 닫기\n김치냉장고: 뒷면 5cm · 방열 공간 확보\n\n제품 설명서와 소방 안전수칙 기준이에요. 이상하면 사용을 멈추고 점검받으세요.\n\n저장해두고 가전 쓰기 전 꺼내보시고, 필요한 가족·친구에게 공유해 주세요\n\n여러분 집 멀티탭에는 몇 개나 꽂혀 있나요?",
+  "hashtags": [
+    "#주방꿀팁",
+    "#가전꿀팁",
+    "#겨울가전관리",
+    "#화재예방",
+    "#주방가전안전"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 없음",
+  "message": {
+    "message_id": 1178,
+    "has_photo": false
+  }
+}
