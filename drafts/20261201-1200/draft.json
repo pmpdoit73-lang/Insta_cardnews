@@ -1,0 +1,126 @@
+{
+  "id": "20261201-1200",
+  "created_at": "2026-12-01T08:02:14.987817+09:00",
+  "publish_at": "2026-12-01T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "김치냉장고 김치 안 시게 보관하는 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "김장철인 12월, 김치냉장고에 넣어 둔 김치가 왜 자꾸 시어지는지 궁금한 사람이 많아 골랐어요. 이유를 알면 관리가 쉬워져요.",
+  "title": [
+    "김치 안 시게 지키는",
+    "김치냉장고 관리법 6"
+  ],
+  "highlight": "안 시게",
+  "subtitle": "넣어만 두면 되는 줄 아셨죠?",
+  "scene": "A bright Korean home kitchen in winter morning sunlight from a side window, a white stand-type kimchi refrigerator beside a light wood countertop, simple ceramic canisters and a small plant in the background, clean uncluttered countertop in the bottom third, warm soft natural light",
+  "cover_image_prompt": "A cute 3D animated character version of a kimchi container with big expressive eyes, worried face and tiny arms, sitting inside an open white kimchi refrigerator, realistic warm Korean kitchen lighting with morning sunlight, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "통은 80%만",
+      "lines": [
+        "김치통은 80%만 채우세요",
+        "넘침이 없고 공기 닿는 면이 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "Hands placing a kimchi container filled to about four fifths on the counter next to the open kimchi refrigerator, no text, no face"
+    },
+    {
+      "title": "꾹꾹 눌러 담기",
+      "lines": [
+        "김치를 꾹꾹 눌러 국물에 잠기게",
+        "공기에 닿는 면이 줄어 덜 시어요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pressing napa cabbage kimchi down into a container with a spoon so brine rises, kimchi refrigerator softly behind, no text, no face"
+    },
+    {
+      "title": "윗면 덮기",
+      "lines": [
+        "윗면을 비닐이나 우거지로 덮어요",
+        "공기와 닿지 않게 막아 줘요"
+      ],
+      "note": "",
+      "image_prompt": "Hands laying a clean plastic sheet over the top of a kimchi container on the counter, kimchi refrigerator behind, no text, no face"
+    },
+    {
+      "title": "문 덜 열기",
+      "lines": [
+        "먹을 김치는 한 번에 덜어 두세요",
+        "온도 변화가 적어야 맛이 유지돼요"
+      ],
+      "note": "",
+      "image_prompt": "Hands scooping kimchi from a large container into a small side-dish container on the counter, kimchi refrigerator door closed behind, no text, no face"
+    },
+    {
+      "title": "저장 모드 맞추기",
+      "lines": [
+        "익은 김치는 저장 모드로 바꾸세요",
+        "숙성이 더 진행되는 걸 늦춰 줘요"
+      ],
+      "note": "모드 이름은 설명서를 확인하세요",
+      "image_prompt": "A finger pressing a button on the plain control panel of the white kimchi refrigerator, no readable text, no face"
+    },
+    {
+      "title": "고무패킹 닦기",
+      "lines": [
+        "문 고무패킹을 미지근한 물에",
+        "적신 행주로 닦고 물기 닦아요"
+      ],
+      "note": "세제 원액은 쓰지 마세요",
+      "image_prompt": "A hand wiping the rubber door gasket of the open kimchi refrigerator with a damp white cloth, no text, no face"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "따뜻한 음식은 식혀서 넣으세요",
+      "온도가 올라 김치가 빨리 시어요",
+      "젖은 손으로 플러그 만지지 마세요"
+    ],
+    "image_prompt": "A steaming pot of hot food and a damp cloth placed on the counter beside the closed kimchi refrigerator, no text, no face"
+  },
+  "save_line": "김치가 자꾸 시는 부모님께 보내주세요",
+  "caption": "김치냉장고 김치, 왜 자꾸 시어질까 했어요 😅\n김치 안 시게 보관하는 관리법 6가지를 정리했어요.\n통은 80%만 채우고, 꾹꾹 눌러 국물에 잠기게 해요.\n윗면을 덮고, 문은 덜 열고, 저장 모드와 고무패킹도 챙겨요.\n저장해두고 김치 담글 때 꺼내보세요.\n김치가 자꾸 시어지는 가족·친구에게 보내주세요.\n여러분 집 김치냉장고는 몇 년 됐어요?",
+  "hook": "김치냉장고 김치는 왜 자꾸 시어져요?",
+  "hashtags": [
+    "#김치냉장고",
+    "#김치보관",
+    "#김장",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "kimchi refrigerator kitchen",
+  "stake": {
+    "title": "김치가 왜 시어질까요?",
+    "lines": [
+      "공기에 닿고 온도가 흔들리면",
+      "김치 속 유산균이 빨리 일해요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "김치냉장고 김치는 왜 자꾸 시어져요?",
+      "score": 88
+    },
+    {
+      "formula": 19,
+      "text": "김장 전에 김치냉장고 이것부터",
+      "score": 78
+    },
+    {
+      "formula": 10,
+      "text": "김치 시어지면 이것부터 확인",
+      "score": 72
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 김치 시어짐 끝",
+  "image_note": "8장 모두 사진 준비 실패",
+  "message": {
+    "message_id": 1207,
+    "has_photo": false
+  }
+}
