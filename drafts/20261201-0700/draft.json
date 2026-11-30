@@ -1,0 +1,109 @@
+{
+  "id": "20261201-0700",
+  "created_at": "2026-11-30T21:01:24.784557+09:00",
+  "publish_at": "2026-12-01T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "인덕션 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "코웨이 프라임 인덕션 등 신제품 소식이 이어지는 요즘, 겨울 찌개·전골로 국물이 넘치는 철에 인덕션 상판을 오래 쓰는 요령을 묶었어요",
+  "title": [
+    "상판 흠집 싹 막는",
+    "인덕션 관리법 7"
+  ],
+  "highlight": "흠집",
+  "subtitle": "국물 넘치고 그냥 두신 적 있죠?",
+  "scene": "Bright Korean home kitchen in morning winter sunlight from a side window, a black glass induction cooktop built into a light wood-grain countertop, a stainless pot and a soft gray cloth nearby, simple clean lower third of the counter, warm cozy tone, no people, no text",
+  "cover_image_prompt": "The black induction cooktop shining clean in soft window light, a small stainless pot sitting on one burner and a folded gray microfiber cloth beside it, warm morning atmosphere",
+  "tips": [
+    {
+      "title": "식은 뒤 닦기",
+      "lines": [
+        "전원을 끄고 상판이 식은 뒤 닦으세요",
+        "뜨거울 때 닦으면 화상 위험이 커요"
+      ],
+      "note": "잔열 표시등이 꺼졌는지 꼭 확인하세요",
+      "image_prompt": "A hand hovering a palm safely above the cooled black cooktop, a microfiber cloth waiting next to it"
+    },
+    {
+      "title": "넘친 국물 바로",
+      "lines": [
+        "국물이 넘치면 식은 뒤 바로 닦아요",
+        "눌어붙으면 닦는 데 오래 걸려요"
+      ],
+      "note": "",
+      "image_prompt": "A hand wiping a small drop of broth near a pot on the cooktop with a damp cloth"
+    },
+    {
+      "title": "부드러운 천",
+      "lines": [
+        "마른 극세사 천으로 마무리 닦아요",
+        "물자국과 얼룩이 남지 않아요"
+      ],
+      "note": "",
+      "image_prompt": "A folded microfiber cloth lying on the glass surface of the cooktop with a reflection of window light"
+    },
+    {
+      "title": "묵은 때 불리기",
+      "lines": [
+        "젖은 키친타올을 10분 올려 두세요",
+        "굳은 때가 불어 잘 닦여요"
+      ],
+      "note": "전용 세정제가 있다면 설명서를 따르세요",
+      "image_prompt": "A damp white paper towel laid over a stained spot on the cooktop, a small bowl of water beside it"
+    },
+    {
+      "title": "바닥 닦고 올리기",
+      "lines": [
+        "냄비 바닥 물기를 닦고 올려 주세요",
+        "상판에 얼룩이 눌어붙는 걸 막아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand drying the bottom of a stainless pot with a towel above the cooktop"
+    },
+    {
+      "title": "끌지 말고 들기",
+      "lines": [
+        "냄비는 끌지 말고 들어서 옮기세요",
+        "유리 상판 흠집을 줄일 수 있어요"
+      ],
+      "note": "",
+      "image_prompt": "A hand lifting a stainless pot straight up off the cooktop surface"
+    },
+    {
+      "title": "맞는 크기 쓰기",
+      "lines": [
+        "화구 크기에 맞는 냄비를 쓰세요",
+        "열이 고르게 전달돼 국물이 덜 넘쳐요"
+      ],
+      "note": "",
+      "image_prompt": "Two pots of different sizes next to each other on the counter, one placed on the matching burner ring"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "철수세미로 문지르지 마세요",
+      "유리 상판에 흠집이 생겨요",
+      "뜨거울 때 찬물 붓지 마세요"
+    ],
+    "image_prompt": "A steel wool scrubber and a bottle of cold water placed on the counter beside the cooktop, nothing in use"
+  },
+  "save_line": "저장해두고 국물 넘친 날 꺼내보세요",
+  "caption": "인덕션 관리법, 국물 넘쳐도 며칠씩 그냥 뒀어요 😅\n식은 뒤 바로 닦기만 해도 상판이 훨씬 오래가요.\n극세사 천, 젖은 키친타올, 끌지 않기만 기억하세요.\n철수세미와 뜨거울 때 찬물은 피하세요.\n저장해두고 국물 넘친 날 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분 집은 인덕션이에요, 가스레인지예요?",
+  "hook": "인덕션 상판, 이렇게 닦으면 손해",
+  "hashtags": [
+    "#인덕션관리법",
+    "#인덕션청소",
+    "#주방꿀팁",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "induction cooktop kitchen",
+  "image_note": "9장 모두 사진 준비 실패",
+  "message": {
+    "message_id": 1191,
+    "has_photo": false
+  }
+}
