@@ -2,7 +2,7 @@
   "id": "20261202-0700",
   "created_at": "2026-12-01T21:03:01.093579+09:00",
   "publish_at": "2026-12-02T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "전자레인지 활용·관리법",
@@ -113,5 +113,9 @@
   "message": {
     "message_id": 1223,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18157910281522984",
+  "permalink": "https://www.instagram.com/reel/DgbAW-zpgLG/",
+  "published_at": "2026-12-02T07:02:38.043293+09:00",
+  "story_id": "18117807953137530"
 }
