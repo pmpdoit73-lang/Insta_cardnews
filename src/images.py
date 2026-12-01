@@ -1,4 +1,6 @@
-"""카드 배경 사진 준비: 제미나이 실사 생성 → 실패하면 Pexels 무료 사진(키가 있을 때만).
+"""카드 배경 사진 준비: 제미나이 실사 생성 → 실패하면 Cloudflare Workers AI(FLUX.1 schnell, 무료 사용량) 생성
+→ 그것도 안 되면 Pexels 무료 사진(키가 있을 때만). (threads-auto와 같은 순서)
+CF_ACCOUNT_ID·CF_API_TOKEN이 비어 있으면 Cloudflare는 소리 없이 건너뛴다.
 인포그래픽형은 칸마다 들어갈 만화풍 그림(get_icon)을 만든다.
 
 표지 사진을 먼저 만들고, 나머지 카드는 그 사진을 참고 이미지로 넣어 같은 세트장(같은 가전·조리대·햇살)으로 맞춘다.
@@ -18,6 +20,10 @@ import requests
 
 GEMINI_IMAGE_MODEL = os.environ.get("GEMINI_IMAGE_MODEL", "gemini-2.5-flash-image")
 TIMEOUT = 90
+# Cloudflare Workers AI: 무료 사용량이 있는 FLUX.1 schnell (이 모델은 prompt·steps만 받고, 그림은 정사각)
+CF_IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell"
+CF_STEPS = 4
+CF_PROMPT_MAX = 2048
 
 STYLE = (
     "A realistic lifestyle photograph for a Korean Instagram kitchen-tips post. "
@@ -87,6 +93,34 @@ def gemini_image(prompt, scene="", ref=None):
     return _gemini(parts, "4:5")
 
 
+def cloudflare_ready():
+    """Cloudflare Workers AI를 쓸 설정(계정 ID·토큰)이 있는지."""
+    return bool(os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN"))
+
+
+def cloudflare_image(prompt):
+    """Cloudflare Workers AI FLUX.1 schnell로 그림을 만든다 (바이트). 프롬프트는 2048자 안으로 자른다."""
+    account, token = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
+    if not account or not token:
+        raise RuntimeError("CF_ACCOUNT_ID/CF_API_TOKEN 없음")
+    url = f"https://api.cloudflare.com/client/v4/accounts/{account.strip()}/ai/run/{CF_IMAGE_MODEL}"
+    body = {"prompt": prompt[:CF_PROMPT_MAX], "steps": CF_STEPS}
+    resp = requests.post(url, headers={"Authorization": f"Bearer {token.strip()}"}, json=body, timeout=TIMEOUT)
+    if resp.status_code >= 400:  # 이유(코드·문구)까지 남긴다
+        try:
+            errs = [(e.get("code"), e.get("message")) for e in resp.json().get("errors", [])]
+        except ValueError:
+            errs = resp.text[:200]
+        raise RuntimeError(f"Cloudflare HTTP {resp.status_code}: {errs}")
+    payload = resp.json()
+    if payload.get("success") is False:
+        raise RuntimeError(f"Cloudflare 실패: {payload.get('errors')}")
+    data = (payload.get("result") or {}).get("image")
+    if not data:
+        raise RuntimeError("Cloudflare 응답에 이미지가 없음")
+    return base64.b64decode(data)
+
+
 def pexels_photos(query, count=5):
     """검색 결과 여러 장: [{"id": 사진 번호, "url": 받을 주소, "author": 작가}, ...].
 
@@ -149,6 +183,11 @@ def get_icon(icon_prompt, ref=None):
             return _gemini(parts, "1:1"), "제미나이"
         except Exception as e:
             print(f"[images] Gemini 그림 실패: {e}")
+    if cloudflare_ready():  # 제미나이가 안 되면 무료 Cloudflare (참고 그림은 못 받으니 문장으로 그림체를 맞춤)
+        try:
+            return cloudflare_image(ICON_STYLE + "Subject: " + icon_prompt), "Cloudflare 무료"
+        except Exception as e:
+            print(f"[images] Cloudflare 그림 실패: {e}")
     return None, "이모지"
 
 
@@ -277,6 +316,11 @@ def get_hero(prompt, ref=None):
             return _gemini(parts, "1:1"), "제미나이"
         except Exception as e:
             print(f"[images] Gemini 캐릭터 실패: {e}")
+    if cloudflare_ready():
+        try:
+            return cloudflare_image(HERO_STYLE + prompt), "Cloudflare 무료"
+        except Exception as e:
+            print(f"[images] Cloudflare 캐릭터 실패: {e}")
     return None, "없음"
 
 
@@ -347,7 +391,7 @@ def _pexels_pick(query, card, intent, used, limit=PEXELS_CHECKS):
 
 
 def get_image(image_prompt, photo_query, scene="", ref=None, card=None, used=None):
-    """카드 배경 사진 한 장. 제미나이 생성 → 실패하면 Pexels 무료 사진(키가 있을 때만).
+    """카드 배경 사진 한 장. 제미나이 생성 → 실패하면 Cloudflare 무료 생성 → 그것도 안 되면 Pexels 무료 사진.
 
     card: {"title", "lines", "topic"} — 있으면 Pexels 후보를 Claude가 검수해 카드 내용과 맞는 것을 고른다.
     used: 한 카드뉴스 세트에서 쓴·버린 Pexels 사진 기록(dict). 부르는 쪽이 세트마다 {} 하나를 만들어 계속 넘긴다.
@@ -361,4 +405,9 @@ def get_image(image_prompt, photo_query, scene="", ref=None, card=None, used=Non
             return gemini_image(image_prompt, scene), "제미나이"
         except Exception as e:
             print(f"[images] Gemini 재시도 실패: {e}")
+    if cloudflare_ready():
+        try:
+            return cloudflare_image(STYLE + "Scene: " + (scene or "cozy Korean home kitchen") + " Subject: " + image_prompt), "Cloudflare 무료"
+        except Exception as e:
+            print(f"[images] Cloudflare 실패: {e}")
     return _pexels_pick(photo_query, card, image_prompt, used)

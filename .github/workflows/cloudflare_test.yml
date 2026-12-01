@@ -1,0 +1,33 @@
+name: 클라우드플레어 무료 이미지 시험
+
+on:
+  # Actions에서 한 번 눌러 CF_ACCOUNT_ID·CF_API_TOKEN이 맞는지 확인 (초안·게시에는 아무 영향 없음)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Cloudflare 그림 1장 만들기
+        run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, "src")
+          import images
+          assert images.cloudflare_ready(), "CF_ACCOUNT_ID / CF_API_TOKEN 시크릿이 비어 있음"
+          data = images.cloudflare_image("a clean Korean kitchen counter with an air fryer, morning sunlight")
+          print(f"성공: 그림 {len(data)} 바이트, 시작 {data[:4]!r}")
+          PY
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}

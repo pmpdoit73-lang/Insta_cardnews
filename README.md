@@ -85,6 +85,7 @@ Insta_cardnews/
 | INSTAGRAM_ACCESS_TOKEN | ❌ 새로 | 메타 개발자 앱에서 발급 |
 | INSTAGRAM_USER_ID | ❌ 새로 | 위와 함께 확인 |
 | INSTAGRAM_API_HOST | 선택 | 페이스북 페이지 연결 방식이면 `graph.facebook.com` (비우면 인스타 로그인 방식) |
+| CF_ACCOUNT_ID / CF_API_TOKEN | 선택 | 제미나이 실패 시 Cloudflare Workers AI(FLUX.1 schnell) 무료 이미지 생성. 비우면 건너뜀 |
 | PEXELS_API_KEY | 선택 | 제미나이 실패 시 무료 사진 (여러 장 중 카드와 맞는 것을 검수해 고름) |
 
 ## 6. 알람 (cron-job.org, 쓰레드와 같은 방식)
