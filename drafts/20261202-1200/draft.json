@@ -1,0 +1,125 @@
+{
+  "id": "20261202-1200",
+  "created_at": "2026-12-02T08:01:54.210460+09:00",
+  "publish_at": "2026-12-02T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "냉장고 채소 보관법",
+  "kind": "주방 꿀팁",
+  "angle": "겨울에도 냉장고 속 채소가 금방 무르는 이유를 알면 보관법이 바로 이해돼요. 김장철 이후 냉장고가 꽉 찬 요즘 딱 맞는 주제예요.",
+  "title": [
+    "채소 오래 싱싱하게",
+    "냉장고 채소 보관법 6"
+  ],
+  "highlight": "싱싱하게",
+  "subtitle": "사 온 채소, 일주일 만에 물러졌죠?",
+  "scene": "A bright Korean home kitchen with a light wood countertop, a white refrigerator with its door slightly open in the background, a glass food container and a small wooden board on the counter, soft morning sunlight from a window on the left, plain empty counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a green onion with big expressive eyes, worried face and tiny arms, standing next to an open refrigerator vegetable drawer, realistic warm Korean kitchen lighting with morning window sun, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "대파 종이로 싸기",
+      "lines": [
+        "물기 닦고 종이로 1겹 싸요",
+        "세워 두면 아랫부분이 덜 물러요"
+      ],
+      "note": "",
+      "image_prompt": "Hands wrapping a bunch of green onions in a sheet of paper towel on the counter, then standing them upright in a tall container"
+    },
+    {
+      "title": "상추 밀폐 보관",
+      "lines": [
+        "용기 바닥에 종이 1장 깔아요",
+        "남은 물기를 흡수해 덜 짓물러요"
+      ],
+      "note": "",
+      "image_prompt": "Hands laying fresh lettuce leaves into a glass food container lined with a sheet of paper towel"
+    },
+    {
+      "title": "사과는 따로",
+      "lines": [
+        "사과는 다른 채소와 칸 나눠요",
+        "사과 가스에 채소가 빨리 익어요"
+      ],
+      "note": "",
+      "image_prompt": "A red apple placed in a separate small basket next to a drawer of vegetables, hand moving the apple away"
+    },
+    {
+      "title": "무 잎 먼저 자르기",
+      "lines": [
+        "구입 즉시 잎 부분을 잘라내요",
+        "잎이 뿌리 수분을 뺏지 않아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand cutting the leafy top off a white radish on a wooden cutting board, a few carrots beside it"
+    },
+    {
+      "title": "버섯 씻지 않기",
+      "lines": [
+        "씻지 말고 종이봉투에 넣어요",
+        "물에 닿으면 금방 무르고 상해요"
+      ],
+      "note": "먹기 직전에만 씻으세요",
+      "image_prompt": "Hands placing fresh mushrooms into a brown paper bag on the counter"
+    },
+    {
+      "title": "70%만 채우기",
+      "lines": [
+        "냉장실은 70%만 채워요",
+        "찬 공기가 돌아야 채소가 오래가요"
+      ],
+      "note": "",
+      "image_prompt": "A hand arranging a few containers neatly on a refrigerator shelf with visible empty space between them"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "젖은 채소 그대로 넣지 마세요",
+      "물기가 있으면 금방 무르고 상해요",
+      "사과·감자 옆에 같이 두지 마세요"
+    ],
+    "image_prompt": "A wet bunch of lettuce dripping water in a plastic bag, an apple and potatoes piled together next to vegetables on the counter"
+  },
+  "save_line": "장 보고 와서 정리 막막한 친구한테 보내주세요",
+  "caption": "냉장고 채소 보관법, 일주일이면 물러서 또 버렸어요 😅\n대파·상추·버섯 등 6가지 보관 요령을 정리했어요.\n물기 닦기, 종이 1겹 싸기, 냉장실 70%만 채우기가 핵심이에요.\n사과는 따로 두고, 무 잎은 바로 잘라 주세요.\n저장해두고 장 보고 온 날 꺼내보세요.\n채소 자주 버리는 가족·친구에게 보내주세요.\n여러분은 냉장고 채소 중 뭐가 제일 먼저 물러요?",
+  "hook": "냉장고 채소는 왜 금방 물러져요?",
+  "hashtags": [
+    "#냉장고채소보관법",
+    "#채소보관법",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "vegetables refrigerator kitchen",
+  "stake": {
+    "title": "채소가 무르는 이유",
+    "lines": [
+      "채소는 숨 쉬며 수분을 잃어요",
+      "물기와 가스가 쌓이면 더 빨리 무르죠"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "냉장고 채소는 왜 금방 물러져요?",
+      "score": 88
+    },
+    {
+      "formula": 1,
+      "text": "시든 채소 또 버렸어요",
+      "score": 70
+    },
+    {
+      "formula": 2,
+      "text": "대파 씻어 넣기 그만!",
+      "score": 74
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 채소 물러짐 끝",
+  "image_note": "8장 모두 사진 준비 실패",
+  "message": {
+    "message_id": 1237,
+    "has_photo": false
+  }
+}
