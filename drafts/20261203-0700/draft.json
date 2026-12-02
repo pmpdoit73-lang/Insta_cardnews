@@ -2,7 +2,7 @@
   "id": "20261203-0700",
   "created_at": "2026-12-02T21:02:58.372178+09:00",
   "publish_at": "2026-12-03T07:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "식기세척기 컵·머그잔 물기 빼는 요령",
@@ -101,5 +101,6 @@
     "#살림꿀팁"
   ],
   "photo_query": "dishwasher mugs kitchen",
-  "image_note": "9장 모두 Cloudflare 무료"
+  "image_note": "9장 모두 Cloudflare 무료",
+  "error": "인스타가 사진·영상을 처리하지 못했어요 (상태: ERROR)"
 }
