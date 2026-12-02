@@ -1,0 +1,125 @@
+{
+  "id": "20261203-1200",
+  "created_at": "2026-12-03T08:02:48.419478+09:00",
+  "publish_at": "2026-12-03T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "반찬통 김치물 빼는 관리법",
+  "kind": "주방 꿀팁",
+  "angle": "김장철 김치를 담아 둔 플라스틱 반찬통에 붉은 물이 안 빠져 고민하는 사람이 많은 12월, 이유와 빼는 요령을 함께 알려 줘요",
+  "title": [
+    "붉은 김치물 싹 빼는",
+    "반찬통 관리법 6"
+  ],
+  "highlight": "김치물",
+  "subtitle": "박박 문질러도 안 빠지셨죠?",
+  "scene": "Bright Korean home kitchen in morning winter sunlight from a window, light wooden countertop, a clear plastic food storage container with a lid as the main item, a small dish rack and a white dish towel in the soft background, warm cozy tone, bottom third of the frame plain empty countertop",
+  "cover_image_prompt": "A cute 3D animated character version of a plastic food storage container stained with red kimchi color, big expressive eyes, worried face and tiny arms, sitting on a sunny kitchen counter by the window, realistic warm kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "담기 전 기름 코팅",
+      "lines": [
+        "담기 전 식용유 1작은술 바르세요",
+        "국물이 스며드는 걸 막아줘요"
+      ],
+      "note": "",
+      "image_prompt": "A hand rubbing a little cooking oil inside the empty plastic container with a paper towel, a small oil bottle beside it"
+    },
+    {
+      "title": "씻기 전 국물 닦기",
+      "lines": [
+        "씻기 전 키친타올로 국물 닦아요",
+        "붉은 색소가 덜 남아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand wiping red kimchi juice from the inside of the container with a paper towel, a little leftover kimchi on a plate nearby"
+    },
+    {
+      "title": "베이킹소다 불리기",
+      "lines": [
+        "따뜻한 물에 소다 1큰술, 1시간",
+        "색과 냄새가 함께 빠져요"
+      ],
+      "note": "뜨거운 물은 변형되니 따뜻한 물로",
+      "image_prompt": "A container filled with warm water and baking soda soaking on the counter, a spoon and a small baking soda jar beside it"
+    },
+    {
+      "title": "햇볕에 말리기",
+      "lines": [
+        "뚜껑 열어 햇볕에 반나절 두세요",
+        "햇빛이 붉은 색을 옅게 해줘요"
+      ],
+      "note": "오래 두면 변형될 수 있어요",
+      "image_prompt": "The clean open container and its lid placed upside down on the sunny window sill, bright sunlight shining through"
+    },
+    {
+      "title": "한 김 식혀 담기",
+      "lines": [
+        "뜨거운 음식은 한 김 식혀 담아요",
+        "열 받은 용기에 색이 더 배요"
+      ],
+      "note": "내열 표시도 꼭 확인하세요",
+      "image_prompt": "A hand holding a spoon over a pot of steaming red stew cooling next to an empty container on the counter"
+    },
+    {
+      "title": "김치는 유리용기에",
+      "lines": [
+        "김치는 유리 밀폐용기에 담으세요",
+        "색과 냄새가 거의 안 배요"
+      ],
+      "note": "",
+      "image_prompt": "A glass airtight container filled with fresh kimchi on the counter, a hand closing the lid"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "철수세미로 박박 문지르기",
+      "흠집 사이로 색이 더 깊이 배요",
+      "락스는 다른 세제와 섞지 마세요"
+    ],
+    "image_prompt": "A steel wool scrubber, a bottle of bleach and a stained plastic container placed on the counter, no people"
+  },
+  "save_line": "김치 담은 반찬통 닦는 친구한테 보내주세요",
+  "caption": "반찬통 김치물 빼는 법, 1년 넘게 몰랐어요 😅\n붉은 물 든 반찬통, 6가지로 정리했어요.\n담기 전 식용유 1작은술, 베이킹소다 1큰술 1시간 불리기가 핵심이에요.\n햇볕 반나절과 유리용기까지 알아두면 편해요.\n저장해두고 김치 담은 반찬통 씻을 때 꺼내보세요.\n반찬통 김치물이 고민인 가족·친구에게 보내주세요.\n여러분 집 반찬통은 무슨 색으로 물들었나요?",
+  "hook": "반찬통 김치물은 왜 안 빠져요?",
+  "hashtags": [
+    "#반찬통",
+    "#김치물빼기",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "kimchi plastic container kitchen",
+  "stake": {
+    "title": "박박 문지르면 더 배요",
+    "lines": [
+      "플라스틱 표면의 작은 틈에",
+      "기름과 붉은 색소가 스며들어요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "반찬통 김치물은 왜 안 빠져요?",
+      "score": 90
+    },
+    {
+      "formula": 22,
+      "text": "김치물, 박박 문지르면 더 배요",
+      "score": 78
+    },
+    {
+      "formula": 10,
+      "text": "반찬통 김치물, 1시간이면 끝",
+      "score": 76
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 반찬통 김치물 걱정 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1270,
+    "has_photo": false
+  }
+}
