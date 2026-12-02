@@ -1,0 +1,135 @@
+{
+  "id": "20261202-1730",
+  "created_at": "2026-12-02T14:01:38.047995+09:00",
+  "publish_at": "2026-12-02T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "인덕션에 쓸 수 있는 냄비·팬 소재별 사용 가능 여부 총정리",
+  "kind": "가전 꿀팁",
+  "angle": "가스레인지에서 인덕션으로 갈아타는 집이 늘어나는 요즘, 쓰던 냄비를 그대로 써도 되는지 한눈에 비교해요",
+  "top_badge": "냄비 사기 전 저장!",
+  "title": [
+    "인덕션 바꿨는데",
+    "냄비 사용 여부 10"
+  ],
+  "highlight": "사용 여부",
+  "basis": "자성 원리 기준 · 인덕션 겸용 표시 확인",
+  "items": [
+    {
+      "name": "주물 냄비",
+      "badge": "O 가능",
+      "hint": "철 성분 자성",
+      "detail": "철이라 자석이 붙어 인덕션에 잘 맞아요",
+      "emoji": "🍲",
+      "icon_prompt": "a cast iron pot"
+    },
+    {
+      "name": "무쇠 팬",
+      "badge": "O 가능",
+      "hint": "자석 잘 붙음",
+      "detail": "무쇠는 자성이 강해 열이 잘 올라가요",
+      "emoji": "🍳",
+      "icon_prompt": "a cast iron skillet"
+    },
+    {
+      "name": "법랑 냄비",
+      "badge": "O 가능",
+      "hint": "철 바탕 법랑",
+      "detail": "속이 철이라 가능, 겸용 표시를 확인해요",
+      "emoji": "🥘",
+      "icon_prompt": "an enamel cooking pot"
+    },
+    {
+      "name": "3중 스텐",
+      "badge": "O 가능",
+      "hint": "인덕션 겸용 표시",
+      "detail": "바닥에 겸용 표시가 있으면 안심이에요",
+      "emoji": "🫕",
+      "icon_prompt": "a stainless steel pot"
+    },
+    {
+      "name": "일반 스텐",
+      "badge": "△ 확인",
+      "hint": "자석 붙어야 가능",
+      "detail": "바닥에 자석이 붙으면 쓸 수 있어요",
+      "emoji": "🧲",
+      "icon_prompt": "a magnet and a stainless steel pan"
+    },
+    {
+      "name": "알루미늄",
+      "badge": "X 불가",
+      "hint": "겸용 표시 없으면",
+      "detail": "자성이 없어 겸용 표시가 없으면 안 돼요",
+      "emoji": "🥫",
+      "icon_prompt": "an aluminum pot"
+    },
+    {
+      "name": "구리 냄비",
+      "badge": "X 불가",
+      "hint": "자성 없음",
+      "detail": "구리는 자석이 안 붙어 열이 안 올라가요",
+      "emoji": "🟠",
+      "icon_prompt": "a copper pot"
+    },
+    {
+      "name": "유리 냄비",
+      "badge": "X 불가",
+      "hint": "내열유리도 동일",
+      "detail": "유리는 자성이 없어 인덕션에서 안 데워져요",
+      "emoji": "🫙",
+      "icon_prompt": "a glass pot"
+    },
+    {
+      "name": "뚝배기",
+      "badge": "X 불가",
+      "hint": "도기 재질",
+      "detail": "도기라 자성이 없어서 가열되지 않아요",
+      "emoji": "🍲",
+      "icon_prompt": "a korean earthenware pot"
+    },
+    {
+      "name": "세라믹",
+      "badge": "X 불가",
+      "hint": "도자기 재질",
+      "detail": "자성이 없어 인덕션에서는 쓸 수 없어요",
+      "emoji": "🍵",
+      "icon_prompt": "a ceramic cooking pot"
+    }
+  ],
+  "save_tile": [
+    "냄비 살 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "사기 전 체크",
+    "lines": [
+      "바닥에 자석 대기",
+      "겸용 표시 확인"
+    ]
+  },
+  "footer_line": "저장해두고 냄비 살 때 꺼내보세요",
+  "footer_highlight": "냄비 살 때",
+  "warning": {
+    "title": "이건 하지 마세요",
+    "lines": [
+      "빈 냄비를 오래 가열하지 마세요",
+      "겸용 표시 없는 냄비는 쓰지 마세요",
+      "바닥이 휜 냄비는 쓰지 마세요"
+    ]
+  },
+  "save_line": "저장해두고 냄비 고를 때 보세요",
+  "caption": "인덕션으로 바꾸고 나서 쓰던 냄비가 되는지 몰라서 한참 헤맸어요 😅\n\n인덕션에 쓸 수 있는 냄비·팬 소재별로 정리했어요\n자석이 붙는지가 가장 쉬운 기준이에요\n\n주물 냄비: O 가능 · 철이라 자석이 잘 붙어요\n무쇠 팬: O 가능 · 자성이 강해 열이 잘 올라가요\n법랑 냄비: O 가능 · 철 바탕이면 가능해요\n3중 스텐: O 가능 · 겸용 표시를 확인하세요\n일반 스텐: △ 확인 · 바닥에 자석이 붙어야 해요\n알루미늄: X 불가 · 겸용 표시가 없으면 안 돼요\n구리 냄비: X 불가 · 자석이 안 붙어요\n유리 냄비: X 불가 · 자성이 없어요\n뚝배기: X 불가 · 도기라 가열이 안 돼요\n세라믹: X 불가 · 자성이 없어요\n\n기준은 자성 원리와 인덕션 겸용 표시예요, 제품 설명서도 꼭 확인하세요\n저장해두고 냄비 살 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n여러분 집 냄비 중 인덕션에 되는 건 몇 개예요?",
+  "hashtags": [
+    "#인덕션냄비",
+    "#인덕션사용법",
+    "#주방꿀팁",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 Cloudflare 무료",
+  "message": {
+    "message_id": 1242,
+    "has_photo": false
+  }
+}
