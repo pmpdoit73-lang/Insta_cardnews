@@ -59,6 +59,16 @@
       "format": "skill",
       "title": "붉은 김치물 싹 빼는 반찬통 관리법 6",
       "hook": "반찬통 김치물은 왜 안 빠져요?"
+    },
+    {
+      "at": "2026-12-04 07:02",
+      "kind": "publish_failed",
+      "detail": "사진 업로드 실패 (litterbox: 500 Server Error: Internal Server Error for url: https://litterbox.catbox.moe/resources/internals/ap / uguu: HTTPSConnectionPool(host='uguu.se', port=443): Max retries exceeded with url: /upload (Caused by Nam / tmpfiles: HTTPSConnectionPool(host='tmpfiles.org', port=443): Read",
+      "draft": "20261204-0700",
+      "slot": "07:00",
+      "format": "list",
+      "title": "전기요금 줄이는 건조기 관리법 7",
+      "hook": "건조기 필터 안 비우면 손해"
     }
   ],
   "last_review": "2026-11-29"
