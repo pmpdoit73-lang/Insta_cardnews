@@ -2,7 +2,7 @@
   "id": "20261203-1200",
   "created_at": "2026-12-03T08:02:48.419478+09:00",
   "publish_at": "2026-12-03T12:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "handle": "@salim.kkultip",
   "format": "skill",
   "issue": "반찬통 김치물 빼는 관리법",
@@ -121,5 +121,6 @@
   "message": {
     "message_id": 1270,
     "has_photo": false
-  }
+  },
+  "error": "인스타가 사진·영상을 처리하지 못했어요 (상태: ERROR)"
 }
