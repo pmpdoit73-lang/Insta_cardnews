@@ -106,5 +106,5 @@
     "message_id": 1283,
     "has_photo": false
   },
-  "error": "사진 업로드 실패 (litterbox: 500 Server Error: Internal Server Error for url: https://litterbox.catbox.moe/resources/internals/ap / uguu: HTTPSConnectionPool(host='uguu.se', port=443): Max retries exceeded with url: /upload (Caused by Nam / tmpfiles: HTTPSConnectionPool(host='tmpfiles.org', port=443): Read timed out. (read timeout=60))"
+  "error": "인스타가 사진·영상을 처리하지 못했어요 (상태: ERROR)"
 }
