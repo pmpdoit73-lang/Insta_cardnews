@@ -1,0 +1,109 @@
+{
+  "id": "20261204-0700",
+  "created_at": "2026-12-03T21:01:59.314216+09:00",
+  "publish_at": "2026-12-04T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "겨울철 건조기 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "12월은 빨래가 안 마르는 계절이라 건조기를 매일 돌리는 집이 많아요. 필터와 물통만 챙겨도 전기요금과 건조 시간을 줄일 수 있어서 골랐어요.",
+  "title": [
+    "전기요금 줄이는",
+    "건조기 관리법 7"
+  ],
+  "highlight": "전기요금",
+  "subtitle": "필터 비우기, 자꾸 깜빡하죠?",
+  "scene": "Bright Korean home laundry corner next to the kitchen, a white front-load dryer with its door slightly open on a light wood countertop-height shelf, soft warm winter morning sunlight from a window on the left, a woven basket of folded towels, clean simple lower third of the frame, no people, no text",
+  "cover_image_prompt": "The white front-load dryer in the sunny Korean laundry corner with a stack of fluffy warm towels fresh from the drum on the counter in front, soft morning light, cozy and bright, empty simple lower third",
+  "tips": [
+    {
+      "title": "필터 매번 비우기",
+      "lines": [
+        "건조 끝날 때마다 필터 먼지 떼기",
+        "막히면 건조 시간이 길어져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pulling a gray lint filter out of the dryer, a soft layer of lint on the filter, towels nearby"
+    },
+    {
+      "title": "필터 물세척",
+      "lines": [
+        "월 1회 미지근한 물로 헹궈요",
+        "보이지 않는 막힘이 풀려요"
+      ],
+      "note": "완전히 말린 뒤 끼우세요",
+      "image_prompt": "A lint filter held under a gentle stream of lukewarm water in a sink next to the shelf, bright sunlight on the water"
+    },
+    {
+      "title": "응축수통 비우기",
+      "lines": [
+        "사용 후 물통 물을 버리세요",
+        "넘치면 건조가 멈출 수 있어요"
+      ],
+      "note": "배수 호스형은 해당 없어요",
+      "image_prompt": "A hand carrying a small clear water tank from the dryer toward a sink, water visible inside"
+    },
+    {
+      "title": "빨래는 70%만",
+      "lines": [
+        "드럼 용량의 70%만 넣으세요",
+        "바람이 돌아야 잘 마르고 덜 구겨져요"
+      ],
+      "note": "",
+      "image_prompt": "The dryer drum filled loosely about two thirds with colorful clothes, door open, a hand holding the door"
+    },
+    {
+      "title": "탈수 한 번 더",
+      "lines": [
+        "세탁 후 탈수를 한 번 더 하세요",
+        "물기가 줄어 건조 시간이 짧아져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand lifting a wrung-out damp towel out of a washing machine drum into a laundry basket on the shelf"
+    },
+    {
+      "title": "마른 수건 넣기",
+      "lines": [
+        "마른 수건 1~2장을 함께 넣어요",
+        "수건이 습기를 머금어 도와줘요"
+      ],
+      "note": "너무 많이 넣진 마세요",
+      "image_prompt": "A hand placing a dry white towel on top of damp clothes inside the open dryer drum"
+    },
+    {
+      "title": "문 열어 말리기",
+      "lines": [
+        "사용 후 문을 열어 말려 두세요",
+        "내부 습기와 냄새를 막아줘요"
+      ],
+      "note": "",
+      "image_prompt": "The dryer with its door wide open and empty drum, morning sunlight streaming across the clean drum"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "식용유 묻은 행주·앞치마 금지",
+      "열이 쌓여 불이 날 수 있어요",
+      "필터 없이 돌리지 마세요"
+    ],
+    "image_prompt": "On the shelf beside the dryer a greasy-looking kitchen cloth, an apron and a bottle of cooking oil placed apart, with an empty lint filter slot, no people, no text"
+  },
+  "save_line": "저장해두고 빨래 돌릴 때 꺼내보세요",
+  "caption": "건조기 관리법, 필터만 비우면 끝인 줄 알았어요 😅\n건조기 필터는 사용할 때마다 비워 주세요.\n월 1회 물세척하고 완전히 말려서 끼우면 돼요.\n빨래는 70%만 넣고 탈수를 한 번 더 하면 건조 시간이 줄어요.\n식용유 묻은 행주는 건조기에 넣지 마세요.\n저장해두고 빨래 돌릴 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 건조기 필터를 얼마나 자주 비우세요?",
+  "hook": "건조기 필터 안 비우면 손해",
+  "hashtags": [
+    "#건조기관리",
+    "#건조기청소",
+    "#가전꿀팁",
+    "#살림꿀팁",
+    "#겨울살림"
+  ],
+  "photo_query": "laundry dryer home",
+  "image_note": "1번 사진 준비 실패, 2번 Cloudflare 무료, 3번 Cloudflare 무료, 4번 Cloudflare 무료, 5번 Cloudflare 무료, 6번 Cloudflare 무료, 7번 Cloudflare 무료, 8번 Cloudflare 무료, 9번 Cloudflare 무료",
+  "message": {
+    "message_id": 1283,
+    "has_photo": false
+  }
+}
