@@ -1,0 +1,125 @@
+{
+  "id": "20261204-1200",
+  "created_at": "2026-12-04T08:02:35.420119+09:00",
+  "publish_at": "2026-12-04T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "유리잔 흰 얼룩 없애는 요령",
+  "kind": "주방 꿀팁",
+  "angle": "수돗물 경도 확인법 기사가 나온 요즘, 겨울철 손님상·송년 모임을 앞두고 유리잔 흰 얼룩이 더 눈에 띄는 때라 골랐어요",
+  "title": [
+    "유리잔 흰 얼룩 싹",
+    "없애는 요령 6"
+  ],
+  "highlight": "흰 얼룩",
+  "subtitle": "분명 깨끗이 씻었는데 뿌옇죠?",
+  "scene": "A bright Korean home kitchen with a light wood countertop, a clear drinking glass as the hero item standing on a folded white cotton cloth, a small dish rack and a bottle of white vinegar in the background, soft morning sunlight from a window on the left, warm and clean mood, bottom third of the frame plain empty counter",
+  "cover_image_prompt": "A cute 3D animated character version of a clear drinking glass with big expressive eyes, a worried face with a cloudy white spotted cheek and tiny arms, standing on a bright kitchen counter by a sunny window, realistic warm kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "식초 키친타월 팩",
+      "lines": [
+        "식초 적신 키친타월 5분 올려요",
+        "석회 물때가 부드럽게 풀려요"
+      ],
+      "note": "락스와 절대 섞지 마세요",
+      "image_prompt": "A hand wrapping a vinegar-soaked paper towel around the clear glass on the counter, small bottle of vinegar beside it"
+    },
+    {
+      "title": "헹군 뒤 3분 안에",
+      "lines": [
+        "헹군 직후 마른 천으로 닦아요",
+        "물방울 말라붙기 전에 잡아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand wiping the clear glass with a dry white cotton cloth right after rinsing, a few water drops on the glass"
+    },
+    {
+      "title": "컵 비스듬히 말리기",
+      "lines": [
+        "컵은 비스듬히 세워 말려요",
+        "고인 물이 없어 얼룩이 덜해요"
+      ],
+      "note": "",
+      "image_prompt": "The clear glass tilted upside down on a small dish rack edge, sunlight shining through it, drying cloth beneath"
+    },
+    {
+      "title": "마지막 헹굼 정수물",
+      "lines": [
+        "마지막 한 번은 정수물로 헹궈요",
+        "수돗물 속 미네랄이 덜 남아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand holding the clear glass under a gentle stream from a water purifier tap on the counter"
+    },
+    {
+      "title": "세제는 적게 두 번",
+      "lines": [
+        "세제는 한 방울만, 2번 헹궈요",
+        "남은 거품막이 뿌옇게 만들어요"
+      ],
+      "note": "",
+      "image_prompt": "A soft sponge with a tiny bit of dish soap foam beside the clear glass, a hand rinsing it in the sink"
+    },
+    {
+      "title": "지워지나 먼저 확인",
+      "lines": [
+        "식초 닿은 곳 문질러 보세요",
+        "지워지면 물때, 안 지워지면 흠집"
+      ],
+      "note": "흠집은 더 문지르지 마세요",
+      "image_prompt": "A hand holding a half-wiped clear glass up to sunlight to check the spots, vinegar cloth beside it"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "락스와 식초 함께 쓰지 마세요",
+      "철수세미로 문지르지 마세요",
+      "유독가스·흠집 때문이에요"
+    ],
+    "image_prompt": "A steel wool scrubber and a bleach bottle placed far from a vinegar bottle on the counter, with the clear glass in the center, no text"
+  },
+  "save_line": "뿌연 컵 때문에 속상한 친구한테 보내주세요",
+  "caption": "유리잔 흰 얼룩, 닦아도 닦아도 안 없어졌어요 😅\n식초 5분 팩부터 마지막 정수물 헹굼까지 6가지 요령을 모았어요.\n헹군 뒤 3분 안에 닦는 것만 해도 얼룩이 확 줄어요.\n식초에 지워지면 물때, 안 지워지면 흠집이에요.\n저장해두고 컵이 뿌옇게 보일 때 꺼내보세요, 유리잔 얼룩 고민하는 가족·친구에게 보내주세요.\n여러분 집 유리잔은 깨끗하세요?",
+  "hook": "유리잔 흰 얼룩, 왜 자꾸 생겨요?",
+  "hashtags": [
+    "#유리잔얼룩",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#물때제거"
+  ],
+  "photo_query": "glass cup kitchen counter",
+  "stake": {
+    "title": "흰 얼룩, 왜 생길까요",
+    "lines": [
+      "수돗물 속 미네랄이 마르며 남아요",
+      "안 닦으면 쌓여 컵이 뿌옇게 돼요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "유리잔 흰 얼룩, 왜 자꾸 생겨요?",
+      "score": 88
+    },
+    {
+      "formula": 10,
+      "text": "뿌연 컵, 식초 5분이면 끝",
+      "score": 80
+    },
+    {
+      "formula": 2,
+      "text": "컵 헹군 뒤 그대로 두기 그만",
+      "score": 70
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 유리잔 흰 얼룩 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1299,
+    "has_photo": false
+  }
+}
