@@ -1,0 +1,135 @@
+{
+  "id": "20261204-1730",
+  "created_at": "2026-12-04T14:01:21.426241+09:00",
+  "publish_at": "2026-12-04T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "냉장고 식재료 보관 온도·위치 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "겨울엔 실온 보관이 편하지만 난방으로 실내가 따뜻해져 식재료가 상하기 쉬워서, 냉장·냉동 보관 온도 기준을 한눈에 정리했어요.",
+  "top_badge": "장보기 전 저장하세요!",
+  "title": [
+    "넣는 칸 헷갈리는 식재료",
+    "냉장고 칸별 위치 10"
+  ],
+  "highlight": "칸별 위치",
+  "basis": "식약처 권장 냉장 5℃ 이하·냉동 -18℃ 이하 기준",
+  "items": [
+    {
+      "name": "냉장실",
+      "badge": "5℃ 이하",
+      "hint": "식약처 권장 온도",
+      "detail": "냉장실 온도는 5℃ 이하로 맞춰요",
+      "emoji": "🧊",
+      "icon_prompt": "a refrigerator with the door slightly open"
+    },
+    {
+      "name": "냉동실",
+      "badge": "-18℃",
+      "hint": "이하로 유지",
+      "detail": "냉동실은 -18℃ 이하로 유지해요",
+      "emoji": "❄️",
+      "icon_prompt": "a freezer drawer with frozen food bags"
+    },
+    {
+      "name": "달걀",
+      "badge": "냉장",
+      "hint": "문칸 말고 안쪽",
+      "detail": "문칸은 온도 변화가 커서 안쪽에 둬요",
+      "emoji": "🥚",
+      "icon_prompt": "a carton of fresh eggs"
+    },
+    {
+      "name": "우유",
+      "badge": "냉장",
+      "hint": "문칸 말고 안쪽",
+      "detail": "여닫을 때 온도가 오르니 안쪽 칸에 둬요",
+      "emoji": "🥛",
+      "icon_prompt": "a carton of milk"
+    },
+    {
+      "name": "생고기",
+      "badge": "냉장",
+      "hint": "맨 아래 칸",
+      "detail": "핏물이 아래로 흐르지 않게 밀폐해요",
+      "emoji": "🥩",
+      "icon_prompt": "raw beef in a sealed container"
+    },
+    {
+      "name": "생선",
+      "badge": "냉장",
+      "hint": "밀폐해 아래 칸",
+      "detail": "냄새가 번지지 않게 밀폐용기에 담아요",
+      "emoji": "🐟",
+      "icon_prompt": "a fresh fish on a plate with plastic wrap"
+    },
+    {
+      "name": "두부",
+      "badge": "냉장",
+      "hint": "물에 담가 밀폐",
+      "detail": "개봉 후엔 물에 담가 밀폐해 보관해요",
+      "emoji": "🧈",
+      "icon_prompt": "a block of tofu in a water container"
+    },
+    {
+      "name": "김치",
+      "badge": "냉장",
+      "hint": "안쪽 깊숙이",
+      "detail": "냄새가 배지 않게 밀폐용기에 담아요",
+      "emoji": "🥬",
+      "icon_prompt": "a kimchi container with lid"
+    },
+    {
+      "name": "냉동식품",
+      "badge": "냉동",
+      "hint": "한 번 녹이면 금지",
+      "detail": "녹인 식품은 다시 얼리지 않는 게 좋아요",
+      "emoji": "🧊",
+      "icon_prompt": "a bag of frozen dumplings"
+    },
+    {
+      "name": "남은 음식",
+      "badge": "냉장",
+      "hint": "식혀서 밀폐",
+      "detail": "한김 식힌 뒤 밀폐용기에 담아 넣어요",
+      "emoji": "🍱",
+      "icon_prompt": "a glass food container with leftovers"
+    }
+  ],
+  "save_tile": [
+    "장볼 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "보관 전 체크",
+    "lines": [
+      "냉장고 70%만 채우기",
+      "뜨거운 음식은 식혀서"
+    ]
+  },
+  "footer_line": "저장해두고 장보기 전 꺼내보세요",
+  "footer_highlight": "장보기 전",
+  "warning": {
+    "title": "이건 하지 마세요",
+    "lines": [
+      "뜨거운 음식 바로 넣기 ✗",
+      "한 번 녹인 식품 재냉동 ✗",
+      "냉장실 가득 채우기 ✗"
+    ]
+  },
+  "save_line": "저장해두고 정리할 때 보세요",
+  "caption": "냉장고 식재료 칸별 위치, 사실 저도 한참 헷갈렸어요 😅\n\n냉장고 칸별 위치와 보관 온도 정리했어요\n\n냉장실: 5℃ 이하 · 식약처 권장 온도\n냉동실: -18℃ · 이하로 유지\n달걀: 냉장 · 문칸 말고 안쪽에 보관\n우유: 냉장 · 문칸 말고 안쪽에 보관\n생고기: 냉장 · 맨 아래 칸에 밀폐\n생선: 냉장 · 밀폐해 아래 칸에 보관\n두부: 냉장 · 물에 담가 밀폐\n김치: 냉장 · 안쪽 깊숙이 밀폐\n냉동식품: 냉동 · 한 번 녹이면 재냉동 금지\n남은 음식: 냉장 · 식혀서 밀폐\n\n식약처 권장 기준이에요. 냉장고는 70%만 채우는 게 좋아요.\n\n저장해두고 장보기 전 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n\n여러분 집 냉장고 문칸엔 뭐가 제일 많아요?",
+  "hashtags": [
+    "#냉장고정리",
+    "#식재료보관",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#냉장고보관법"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 Cloudflare 무료",
+  "message": {
+    "message_id": 1303,
+    "has_photo": false
+  }
+}
