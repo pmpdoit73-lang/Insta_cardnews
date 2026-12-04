@@ -1,0 +1,125 @@
+{
+  "id": "20261205-1200",
+  "created_at": "2026-12-05T08:02:03.229732+09:00",
+  "publish_at": "2026-12-05T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "식기세척기 필터 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "식기세척기를 돌려도 그릇에서 냄새가 나는 이유는 바닥 필터에 낀 찌꺼기. 연말 모임 설거지가 늘어나는 12월에 맞는 주제",
+  "title": [
+    "냄새 싹 잡는",
+    "식기세척기 필터 관리법 6"
+  ],
+  "highlight": "냄새 싹",
+  "subtitle": "세척기 돌렸는데 쿰쿰하셨죠?",
+  "scene": "A bright Korean home kitchen in morning window light, a built-in white dishwasher with its door open and the lower rack pulled out, clean light wood countertop in the lower third, a small dish towel and a small brush nearby, warm and tidy",
+  "cover_image_prompt": "A cute 3D animated character version of a dishwasher with big expressive eyes, a sniffing worried face and tiny arms, door slightly open, in a realistic bright Korean kitchen with warm morning window light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain light wood counter",
+  "tips": [
+    {
+      "title": "바닥 필터 꺼내기",
+      "lines": [
+        "하단 바구니를 빼고 필터를 돌려 꺼내요",
+        "찌꺼기가 어디 있는지 눈으로 보여요"
+      ],
+      "note": "전원을 끄고 식은 뒤에 하세요",
+      "image_prompt": "A hand lifting the round bottom filter out of the dishwasher floor, rack pulled aside, a few food bits visible on the filter"
+    },
+    {
+      "title": "흐르는 물에 헹구기",
+      "lines": [
+        "필터를 미지근한 물에 30초 헹궈요",
+        "큰 찌꺼기부터 빼야 막히지 않아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand holding the dishwasher filter under running lukewarm water at the kitchen sink, window light on the water"
+    },
+    {
+      "title": "부드러운 솔로 닦기",
+      "lines": [
+        "칫솔로 필터 망을 구석구석 닦아요",
+        "세제 한 방울이면 기름막이 풀려요"
+      ],
+      "note": "철수세미는 망을 상하게 해요",
+      "image_prompt": "A hand scrubbing the mesh of the dishwasher filter with a soft toothbrush on the counter, one drop of dish soap beside it"
+    },
+    {
+      "title": "분무팔 구멍 확인",
+      "lines": [
+        "아래 분무팔 구멍을 이쑤시개로 뚫어요",
+        "물줄기가 고르게 나와 잘 씻겨요"
+      ],
+      "note": "",
+      "image_prompt": "A hand using a wooden toothpick to clear a hole of the dishwasher spray arm, the arm lifted and held over the counter"
+    },
+    {
+      "title": "문 고무패킹 닦기",
+      "lines": [
+        "젖은 행주로 문 고무패킹을 한 번 닦아요",
+        "물때와 곰팡이가 생기는 걸 막아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand wiping the rubber door gasket of the open dishwasher with a damp white cloth"
+    },
+    {
+      "title": "문 열어 말리기",
+      "lines": [
+        "세척 후 문을 10분 이상 열어 두세요",
+        "습기가 빠져 쿰쿰한 냄새가 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "The dishwasher door left wide open with clean dry dishes on the rack, morning sunlight streaming in through the window"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "필터 빼고 그냥 돌리지 마세요",
+      "찌꺼기가 배수구를 막아 고장 나요",
+      "세제 섞어 쓰는 것도 금물이에요"
+    ],
+    "image_prompt": "The dishwasher door open with its empty filter slot, an unplugged-looking bare floor, a metal scouring pad and two unlabeled detergent bottles placed on the counter"
+  },
+  "save_line": "설거지 쌓인 연말 집들이 앞둔 친구한테 보내주세요",
+  "caption": "식기세척기 필터 관리법, 1년 넘게 한 번도 안 꺼냈어요 😅\n그릇에서 쿰쿰한 냄새가 났던 이유는 바닥 필터 찌꺼기였어요.\n필터 헹구기 30초, 문 열어 10분 말리기만 해도 달라져요.\n분무팔 구멍과 고무패킹까지 6가지로 정리했어요.\n저장해두고 세척기 냄새날 때 꺼내보세요, 설거지 많은 가족·친구에게 보내주세요.\n여러분 집 식기세척기는 몇 년 됐어요?",
+  "hook": "식기세척기 돌렸는데 왜 냄새나요?",
+  "hashtags": [
+    "#식기세척기",
+    "#식기세척기청소",
+    "#주방꿀팁",
+    "#가전꿀팁"
+  ],
+  "photo_query": "dishwasher kitchen clean",
+  "stake": {
+    "title": "냄새의 범인은 필터예요",
+    "lines": [
+      "음식 찌꺼기가 필터에 쌓여 썩으면서",
+      "세척 때마다 물에 냄새가 배요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "식기세척기 돌렸는데 왜 냄새나요?",
+      "score": 88
+    },
+    {
+      "formula": 10,
+      "text": "세척기 냄새나면 5분이면 끝",
+      "score": 76
+    },
+    {
+      "formula": 3,
+      "text": "아무도 안 알려주는 세척기 필터",
+      "score": 70
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 식기세척기 냄새 끝",
+  "image_note": "8장 모두 제미나이",
+  "message": {
+    "message_id": 1329,
+    "has_photo": false
+  }
+}
