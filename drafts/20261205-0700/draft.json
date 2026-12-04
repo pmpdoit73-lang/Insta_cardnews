@@ -2,7 +2,7 @@
   "id": "20261205-0700",
   "created_at": "2026-12-04T21:02:45.119841+09:00",
   "publish_at": "2026-12-05T07:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "김치냉장고 김치 종류별 온도 설정법",
@@ -105,5 +105,6 @@
   "message": {
     "message_id": 1316,
     "has_photo": false
-  }
+  },
+  "error": "인스타가 사진·영상을 처리하지 못했어요 (상태: ERROR)"
 }
