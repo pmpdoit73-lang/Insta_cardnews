@@ -1,0 +1,109 @@
+{
+  "id": "20261205-0700",
+  "created_at": "2026-12-04T21:02:45.119841+09:00",
+  "publish_at": "2026-12-05T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "김치냉장고 김치 종류별 온도 설정법",
+  "kind": "가전 꿀팁",
+  "angle": "김장김치와 물김치의 김치냉장고 온도 설정이 다르다는 기사가 올라온 데다, 김장철인 12월이라 지금 가장 찾아볼 주제예요. 이미 다룬 '안 시게 보관'과 달리 김치 종류별 온도·위치·관리 요령으로 묶었어요.",
+  "title": [
+    "김치 맛 오래 지키는",
+    "김치냉장고 관리법 7"
+  ],
+  "highlight": "김치 맛",
+  "subtitle": "김치냉장고, 설정 그대로 쓰고 계시죠?",
+  "scene": "Bright Korean home kitchen in the morning, a white kimchi refrigerator with the lid slightly open on a light wood countertop, winter sunlight streaming through a side window, a few simple props like a clean dish towel and a small ceramic bowl, warm cozy tone, lower third of the frame is plain empty countertop, no text, no faces",
+  "cover_image_prompt": "The white kimchi refrigerator with its lid open in the same sunny kitchen, neatly stacked red kimchi containers visible inside, soft steam of cold air, plain countertop in the lower third",
+  "tips": [
+    {
+      "title": "종류별 온도 달리",
+      "lines": [
+        "김장김치와 물김치는 모드를 나눠요",
+        "종류마다 맛이 익는 속도가 달라요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pressing the control panel of the kimchi refrigerator, two containers of red kimchi and clear water kimchi sitting on the countertop beside it"
+    },
+    {
+      "title": "처음엔 숙성 모드",
+      "lines": [
+        "담근 김치는 처음 며칠 숙성 모드로",
+        "맛이 들고 나서 저장 모드로 바꿔요"
+      ],
+      "note": "숙성 기간은 모델 설명서를 확인하세요",
+      "image_prompt": "A glass container of freshly made red kimchi placed on the countertop next to the open kimchi refrigerator, a hand about to lift the lid"
+    },
+    {
+      "title": "김치통 8할만 채우기",
+      "lines": [
+        "통은 80% 정도만 채워 뚜껑을 닫아요",
+        "국물이 넘치지 않고 냉기도 잘 돌아요"
+      ],
+      "note": "",
+      "image_prompt": "A kimchi container filled about four-fifths with red kimchi on the countertop, a hand holding a wooden spoon pressing the kimchi down gently"
+    },
+    {
+      "title": "김치 꾹꾹 눌러 담기",
+      "lines": [
+        "국물에 잠기게 꾹 눌러 담아 덮어요",
+        "공기에 닿는 면이 적어야 덜 시어져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pressing a plastic sheet over kimchi inside a container on the countertop, red kimchi juice visible at the edges"
+    },
+    {
+      "title": "문 여는 횟수 줄이기",
+      "lines": [
+        "꺼낼 김치는 한 번에 한 통만 덜어요",
+        "문을 자주 열면 온도가 흔들려요"
+      ],
+      "note": "",
+      "image_prompt": "A small ceramic bowl of kimchi on the countertop, a hand closing the kimchi refrigerator lid"
+    },
+    {
+      "title": "냉장고 안쪽 닦기",
+      "lines": [
+        "한 달에 한 번 마른 행주로 물기를 닦아요",
+        "물기가 남으면 곰팡이와 냄새가 생겨요"
+      ],
+      "note": "전원 코드를 뽑고 닦으세요",
+      "image_prompt": "A hand wiping the inside edge of the kimchi refrigerator with a clean dry cloth, the lid open, sunlight on the countertop"
+    },
+    {
+      "title": "벽에서 5cm 띄우기",
+      "lines": [
+        "냉장고는 벽과 간격을 두고 놓아요",
+        "열이 잘 빠져 전기요금도 아껴요"
+      ],
+      "note": "설명서의 권장 간격을 먼저 확인하세요",
+      "image_prompt": "A hand placing a small folding ruler between the back of the kimchi refrigerator and the wall, bright kitchen corner"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "뜨거운 음식은 바로 넣지 마세요",
+      "내부 온도가 올라 김치가 빨리 시어요",
+      "문 주변에 물건을 쌓아 두지 마세요"
+    ],
+    "image_prompt": "A steaming hot pot and a stack of random items placed on the countertop next to the closed kimchi refrigerator, no text, no faces"
+  },
+  "save_line": "저장해두고 김장 김치 담글 때 꺼내보세요",
+  "caption": "김치냉장고 설정, 몇 년째 그대로 쓰고 있었어요 😅\n김장김치와 물김치는 맞는 온도가 서로 달라요.\n처음 숙성할 때와 저장할 때 모드도 나눠 써야 해요.\n통은 80%만 채우고 꾹 눌러 담으면 덜 시어져요.\n한 달에 한 번 안쪽을 닦아 주면 냄새도 줄어요.\n저장해두고 김장할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분 집 김치냉장고는 어떤 모드로 쓰세요?",
+  "hook": "김치냉장고, 이거 모르면 손해",
+  "hashtags": [
+    "#김치냉장고",
+    "#김치냉장고관리",
+    "#김장",
+    "#살림꿀팁",
+    "#가전꿀팁"
+  ],
+  "photo_query": "kimchi refrigerator kitchen",
+  "image_note": "9장 모두 제미나이",
+  "message": {
+    "message_id": 1316,
+    "has_photo": false
+  }
+}
