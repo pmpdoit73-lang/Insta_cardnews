@@ -1,0 +1,125 @@
+{
+  "id": "20261206-1200",
+  "created_at": "2026-12-06T08:01:40.589926+09:00",
+  "publish_at": "2026-12-06T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "에어프라이어 종이호일 활용법",
+  "kind": "가전 꿀팁",
+  "angle": "에어프라이어 종이호일이 왜 자꾸 날아가는지 원리부터 알려 주고, 겨울 간식과 구이를 자주 돌리는 지금 안전하게 쓰는 요령을 묶었어요",
+  "title": [
+    "날아가는 에어프라이어",
+    "종이호일 활용법 6"
+  ],
+  "highlight": "종이호일",
+  "subtitle": "호일이 둥둥 뜬 적 있으시죠?",
+  "scene": "A bright Korean home kitchen with a light wood countertop, a cream-colored air fryer with its basket on the counter, a small ceramic plate and a wooden spoon nearby, soft warm morning sunlight from a window on the left, simple plain counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a sheet of parchment paper with big expressive eyes, surprised face and tiny arms, floating up inside an open air fryer basket, realistic warm Korean kitchen lighting with morning window sun, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "음식 올려 고정하기",
+      "lines": [
+        "호일 위에 음식을 먼저 올리고 넣어요",
+        "열풍에 가벼운 종이가 안 떠요"
+      ],
+      "note": "",
+      "image_prompt": "A hand placing a few pieces of sweet potato onto parchment paper already lying in the air fryer basket"
+    },
+    {
+      "title": "예열은 호일 없이",
+      "lines": [
+        "예열은 빈 바스켓만 돌려요",
+        "빈 호일은 날려 열선에 닿아요"
+      ],
+      "note": "호일이 열선에 닿으면 위험해요",
+      "image_prompt": "An empty air fryer basket sliding into the air fryer, a folded sheet of parchment paper set aside on the counter"
+    },
+    {
+      "title": "바스켓보다 작게",
+      "lines": [
+        "가장자리 1cm 비워 깔아요",
+        "뜨거운 바람이 아래로 잘 돌아요"
+      ],
+      "note": "",
+      "image_prompt": "Hands trimming a sheet of parchment paper with kitchen scissors to fit slightly smaller than the round basket"
+    },
+    {
+      "title": "기름 많은 음식",
+      "lines": [
+        "삼겹살·닭다리는 호일 깔고 구워요",
+        "기름이 튀지 않아 청소가 쉬워요"
+      ],
+      "note": "",
+      "image_prompt": "Chicken drumsticks arranged on parchment paper inside the air fryer basket, glistening slightly"
+    },
+    {
+      "title": "구멍 난 호일",
+      "lines": [
+        "구멍 뚫린 에어프라이어용을 써요",
+        "바람길이 막히지 않아 잘 익어요"
+      ],
+      "note": "",
+      "image_prompt": "A sheet of perforated parchment paper with small holes held up in the sunlight beside the air fryer"
+    },
+    {
+      "title": "기름 밴 호일",
+      "lines": [
+        "기름 밴 호일은 한 번만 쓰세요",
+        "남은 기름에서 연기가 나요"
+      ],
+      "note": "",
+      "image_prompt": "A used oil-stained parchment paper being lifted out of the basket and dropped toward a small kitchen trash bin"
+    }
+  ],
+  "warning": {
+    "title": "호일 깔고 예열 금지",
+    "lines": [
+      "빈 호일을 넣고 예열하지 마세요",
+      "바람에 날려 열선에 닿을 수 있어요",
+      "바스켓을 꽉 덮는 것도 안 돼요"
+    ],
+    "image_prompt": "An air fryer on the counter with a crumpled sheet of parchment paper and an empty basket beside it, no people"
+  },
+  "save_line": "에어프라이어 갓 산 친구한테 보내주세요",
+  "caption": "에어프라이어 종이호일 활용법, 날려 먹고 나서야 알았어요 😅\n종이호일이 날아가는 이유는 열풍이 강하게 돌기 때문이에요.\n음식을 먼저 올리고, 예열은 호일 없이 하는 6가지 요령을 모았어요.\n기름 많은 음식엔 깔고, 기름 밴 호일은 한 번만 써요.\n저장해두고 에어프라이어 돌릴 때 꺼내보세요. 에어프라이어 쓰는 가족·친구에게 보내주세요.\n여러분은 에어프라이어를 일주일에 몇 번 쓰세요?",
+  "hook": "에어프라이어 종이호일 왜 자꾸 날아가요?",
+  "hashtags": [
+    "#에어프라이어",
+    "#에어프라이어종이호일",
+    "#가전꿀팁",
+    "#주방꿀팁"
+  ],
+  "photo_query": "air fryer parchment paper",
+  "stake": {
+    "title": "호일이 날아가는 이유",
+    "lines": [
+      "열풍이 위아래로 세게 돌아 가벼운 종이가 떠요",
+      "열선에 닿으면 타거나 위험해요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "에어프라이어 종이호일 왜 자꾸 날아가요?",
+      "score": 90
+    },
+    {
+      "formula": 2,
+      "text": "호일 깔고 예열 그만!",
+      "score": 78
+    },
+    {
+      "formula": 7,
+      "text": "호일 이렇게 쓰면 위험해요",
+      "score": 74
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 호일 날아갈 걱정 끝",
+  "image_note": "8장 모두 제미나이",
+  "message": {
+    "message_id": 1359,
+    "has_photo": false
+  }
+}
