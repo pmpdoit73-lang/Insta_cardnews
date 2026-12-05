@@ -2,7 +2,7 @@
   "id": "20261205-1730",
   "created_at": "2026-12-05T14:01:35.515020+09:00",
   "publish_at": "2026-12-05T17:30:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "handle": "@salim.kkultip",
   "format": "info",
   "issue": "전자레인지 용기 소재별 가능 여부 총정리",
@@ -123,5 +123,6 @@
   "message": {
     "message_id": 1333,
     "has_photo": false
-  }
+  },
+  "error": "인스타 17841439757805918/media 실패: The image format is not supported."
 }

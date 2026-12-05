@@ -139,6 +139,16 @@
       "format": "skill",
       "title": "냄새 싹 잡는 식기세척기 필터 관리법 6",
       "hook": "식기세척기 돌렸는데 왜 냄새나요?"
+    },
+    {
+      "at": "2026-12-05 17:32",
+      "kind": "publish_failed",
+      "detail": "인스타 17841439757805918/media 실패: The image format is not supported.",
+      "draft": "20261205-1730",
+      "slot": "17:30",
+      "format": "info",
+      "title": "이 용기 돌려도 될까? 전자레인지 소재 9",
+      "hook": ""
     }
   ],
   "last_review": "2026-11-29"
