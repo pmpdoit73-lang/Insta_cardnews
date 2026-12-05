@@ -2,7 +2,7 @@
   "id": "20261206-0700",
   "created_at": "2026-12-05T21:01:31.798900+09:00",
   "publish_at": "2026-12-06T07:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "겨울철 세탁기 관리법",
@@ -106,5 +106,6 @@
   "message": {
     "message_id": 1345,
     "has_photo": false
-  }
+  },
+  "error": "인스타가 사진·영상을 처리하지 못했어요 (상태: ERROR)"
 }
