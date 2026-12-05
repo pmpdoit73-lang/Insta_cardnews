@@ -1,0 +1,110 @@
+{
+  "id": "20261206-0700",
+  "created_at": "2026-12-05T21:01:31.798900+09:00",
+  "publish_at": "2026-12-06T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "겨울철 세탁기 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "겨울엔 빨래가 덜 마르고 세탁기 안에 습기가 남아 곰팡이·냄새가 쉽게 생겨서, 매일 하는 작은 관리가 중요한 계절이에요.",
+  "title": [
+    "곰팡이 막는",
+    "세탁기 관리법 7"
+  ],
+  "highlight": "곰팡이",
+  "subtitle": "세탁기 속은 안 보여서 미루셨죠?",
+  "scene": "Bright Korean home laundry corner next to a kitchen, a white front-load washing machine with its door slightly open, light wooden countertop beside it with a small basket, soft warm morning sunlight from a window on the left, clean and simple lower third, no text, no people",
+  "cover_image_prompt": "The white front-load washing machine with its door open in warm morning sunlight, a folded clean white towel on the light wooden countertop beside it, fresh and tidy mood, simple empty counter in the lower third",
+  "tips": [
+    {
+      "title": "고무패킹 닦기",
+      "lines": [
+        "빨래 후 고무패킹을 행주로 닦아요",
+        "물기가 남지 않아 곰팡이가 덜 생겨요"
+      ],
+      "note": "",
+      "image_prompt": "A hand wiping the rubber door gasket of the washing machine with a dry cloth"
+    },
+    {
+      "title": "문 열어 말리기",
+      "lines": [
+        "빨래 꺼낸 뒤 문을 열어 하루 말려요",
+        "통 속 습기가 빠져 냄새가 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "Washing machine door and detergent drawer both left open, sunlight shining into the empty drum"
+    },
+    {
+      "title": "세제 적정량",
+      "lines": [
+        "세제는 표기된 계량 눈금만큼만 넣어요",
+        "많이 넣으면 찌꺼기가 통에 남아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pouring liquid detergent into a measuring cap up to the marked line"
+    },
+    {
+      "title": "통세척 코스",
+      "lines": [
+        "한 달에 1번 통세척 코스를 돌려요",
+        "빨래 없이 돌려야 때가 잘 빠져요"
+      ],
+      "note": "세제는 설명서대로 쓰세요",
+      "image_prompt": "Finger pressing the drum-cleaning course button on the washing machine control panel, empty drum visible"
+    },
+    {
+      "title": "배수필터 비우기",
+      "lines": [
+        "전원을 끄고 배수필터를 열어 비워요",
+        "머리카락·먼지가 쌓이면 배수가 느려요"
+      ],
+      "note": "물이 나오니 수건을 깔아두세요",
+      "image_prompt": "Hand holding a small drain filter cap with lint, a towel laid on the floor under the washer"
+    },
+    {
+      "title": "세제통 씻기",
+      "lines": [
+        "세제통은 분리해 미지근한 물에 씻어요",
+        "굳은 세제가 빠져 냄새가 줄어요"
+      ],
+      "note": "분리 안 되는 모델은 겉만 닦아요",
+      "image_prompt": "Detergent drawer removed and held under gentle running water over a bright sink"
+    },
+    {
+      "title": "세탁망 쓰기",
+      "lines": [
+        "작은 빨래는 세탁망에 넣어 돌려요",
+        "양말이 배수구에 끼는 걸 막아요"
+      ],
+      "note": "",
+      "image_prompt": "Small socks being placed into a mesh laundry bag on the countertop"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "빨래를 가득 채워 돌리지 마세요",
+      "엉켜서 소음과 고장의 원인이 돼요",
+      "얼었을 땐 뜨거운 물 붓지 마세요",
+      "급한 온도 변화로 부품이 상해요"
+    ],
+    "image_prompt": "Washing machine drum stuffed full with clothes next to a steaming kettle on the counter, bright morning sunlight"
+  },
+  "save_line": "저장해두고 세탁기 냄새 날 때 꺼내보세요",
+  "caption": "세탁기 관리법, 저는 10년 넘게 빨래만 돌리고 속은 안 봤어요 😅\n겨울엔 습기가 빠지지 않아 곰팡이와 냄새가 더 쉽게 생겨요.\n고무패킹 닦기, 문 열어두기, 세제 적정량만 지켜도 달라져요.\n한 달에 1번 통세척과 배수필터 비우기도 잊지 마세요.\n저장해두고 세탁기 냄새 날 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분 집 세탁기는 몇 년 됐어요?",
+  "hook": "세탁기 속, 아직도 안 열어봤다면?",
+  "hashtags": [
+    "#세탁기관리",
+    "#세탁기청소",
+    "#살림꿀팁",
+    "#가전꿀팁",
+    "#곰팡이제거"
+  ],
+  "photo_query": "washing machine laundry",
+  "image_note": "9장 모두 제미나이",
+  "message": {
+    "message_id": 1345,
+    "has_photo": false
+  }
+}
