@@ -1,0 +1,127 @@
+{
+  "id": "20261205-1730",
+  "created_at": "2026-12-05T14:01:35.515020+09:00",
+  "publish_at": "2026-12-05T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "전자레인지 용기 소재별 가능 여부 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "겨울철 남은 국·찌개를 데워 먹는 일이 늘면서, 어떤 용기를 돌려도 되는지 헷갈리는 분들을 위해 골랐어요",
+  "top_badge": "데우기 전 저장하세요!",
+  "title": [
+    "이 용기 돌려도 될까?",
+    "전자레인지 소재 9"
+  ],
+  "highlight": "전자레인지",
+  "basis": "식약처 안내·제품 표시 기준 · 용기 바닥 확인",
+  "items": [
+    {
+      "name": "내열유리",
+      "badge": "O 가능",
+      "hint": "내열 표시 확인",
+      "detail": "뚜껑 밀폐 말고 살짝 열어 데워요",
+      "emoji": "🥣",
+      "icon_prompt": "a clear heat-resistant glass bowl"
+    },
+    {
+      "name": "도자기",
+      "badge": "O 가능",
+      "hint": "금테·은테 제외",
+      "detail": "금속 장식 없는 것만 사용해요",
+      "emoji": "🍚",
+      "icon_prompt": "a plain white ceramic bowl"
+    },
+    {
+      "name": "PP 반찬통",
+      "badge": "O 가능",
+      "hint": "전자레인지 표시",
+      "detail": "PP 표시와 뚜껑 열기 확인해요",
+      "emoji": "🍱",
+      "icon_prompt": "a plastic food container with a vented lid"
+    },
+    {
+      "name": "종이접시",
+      "badge": "△ 짧게",
+      "hint": "코팅 없는 것",
+      "detail": "짧게만 데우고 기름진 음식은 피해요",
+      "emoji": "🍽️",
+      "icon_prompt": "a plain paper plate"
+    },
+    {
+      "name": "일반 유리",
+      "badge": "△ 확인",
+      "hint": "내열 표시 필수",
+      "detail": "표시 없으면 깨질 수 있어 피해요",
+      "emoji": "🥛",
+      "icon_prompt": "a drinking glass tumbler"
+    },
+    {
+      "name": "스테인리스",
+      "badge": "X 불가",
+      "hint": "금속은 스파크",
+      "detail": "불꽃이 튈 수 있어 절대 안 돼요",
+      "emoji": "🥘",
+      "icon_prompt": "a stainless steel pot"
+    },
+    {
+      "name": "알루미늄호일",
+      "badge": "X 불가",
+      "hint": "스파크 위험",
+      "detail": "호일 용기도 옮겨 담아 데워요",
+      "emoji": "📦",
+      "icon_prompt": "a roll of aluminum foil"
+    },
+    {
+      "name": "금·은테 그릇",
+      "badge": "X 불가",
+      "hint": "장식이 금속",
+      "detail": "테두리 장식이 불꽃을 만들어요",
+      "emoji": "🍵",
+      "icon_prompt": "a porcelain plate with a gold rim"
+    },
+    {
+      "name": "스티로폼",
+      "badge": "X 불가",
+      "hint": "열에 변형돼요",
+      "detail": "일회용 용기는 옮겨 담아요",
+      "emoji": "🥡",
+      "icon_prompt": "a white foam takeout container"
+    }
+  ],
+  "save_tile": [
+    "데우기 전에",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "돌리기 전 체크",
+    "lines": [
+      "바닥 표시 확인",
+      "뚜껑은 살짝 열기"
+    ]
+  },
+  "footer_line": "저장해두고 데울 때 꺼내보세요",
+  "footer_highlight": "저장해두고",
+  "warning": {
+    "title": "이건 절대 돌리지 마세요",
+    "lines": [
+      "금속 용기·호일은 불꽃이 튀어요",
+      "금·은테 그릇도 안 돼요",
+      "표시 없는 용기는 옮겨 담아요"
+    ]
+  },
+  "save_line": "저장해두고 데울 때 확인하세요",
+  "caption": "전자레인지 용기 소재, 그동안 대충 눈대중으로 돌렸어요 😅\n\n전자레인지 소재별 가능 여부 정리했어요\n\n내열유리: O 가능 · 내열 표시 확인하고 뚜껑은 살짝 열어요\n도자기: O 가능 · 금테·은테만 아니면 돼요\nPP 반찬통: O 가능 · PP 표시와 뚜껑 열기 확인해요\n종이접시: △ 짧게 · 코팅 없는 것만 짧게 데워요\n일반 유리: △ 확인 · 내열 표시 없으면 깨질 수 있어요\n스테인리스: X 불가 · 금속은 불꽃이 튈 수 있어요\n알루미늄호일: X 불가 · 옮겨 담아 데우세요\n금·은테 그릇: X 불가 · 장식이 불꽃을 만들어요\n스티로폼: X 불가 · 열에 변형되니 옮겨 담아요\n\n기준은 식약처 안내와 용기 표시예요. 표시가 없으면 옮겨 담는 게 안전해요.\n\n저장해두고 음식 데울 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n\n여러분 집엔 어떤 용기를 제일 자주 쓰세요?",
+  "hashtags": [
+    "#전자레인지",
+    "#전자레인지용기",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#가전꿀팁"
+  ],
+  "image_note": "그림 9개 중 제미나이 9개, 캐릭터 제미나이",
+  "message": {
+    "message_id": 1333,
+    "has_photo": false
+  }
+}
