@@ -2,7 +2,7 @@
   "id": "20261207-0700",
   "created_at": "2026-12-06T21:04:04.885233+09:00",
   "publish_at": "2026-12-07T07:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "에어프라이어 오븐형 활용법",
@@ -114,5 +114,6 @@
   "message": {
     "message_id": 1379,
     "has_photo": false
-  }
+  },
+  "error": "인스타가 사진·영상을 처리하지 못했어요 (상태: ERROR)"
 }
