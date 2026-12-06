@@ -174,6 +174,16 @@
       "format": "skill",
       "title": "날아가는 에어프라이어 종이호일 활용법 6",
       "hook": "에어프라이어 종이호일 왜 자꾸 날아가요?"
+    },
+    {
+      "at": "2026-12-06 17:31",
+      "kind": "publish_failed",
+      "detail": "인스타 17841439757805918/media 실패: The image format is not supported.",
+      "draft": "20261206-1730",
+      "slot": "17:30",
+      "format": "info",
+      "title": "이거 넣어도 되나? 에어프라이어 소재 10",
+      "hook": ""
     }
   ],
   "last_review": "2026-11-29"
