@@ -1,0 +1,118 @@
+{
+  "id": "20261207-0700",
+  "created_at": "2026-12-06T21:04:04.885233+09:00",
+  "publish_at": "2026-12-07T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "에어프라이어 오븐형 활용법",
+  "kind": "가전 꿀팁",
+  "angle": "오븐형 에어프라이어 신제품이 계속 나오는 요즘, 겨울 집밥과 연말 모임 요리에 오븐 기능을 제대로 쓰는 요령이 궁금해지는 시기예요",
+  "title": [
+    "오븐형 하나로 끝내는",
+    "에어프라이어 활용법 8"
+  ],
+  "highlight": "오븐형",
+  "subtitle": "넣고 돌리기만 하고 계셨죠?",
+  "scene": "A bright Korean home kitchen in morning winter sunlight from a window, a cream-colored oven-type air fryer with a glass door sitting on a light wood countertop, a small white ceramic plate, a wooden spatula and a folded linen cloth nearby, clean simple countertop, warm cozy tone",
+  "cover_image_prompt": "The cream oven-type air fryer on the light wood countertop with its rack pulled out slightly, holding golden roasted vegetables on a tray, soft morning sunlight from the window, empty simple countertop in the lower third",
+  "tips": [
+    {
+      "title": "예열 3분 먼저",
+      "lines": [
+        "180도로 3분 예열 후 넣으세요",
+        "겉은 바삭하고 속은 촉촉해져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pressing the preheat button area of the air fryer, a tray of sliced sweet potatoes waiting on the counter beside it"
+    },
+    {
+      "title": "단은 중간 칸",
+      "lines": [
+        "음식은 가운데 칸에 올리세요",
+        "열이 고르게 돌아 덜 타요"
+      ],
+      "note": "히터에 너무 가깝게 두지 마세요",
+      "image_prompt": "A hand sliding a rack with chicken drumsticks into the middle level of the oven-type air fryer"
+    },
+    {
+      "title": "중간에 뒤집기",
+      "lines": [
+        "굽는 시간 절반쯤에 한 번 뒤집어요",
+        "양면이 고르게 노릇해져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand using tongs to flip pieces of salmon on the tray, the oven door open slightly"
+    },
+    {
+      "title": "겹치지 않게",
+      "lines": [
+        "재료는 한 겹으로 펼쳐 담으세요",
+        "뜨거운 바람이 닿아 눅눅하지 않아요"
+      ],
+      "note": "",
+      "image_prompt": "Sliced potatoes spread out in a single layer on a tray on the counter next to the air fryer"
+    },
+    {
+      "title": "기름은 분무로",
+      "lines": [
+        "식용유는 분무기로 살짝만 뿌리세요",
+        "기름 양이 줄어 한결 가벼워요"
+      ],
+      "note": "",
+      "image_prompt": "A hand spraying oil lightly over broccoli and mushrooms on a tray, a small spray bottle in view"
+    },
+    {
+      "title": "남은 밥 데우기",
+      "lines": [
+        "식은 치킨은 150도로 5분 데워요",
+        "튀김옷이 다시 바삭해져요"
+      ],
+      "note": "",
+      "image_prompt": "A plate of leftover fried chicken being placed on a tray in front of the open air fryer"
+    },
+    {
+      "title": "빵·떡 구워 먹기",
+      "lines": [
+        "식빵이나 떡은 160도로 3분 구워요",
+        "겉바속촉 간식이 금방 완성돼요"
+      ],
+      "note": "",
+      "image_prompt": "Slices of bread and rice cakes on a tray, golden toasted, beside the air fryer on the counter"
+    },
+    {
+      "title": "부스러기 바로 비우기",
+      "lines": [
+        "식은 뒤 하단 부스러기를 털어내세요",
+        "다음 요리에서 연기가 덜 나요"
+      ],
+      "note": "전원을 끄고 식힌 뒤에 만지세요",
+      "image_prompt": "A hand pulling out the crumb tray of the air fryer over a small bowl, a soft cloth on the counter"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "종이호일을 예열 때 깔지 마세요",
+      "바람에 날려 히터에 닿을 수 있어요",
+      "음식을 올려 눌러 둔 뒤 쓰세요"
+    ],
+    "image_prompt": "A sheet of parchment paper, a metal bowl and a plastic container placed on the counter beside the closed air fryer, bright morning light"
+  },
+  "save_line": "저장해두고 오븐 요리할 때 꺼내보세요",
+  "caption": "에어프라이어, 오븐형인데도 1년 동안 그냥 돌리기만 했어요 😅\n예열 3분, 가운데 칸, 중간에 뒤집기만 지켜도 결과가 달라져요.\n재료는 한 겹으로 펼치고 기름은 분무로 살짝만 뿌려요.\n식은 치킨도 150도 5분이면 다시 바삭해져요.\n저장해두고 오븐 요리할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분 집 에어프라이어는 몇 년 됐어요?",
+  "hook": "오븐형 에어프라이어, 이거 모르면 손해",
+  "hashtags": [
+    "#에어프라이어",
+    "#에어프라이어활용법",
+    "#오븐형에어프라이어",
+    "#주방꿀팁",
+    "#가전꿀팁"
+  ],
+  "photo_query": "air fryer kitchen",
+  "image_note": "10장 모두 제미나이",
+  "message": {
+    "message_id": 1379,
+    "has_photo": false
+  }
+}
