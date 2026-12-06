@@ -1,0 +1,125 @@
+{
+  "id": "20261207-1200",
+  "created_at": "2026-12-07T08:03:08.577921+09:00",
+  "publish_at": "2026-12-07T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "믹서기 아닌 정수기 출수구 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "겨울엔 정수기 물을 덜 마셔 출수구에 물때와 세균이 쉽게 생겨서, 연말 대청소 전에 알아둘 관리법",
+  "title": [
+    "물맛 깔끔하게 지키는",
+    "정수기 관리법 6"
+  ],
+  "highlight": "정수기 관리법",
+  "subtitle": "출수구, 한 번도 안 닦으셨죠?",
+  "scene": "A white countertop water purifier with a glass cup under its spout on a bright Korean home kitchen, light wood-and-white laminate counter, a small dish towel and cotton swabs nearby, soft morning sunlight from a window on the left, warm tone, plain counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a water purifier with big expressive eyes, worried face and tiny arms, standing on a bright Korean kitchen counter with a glass cup under its spout, realistic warm morning window light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "출수구 면봉 닦기",
+      "lines": [
+        "면봉에 물을 묻혀 출수구를 돌려 닦아요",
+        "물이 닿는 입구라 물때가 제일 먼저 생겨요"
+      ],
+      "note": "전원 코드는 먼저 뽑으세요",
+      "image_prompt": "A hand holding a damp cotton swab wiping the spout of the water purifier, a few clean swabs on the counter"
+    },
+    {
+      "title": "트레이 매일 비우기",
+      "lines": [
+        "물받이 트레이를 하루 1번 비우고 헹궈요",
+        "고인 물이 냄새와 물곰팡이의 원인이에요"
+      ],
+      "note": "",
+      "image_prompt": "A hand lifting out the removable drip tray of the water purifier over the sink, a small sponge beside it"
+    },
+    {
+      "title": "트레이 세제 세척",
+      "lines": [
+        "트레이는 주방세제로 부드러운 스펀지로 씻어요",
+        "틈새 물때가 쌓이지 않아 위생적이에요"
+      ],
+      "note": "",
+      "image_prompt": "A hand washing the drip tray with a soft sponge and foamy dish soap in a sink beside the purifier"
+    },
+    {
+      "title": "겉면 물기 닦기",
+      "lines": [
+        "마른 행주로 겉면과 버튼을 주 1번 닦아요",
+        "물방울 자국이 굳지 않아 깨끗해 보여요"
+      ],
+      "note": "물을 직접 뿌리지 마세요",
+      "image_prompt": "A hand wiping the front panel of the water purifier with a dry clean cloth, soft sunlight reflecting on it"
+    },
+    {
+      "title": "첫 물 버리기",
+      "lines": [
+        "오래 안 썼다면 처음 나온 물은 버려요",
+        "관 속에 머문 물을 새 물로 바꿔 주는 거예요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pressing the dispenser button while water pours into a small bowl next to the purifier, an empty glass nearby"
+    },
+    {
+      "title": "설치 간격 지키기",
+      "lines": [
+        "벽과 5cm 정도 띄우고 직사광선은 피해요",
+        "열이 갇히지 않고 물때도 덜 생겨요"
+      ],
+      "note": "제품 설명서 간격을 먼저 보세요",
+      "image_prompt": "A hand placing a small ruler between the water purifier and the kitchen wall, sunlight shining softly across the counter"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "출수구에 락스나 세제 직접 뿌리기",
+      "물에 섞여 마시게 될 수 있어요",
+      "젖은 손으로 전원 만지기도 금지"
+    ],
+    "image_prompt": "On the same counter beside the water purifier, a spray bottle of cleaner and a bleach bottle placed apart, a wet cloth, no labels visible"
+  },
+  "save_line": "정수기 물맛 이상하다는 친구한테 보내주세요",
+  "caption": "정수기 관리법 6가지, 출수구를 2년간 안 닦았어요 😅\n출수구 면봉 닦기부터 트레이 비우기까지 6가지를 모았어요.\n트레이는 하루 1번, 겉면은 주 1번만 닦아도 달라져요.\n출수구는 물이 나오는 입구라 물때가 제일 먼저 생겨요.\n저장해두고 정수기 닦을 때 꺼내보세요.\n정수기 쓰는 가족·친구에게 보내주세요.\n여러분 집 정수기는 몇 년 됐어요?",
+  "hook": "정수기 물때는 왜 자꾸 생겨요?",
+  "hashtags": [
+    "#정수기관리법",
+    "#정수기청소",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "water purifier kitchen",
+  "stake": {
+    "title": "물때는 왜 생길까요?",
+    "lines": [
+      "출수구가 늘 젖어 있어서",
+      "물때가 붙고 세균이 쉽게 자라요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "정수기 물때는 왜 자꾸 생겨요?",
+      "score": 88
+    },
+    {
+      "formula": 10,
+      "text": "정수기 냄새 나면 5분이면 끝",
+      "score": 80
+    },
+    {
+      "formula": 1,
+      "text": "정수기 출수구 2년 안 닦았어요",
+      "score": 76
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 정수기 물때 걱정 끝",
+  "image_note": "8장 모두 제미나이",
+  "message": {
+    "message_id": 1394,
+    "has_photo": false
+  }
+}
