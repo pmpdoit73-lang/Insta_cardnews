@@ -1,0 +1,105 @@
+{
+  "id": "20261208-0700",
+  "created_at": "2026-12-07T21:03:27.456760+09:00",
+  "publish_at": "2026-12-08T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "전기요금 아끼는 가전 사용 시간대 요령",
+  "kind": "가전 소식",
+  "angle": "12월 난방·건조기·식기세척기 사용이 늘어 전기요금이 걱정되는 때, 낮 시간대 가전 사용 시 전기료 캐시백 소식이 나와 시간대 요령을 묶어 정리",
+  "title": [
+    "전기료 아끼는",
+    "가전 사용 요령 7"
+  ],
+  "highlight": "전기료",
+  "subtitle": "겨울 고지서 보고 놀라셨죠?",
+  "scene": "Bright Korean home kitchen in winter morning, light wood countertop with a white rice cooker-sized small appliance area, a modern front-load dishwasher visible beside the counter as the hero appliance, small potted herb and a wooden cutting board, soft warm sunlight streaming through a window on the left, clean empty lower third of the counter, no text, no people",
+  "cover_image_prompt": "The dishwasher in the bright Korean kitchen with its door slightly open showing clean neatly loaded dishes, warm morning sunlight, a small analog kitchen timer on the counter",
+  "tips": [
+    {
+      "title": "낮 시간대 몰아 쓰기",
+      "lines": [
+        "식기세척기·세탁기는 낮에 돌리세요",
+        "캐시백 대상 시간대를 노려요"
+      ],
+      "note": "참여 신청 조건은 한전 안내 확인",
+      "image_prompt": "Hand setting the dishwasher start time, bright daylight on the counter, a stack of clean bowls beside it"
+    },
+    {
+      "title": "식기세척기 꽉 채우기",
+      "lines": [
+        "그릇을 80% 정도 채워 한 번에 돌려요",
+        "횟수가 줄어 전기·물이 절약돼요"
+      ],
+      "note": "너무 빽빽하면 세척이 덜 돼요",
+      "image_prompt": "Hands loading plates neatly into the dishwasher rack, bowls and cups arranged in rows"
+    },
+    {
+      "title": "세탁기 모아 빨기",
+      "lines": [
+        "빨래는 모아서 주 2~3회 돌리세요",
+        "적은 양을 자주 돌리면 낭비예요"
+      ],
+      "note": "",
+      "image_prompt": "A folded stack of clean towels on the counter next to a small laundry basket, morning light"
+    },
+    {
+      "title": "밥솥 보온 줄이기",
+      "lines": [
+        "밥은 소분해 냉동하고 보온은 끄세요",
+        "보온을 오래 켜면 전기가 계속 나가요"
+      ],
+      "note": "밥은 식힌 뒤 바로 냉동하세요",
+      "image_prompt": "Hands portioning cooked rice into small containers on the counter, steam rising gently"
+    },
+    {
+      "title": "냉장고 70%만 채우기",
+      "lines": [
+        "냉장실은 70% 정도만 채우세요",
+        "찬 공기가 잘 돌아 전력이 덜 들어요"
+      ],
+      "note": "냉동실은 가득 채우는 게 유리해요",
+      "image_prompt": "Hand placing a glass container onto a refrigerator shelf with space left, open fridge with soft light, set on the same counter edge"
+    },
+    {
+      "title": "전기포트 필요한 만큼",
+      "lines": [
+        "마실 만큼만 물을 끓이세요",
+        "컵 2잔이면 2잔 분량만 넣어요"
+      ],
+      "note": "",
+      "image_prompt": "An electric kettle pouring hot water into a mug on the counter, steam and tea bag beside it"
+    },
+    {
+      "title": "멀티탭 스위치 끄기",
+      "lines": [
+        "안 쓰는 가전은 멀티탭 스위치를 끄세요",
+        "대기전력이 새는 걸 막아줘요"
+      ],
+      "note": "전원 켠 채 분해·수리는 금지",
+      "image_prompt": "Hand pressing the switch of a power strip on the counter side, a toaster unplugged beside it"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "젖은 손으로 플러그 뽑지 마세요",
+      "멀티탭에 큰 가전 여러 개 꽂지 마세요",
+      "감전·과열 위험이 있어요"
+    ],
+    "image_prompt": "A crowded power strip with several plugs and a wet dish towel nearby on the same bright kitchen counter, no people"
+  },
+  "save_line": "저장해두고 고지서 받을 때 꺼내보세요",
+  "caption": "전기료 아끼는 가전 사용 요령, 저는 고지서 보고서야 챙겼어요 😅\n낮 시간대에 가전을 쓰면 전기료 캐시백을 받을 수 있다는 소식이 나왔어요.\n식기세척기·세탁기 낮에 돌리기, 밥솥 보온 줄이기 등 7가지를 모았어요.\n대상 가전과 신청 조건은 꼭 공식 안내로 확인하세요.\n저장해두고 전기료 걱정될 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분 집은 가전을 주로 언제 돌리세요?",
+  "hook": "전기료 폭탄, 이것부터 확인",
+  "hashtags": [
+    "#전기료절약",
+    "#가전꿀팁",
+    "#살림꿀팁",
+    "#식기세척기",
+    "#겨울전기요금"
+  ],
+  "photo_query": "korean kitchen dishwasher morning",
+  "image_note": "9장 모두 제미나이"
+}
