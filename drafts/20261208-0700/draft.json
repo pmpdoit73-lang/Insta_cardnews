@@ -2,7 +2,7 @@
   "id": "20261208-0700",
   "created_at": "2026-12-07T21:03:27.456760+09:00",
   "publish_at": "2026-12-08T07:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "전기요금 아끼는 가전 사용 시간대 요령",
@@ -101,5 +101,6 @@
     "#겨울전기요금"
   ],
   "photo_query": "korean kitchen dishwasher morning",
-  "image_note": "9장 모두 제미나이"
+  "image_note": "9장 모두 제미나이",
+  "error": "인스타가 사진·영상을 처리하지 못했어요 (상태: ERROR)"
 }
