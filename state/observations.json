@@ -209,6 +209,16 @@
       "format": "skill",
       "title": "물맛 깔끔하게 지키는 정수기 관리법 6",
       "hook": "정수기 물때는 왜 자꾸 생겨요?"
+    },
+    {
+      "at": "2026-12-07 17:31",
+      "kind": "publish_failed",
+      "detail": "인스타 17841439757805918/media 실패: The image format is not supported.",
+      "draft": "20261207-1730",
+      "slot": "17:30",
+      "format": "info",
+      "title": "세제 뭘 넣을지 헷갈릴 때 식기세척기 세제 9",
+      "hook": ""
     }
   ],
   "last_review": "2026-12-06"

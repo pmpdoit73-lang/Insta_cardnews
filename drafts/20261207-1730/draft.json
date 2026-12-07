@@ -2,7 +2,7 @@
   "id": "20261207-1730",
   "created_at": "2026-12-07T14:03:33.221582+09:00",
   "publish_at": "2026-12-07T17:30:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "handle": "@salim.kkultip",
   "format": "info",
   "issue": "식기세척기 세제 종류별 사용법 총정리",
@@ -124,5 +124,6 @@
   "message": {
     "message_id": 1398,
     "has_photo": false
-  }
+  },
+  "error": "인스타 17841439757805918/media 실패: The image format is not supported."
 }
