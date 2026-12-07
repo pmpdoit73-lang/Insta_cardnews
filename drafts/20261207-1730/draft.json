@@ -1,0 +1,128 @@
+{
+  "id": "20261207-1730",
+  "created_at": "2026-12-07T14:03:33.221582+09:00",
+  "publish_at": "2026-12-07T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "식기세척기 세제 종류별 사용법 총정리",
+  "kind": "가전 꿀팁",
+  "angle": "식기세척기 세제 소식이 나오는 요즘, 연말 설거지가 늘어나는 때에 세제 종류별로 어떻게 쓰는지 헷갈리는 분이 많아서 골랐어요",
+  "top_badge": "세제 고르기 전 저장!",
+  "title": [
+    "세제 뭘 넣을지 헷갈릴 때",
+    "식기세척기 세제 9"
+  ],
+  "highlight": "식기세척기",
+  "basis": "일반 제품 사용설명서 표기 기준 · 제품별 확인",
+  "items": [
+    {
+      "name": "알약 세제",
+      "badge": "1회 1개",
+      "hint": "통에 넣고 문 닫기",
+      "detail": "세제 투입구에 1개만 넣어요",
+      "emoji": "💊",
+      "icon_prompt": "a single dishwasher detergent tablet"
+    },
+    {
+      "name": "가루 세제",
+      "badge": "투입구",
+      "hint": "눈금 양만 넣기",
+      "detail": "세제 투입구에 정량만 넣어요",
+      "emoji": "🥄",
+      "icon_prompt": "a box of dishwasher powder detergent with a scoop"
+    },
+    {
+      "name": "액체 세제",
+      "badge": "투입구",
+      "hint": "권장량만 사용",
+      "detail": "세제 투입구에 권장량만 넣어요",
+      "emoji": "🧴",
+      "icon_prompt": "a bottle of liquid dishwasher detergent"
+    },
+    {
+      "name": "젤 세제",
+      "badge": "투입구",
+      "hint": "짜서 넣기",
+      "detail": "제품에 적힌 양만큼 짜 넣어요",
+      "emoji": "🫧",
+      "icon_prompt": "a tube of dishwasher gel detergent"
+    },
+    {
+      "name": "캡슐 세제",
+      "badge": "1회 1개",
+      "hint": "바닥에 놓기",
+      "detail": "제품 설명에 맞게 1개만 써요",
+      "emoji": "🔵",
+      "icon_prompt": "a dishwasher detergent capsule pod"
+    },
+    {
+      "name": "린스",
+      "badge": "별도칸",
+      "hint": "헹굼 보조제",
+      "detail": "린스 투입구에 따로 넣어요",
+      "emoji": "💧",
+      "icon_prompt": "a bottle of dishwasher rinse aid"
+    },
+    {
+      "name": "세척 소금",
+      "badge": "별도칸",
+      "hint": "연수 장치용",
+      "detail": "소금 투입구에 별도로 넣어요",
+      "emoji": "🧂",
+      "icon_prompt": "a bag of dishwasher salt"
+    },
+    {
+      "name": "주방세제",
+      "badge": "사용 금지",
+      "hint": "거품이 넘쳐요",
+      "detail": "거품이 많이 나서 쓰지 않아요",
+      "emoji": "🚫",
+      "icon_prompt": "a bottle of hand dish soap"
+    },
+    {
+      "name": "식초·베이킹소다",
+      "badge": "설명서",
+      "hint": "모델별로 확인",
+      "detail": "제품 설명서에서 가능한지 먼저 봐요",
+      "emoji": "📖",
+      "icon_prompt": "an open appliance instruction manual"
+    }
+  ],
+  "save_tile": [
+    "세제 살 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "사용 전 체크",
+    "lines": [
+      "설명서 먼저 확인",
+      "세제는 정량만",
+      "주방세제는 금지"
+    ]
+  },
+  "footer_line": "저장해두고 세제 살 때 꺼내보세요",
+  "footer_highlight": "세제 살 때",
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "주방세제를 넣지 마세요",
+      "거품이 넘쳐 고장 날 수 있어요",
+      "세제를 섞어 쓰지 마세요"
+    ]
+  },
+  "save_line": "저장해두고 세제 고를 때 보세요",
+  "caption": "식기세척기 세제, 종류가 너무 많아서 매번 헷갈렸어요 😅\n\n식기세척기 세제 종류별 사용법 정리했어요\n\n알약 세제: 1회 1개 · 투입구에 1개만 넣어요\n가루 세제: 투입구 · 정량만 넣어요\n액체 세제: 투입구 · 권장량만 넣어요\n젤 세제: 투입구 · 제품에 적힌 양만큼 짜요\n캡슐 세제: 1회 1개 · 제품 설명대로 써요\n린스: 별도칸 · 헹굼 보조제는 따로 넣어요\n세척 소금: 별도칸 · 연수 장치용이에요\n주방세제: 사용 금지 · 거품이 넘쳐요\n식초·베이킹소다: 설명서 · 모델별로 확인해요\n\n일반 제품 사용설명서 기준이니 내 제품 설명서도 꼭 확인하세요.\n저장해두고 세제 살 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n여러분은 어떤 세제 쓰세요?",
+  "hashtags": [
+    "#식기세척기세제",
+    "#식기세척기꿀팁",
+    "#가전꿀팁",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "image_note": "그림 9개 중 제미나이 9개, 캐릭터 제미나이",
+  "message": {
+    "message_id": 1398,
+    "has_photo": false
+  }
+}
