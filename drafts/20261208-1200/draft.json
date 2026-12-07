@@ -1,0 +1,125 @@
+{
+  "id": "20261208-1200",
+  "created_at": "2026-12-08T08:01:58.510713+09:00",
+  "publish_at": "2026-12-08T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "유통기한 지난 밀가루 프라이팬 활용법",
+  "kind": "주방 꿀팁",
+  "angle": "기사에서 화제인 유통기한 지난 밀가루 활용을 바탕으로, 겨울철 기름 튀김·부침 많은 시즌에 프라이팬 관리법으로 묶음",
+  "title": [
+    "프라이팬 기름때 싹",
+    "밀가루 활용법 6"
+  ],
+  "highlight": "밀가루",
+  "subtitle": "남은 밀가루 그냥 버리셨죠?",
+  "scene": "A bright Korean home kitchen with a light wood countertop, a black non-stick frying pan on a portable stove beside a window with soft morning winter sunlight, a small bowl of white flour and a clean dish towel, simple empty counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a bag of flour with big expressive eyes, a surprised face and tiny arms, standing next to a frying pan on a bright Korean kitchen counter, realistic warm morning window light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "기름 튄 가스레인지",
+      "lines": [
+        "기름 튄 자리에 밀가루 뿌려 닦아요",
+        "기름을 먹어 한 번에 닦여요"
+      ],
+      "note": "불이 꺼지고 식은 뒤에 하세요",
+      "image_prompt": "A hand sprinkling a spoonful of flour on a small oil splatter on the countertop next to the frying pan, a dry paper towel nearby"
+    },
+    {
+      "title": "프라이팬 기름기",
+      "lines": [
+        "식은 팬에 밀가루 1큰술 뿌려요",
+        "키친타월로 문지르면 흡수돼요"
+      ],
+      "note": "",
+      "image_prompt": "A hand rubbing flour with a paper towel inside a cooled frying pan, a small bowl of flour beside it"
+    },
+    {
+      "title": "튀김 후 남은 기름",
+      "lines": [
+        "식은 기름에 밀가루 1큰술 섞어요",
+        "굳혀서 버리면 배수구가 안전해요"
+      ],
+      "note": "뜨거운 기름은 절대 붓지 마세요",
+      "image_prompt": "A small bowl with cooled oil and a spoon of flour being stirred by a hand, a spatula resting nearby"
+    },
+    {
+      "title": "도마 기름 얼룩",
+      "lines": [
+        "도마에 밀가루 한 줌 뿌려 문질러요",
+        "냄새와 기름기를 함께 잡아줘요"
+      ],
+      "note": "물로 마무리 헹구세요",
+      "image_prompt": "A wooden cutting board with flour sprinkled on it and a hand rubbing it with a damp cloth"
+    },
+    {
+      "title": "생선 비린내 손",
+      "lines": [
+        "손에 밀가루 한 줌 비벼요",
+        "물로 씻으면 비린내가 덜해요"
+      ],
+      "note": "",
+      "image_prompt": "Hands rubbing flour together over a small bowl on the counter, a faucet in the background"
+    },
+    {
+      "title": "부침 달라붙음",
+      "lines": [
+        "식재료에 밀가루 얇게 입혀요",
+        "팬에 덜 달라붙고 모양이 잡혀요"
+      ],
+      "note": "",
+      "image_prompt": "A plate of sliced zucchini lightly dusted with flour next to the frying pan, a hand holding a chopstick"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "곰팡이 핀 밀가루는 쓰지 마세요",
+      "벌레 낀 밀가루도 먹지 마세요",
+      "뜨거운 팬에 뿌리지 마세요"
+    ],
+    "image_prompt": "A flour bag with a lid half open next to a hot frying pan on the stove, a dish towel, no people"
+  },
+  "save_line": "튀김 자주 하는 친구한테 보내주세요",
+  "caption": "프라이팬 기름때, 밀가루로 닦는 방법 6가지 😅\n유통기한 지난 밀가루 1큰술이면 기름이 쏙 흡수돼요.\n가스레인지, 도마, 손 비린내까지 쓸 곳이 많아요.\n곰팡이나 벌레가 있는 밀가루는 꼭 버려주세요.\n저장해두고 기름 튀는 날 꺼내보세요. 튀김 자주 하는 가족·친구에게 보내주세요.\n여러분 집 밀가루는 얼마나 남아 있어요?",
+  "hook": "밀가루로 기름때 왜 닦여요?",
+  "hashtags": [
+    "#밀가루활용법",
+    "#프라이팬청소",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "flour frying pan kitchen",
+  "stake": {
+    "title": "버리면 아까워요",
+    "lines": [
+      "밀가루가 기름을 빨아들여서예요",
+      "1큰술로 기름때가 닦여요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "밀가루로 기름때 왜 닦여요?",
+      "score": 88
+    },
+    {
+      "formula": 4,
+      "text": "밀가루 1큰술로 기름때 끝",
+      "score": 82
+    },
+    {
+      "formula": 1,
+      "text": "밀가루 버렸어요, 이 6가지 몰라서",
+      "score": 78
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 밀가루 기름때 끝",
+  "image_note": "8장 모두 제미나이",
+  "message": {
+    "message_id": 1424,
+    "has_photo": false
+  }
+}
