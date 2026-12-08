@@ -54,7 +54,7 @@ Insta_cardnews/
 │   ├─ telegram.py      # 쓰레드에서 가져옴 (사진 묶음 발송 추가)
 │   ├─ instagram.py     # 새로 만듦: 캐러셀·릴스 게시
 │   ├─ video.py         # 카드 → 릴스용 세로 영상(MP4)
-│   ├─ hosting.py       # 쓰레드에서 가져옴: 카드 사진을 임시 공개 주소로 올림
+│   ├─ hosting.py       # 쓰레드에서 가져옴: 카드·영상을 공개 주소로 올림 (Cloudflare R2 먼저, 무료 저장소는 예비)
 │   ├─ draft.py         # 초안 저장·텔레그램 표시·버튼
 │   ├─ make_draft.py
 │   └─ poll.py
@@ -67,7 +67,7 @@ Insta_cardnews/
 ## 4. 인스타만의 주의점
 
 1. **사진은 공개 주소로만 올릴 수 있음.** 인스타 API가 사진을 직접 받지 않고, 인터넷 주소를 받아서 가져갑니다.
-   - 게시 직전에 쓰레드 자동화와 같은 임시 사진 저장소(hosting.py)에 올려 주소를 만듭니다. 키·토큰은 GitHub Secrets에만 있어서 레포가 공개여도 안전합니다.
+   - 게시 직전에 쓰레드 자동화와 같은 저장소(hosting.py)에 올려 주소를 만듭니다. 2026-12-08부터 **Cloudflare R2**(threads-auto와 같은 시크릿)에 먼저 올리고, 키가 없거나 실패할 때만 예전 무료 저장소(litterbox·uguu·tmpfiles)를 씁니다. 올린 뒤 주소에서 진짜 파일이 나오는지(형식·앞부분) 확인하므로 tmpfiles의 HTML 안내 페이지 같은 것은 자동으로 걸러집니다. 키·토큰은 GitHub Secrets에만 있어서 레포가 공개여도 안전합니다.
 2. **인스타 토큰은 60일마다 만료** (인스타 로그인 방식일 때). 자동 갱신은 다음 단계에서 붙입니다. 페이스북 페이지 연결 방식의 페이지 토큰은 만료가 없습니다.
 3. **사진 형식은 JPG만.** render.py가 JPG로 저장합니다.
 4. 하루 게시 한도(24시간 50개)는 하루 1번이라 걱정 없음.
@@ -87,6 +87,9 @@ Insta_cardnews/
 | INSTAGRAM_API_HOST | 선택 | 페이스북 페이지 연결 방식이면 `graph.facebook.com` (비우면 인스타 로그인 방식) |
 | CF_ACCOUNT_ID / CF_API_TOKEN | 선택 | 제미나이 실패 시 Cloudflare Workers AI(FLUX.1 schnell) 무료 이미지 생성. 비우면 건너뜀 |
 | PEXELS_API_KEY | 선택 | 제미나이 실패 시 무료 사진 (여러 장 중 카드와 맞는 것을 검수해 고름) |
+| R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY | ✅ 같은 값 | Cloudflare R2 업로드 키. 2026-12-08부터 사진·영상은 먼저 R2로 올림 |
+| R2_PUBLIC_URL | ✅ 같은 값 | 버킷 공개 주소 (예: `https://pub-xxxx.r2.dev`) |
+| R2_BUCKET (Variables) | ✅ | 비우면 `threads-media`. 키는 `insta-cardnews/` 아래에만 쌓여 threads-auto 파일과 섞이지 않음 |
 
 ## 6. 알람 (cron-job.org, 쓰레드와 같은 방식)
 
