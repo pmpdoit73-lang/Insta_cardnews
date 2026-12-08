@@ -1,0 +1,135 @@
+{
+  "id": "20261208-1730",
+  "created_at": "2026-12-08T14:01:51.127522+09:00",
+  "publish_at": "2026-12-08T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "가전 AS 무상 보증기간 총정리",
+  "kind": "가전 소식",
+  "angle": "수리비 두 번 내는 일이 화제인 지금, 연말 대청소·이사철 전에 우리 집 가전 보증기간을 한눈에 확인하게 했어요",
+  "top_badge": "고장 나기 전 저장하세요!",
+  "title": [
+    "수리비 또 내기 전에",
+    "가전 보증기간 10"
+  ],
+  "highlight": "보증기간",
+  "basis": "소비자분쟁해결기준 · 제품 설명서 우선",
+  "items": [
+    {
+      "name": "냉장고",
+      "badge": "1년",
+      "hint": "일반 부품 기준",
+      "detail": "냉매·컴프레서 등 핵심 부품은 더 길어요",
+      "emoji": "🧊",
+      "icon_prompt": "a standing refrigerator with two doors"
+    },
+    {
+      "name": "김치냉장고",
+      "badge": "1년",
+      "hint": "일반 부품 기준",
+      "detail": "구입일 확인할 영수증을 꼭 챙기세요",
+      "emoji": "🥬",
+      "icon_prompt": "a kimchi refrigerator with top lid"
+    },
+    {
+      "name": "세탁기",
+      "badge": "1년",
+      "hint": "일반 부품 기준",
+      "detail": "설치 후 사용 시작일부터 따져요",
+      "emoji": "🧺",
+      "icon_prompt": "a front load washing machine"
+    },
+    {
+      "name": "건조기",
+      "badge": "1년",
+      "hint": "일반 부품 기준",
+      "detail": "모터·히터 등 부품별 기간은 설명서 확인",
+      "emoji": "🌀",
+      "icon_prompt": "a clothes dryer with round door"
+    },
+    {
+      "name": "에어컨",
+      "badge": "2년",
+      "hint": "일반 부품 기준",
+      "detail": "냉매 관련 핵심 부품은 더 길어요",
+      "emoji": "❄️",
+      "icon_prompt": "a wall mounted air conditioner"
+    },
+    {
+      "name": "TV",
+      "badge": "1년",
+      "hint": "일반 부품 기준",
+      "detail": "패널 등 부품 보증은 별도라 확인해요",
+      "emoji": "📺",
+      "icon_prompt": "a flat screen television on a stand"
+    },
+    {
+      "name": "전기밥솥",
+      "badge": "1년",
+      "hint": "일반 부품 기준",
+      "detail": "내솥 코팅 벗겨짐은 소모품이라 유상이에요",
+      "emoji": "🍚",
+      "icon_prompt": "an electric rice cooker"
+    },
+    {
+      "name": "전자레인지",
+      "badge": "1년",
+      "hint": "일반 부품 기준",
+      "detail": "마그네트론 등 핵심 부품은 더 길어요",
+      "emoji": "♨️",
+      "icon_prompt": "a microwave oven"
+    },
+    {
+      "name": "청소기",
+      "badge": "1년",
+      "hint": "일반 부품 기준",
+      "detail": "배터리는 소모품이라 기간이 짧을 수 있어요",
+      "emoji": "🧹",
+      "icon_prompt": "a cordless stick vacuum cleaner"
+    },
+    {
+      "name": "정수기",
+      "badge": "1년",
+      "hint": "일반 부품 기준",
+      "detail": "필터는 소모품이라 교체 주기를 따로 봐요",
+      "emoji": "💧",
+      "icon_prompt": "a countertop water purifier"
+    }
+  ],
+  "save_tile": [
+    "AS 맡길 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "AS 전 체크",
+    "lines": [
+      "영수증·구입일 확인",
+      "모델명은 뒷면 라벨"
+    ]
+  },
+  "footer_line": "저장해두고 AS 맡길 때 꺼내보세요",
+  "footer_highlight": "AS 맡길 때",
+  "warning": {
+    "title": "이건 꼭 확인하세요",
+    "lines": [
+      "표의 기간은 일반 기준일 뿐이에요",
+      "제품마다 다르니 설명서가 먼저예요",
+      "소모품·사용자 과실은 유상일 수 있어요"
+    ]
+  },
+  "save_line": "저장해두고 고장 났을 때 보세요",
+  "caption": "가전 보증기간, 언제까지인지 몰라서 수리비를 그대로 냈던 적 있어요 😅\n\n가전 보증기간 총정리했어요\n\n냉장고: 1년 · 일반 부품 기준, 핵심 부품은 더 길어요\n김치냉장고: 1년 · 영수증 꼭 챙기세요\n세탁기: 1년 · 설치 후 사용 시작일부터 따져요\n건조기: 1년 · 부품별 기간은 설명서 확인\n에어컨: 2년 · 냉매 관련 핵심 부품은 더 길어요\nTV: 1년 · 패널 등 부품 보증은 별도예요\n전기밥솥: 1년 · 내솥 코팅은 소모품이에요\n전자레인지: 1년 · 핵심 부품은 더 길어요\n청소기: 1년 · 배터리는 소모품이라 짧을 수 있어요\n정수기: 1년 · 필터는 교체 주기를 따로 봐요\n\n일반 기준이라 제품마다 달라요, 설명서를 먼저 확인하세요\n저장해두고 AS 맡길 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n여러분 집에서 가장 오래 쓰는 가전은 뭐예요?",
+  "hashtags": [
+    "#가전보증기간",
+    "#가전AS",
+    "#가전꿀팁",
+    "#살림꿀팁",
+    "#영수증보관"
+  ],
+  "image_note": "그림 10개 중 제미나이 10개, 캐릭터 제미나이",
+  "message": {
+    "message_id": 1429,
+    "has_photo": false
+  }
+}
