@@ -239,6 +239,16 @@
       "format": "skill",
       "title": "프라이팬 기름때 싹 밀가루 활용법 6",
       "hook": "밀가루로 기름때 왜 닦여요?"
+    },
+    {
+      "at": "2026-12-08 17:31",
+      "kind": "publish_failed",
+      "detail": "사진·영상 업로드 실패 (r2: R2 403: <?xml version=\"1.0\" encoding=\"UTF-8\"?><Error><Code>SignatureDoesNotMatch</Code><Message>The  / litterbox: 412 Client Error: Precondition Failed for url: https://litterbox.catbox.moe/resources/internals/api. / uguu: HTTPSConnectionPool(host='uguu.se', port=443): Max retries ",
+      "draft": "20261208-1730",
+      "slot": "17:30",
+      "format": "info",
+      "title": "수리비 또 내기 전에 가전 보증기간 10",
+      "hook": ""
     }
   ],
   "last_review": "2026-12-06"
