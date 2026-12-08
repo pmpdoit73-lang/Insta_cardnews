@@ -2,7 +2,7 @@
   "id": "20261209-0700",
   "created_at": "2026-12-08T21:02:23.522075+09:00",
   "publish_at": "2026-12-09T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "반자동 커피머신 관리법",
@@ -114,5 +114,9 @@
   "message": {
     "message_id": 1442,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18001310970116959",
+  "permalink": "https://www.instagram.com/reel/DgtB9x_s0Yn/",
+  "published_at": "2026-12-09T07:03:00.839601+09:00",
+  "story_id": "18093531362269279"
 }
