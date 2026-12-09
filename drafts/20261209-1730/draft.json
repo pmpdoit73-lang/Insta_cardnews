@@ -2,7 +2,7 @@
   "id": "20261209-1730",
   "created_at": "2026-12-09T14:03:25.374217+09:00",
   "publish_at": "2026-12-09T17:30:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "info",
   "issue": "겨울철 주방 식재료 실온·냉장 보관기한 총정리",
@@ -123,5 +123,10 @@
   "message": {
     "message_id": 1463,
     "has_photo": false
-  }
+  },
+  "instagram_id": "17968834665236276",
+  "permalink": "https://www.instagram.com/p/DguKIVfm74K/",
+  "published_at": "2026-12-09T17:33:02.712875+09:00",
+  "story_id": "18122154763960490",
+  "threads_promo_id": "18118400399162834"
 }
