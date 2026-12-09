@@ -1,0 +1,126 @@
+{
+  "id": "20261210-1200",
+  "created_at": "2026-12-10T08:02:27.538403+09:00",
+  "publish_at": "2026-12-10T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "전기밥솥 밥 누레짐 방지 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "밥솥 보온을 오래 켜 두면 밥이 왜 노랗게 변하는지 궁금한 사람이 많고, 겨울엔 밥을 넉넉히 해서 보온하는 일이 잦아 지금 알아두면 좋아요.",
+  "title": [
+    "밥 안 누레지는",
+    "전기밥솥 관리법 6"
+  ],
+  "highlight": "누레지는",
+  "subtitle": "보온으로 며칠 둔 밥, 누렇죠?",
+  "scene": "A bright Korean home kitchen with a white electric rice cooker on a light wood countertop, soft winter morning sunlight from a window on the left, a small wooden rice paddle and a ceramic bowl nearby, clean simple counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of an electric rice cooker with big expressive eyes, worried face and tiny arms, its lid slightly open showing slightly yellowed rice, standing on a light wood kitchen counter, realistic warm morning window light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "보온 12시간 끝",
+      "lines": [
+        "보온은 12시간 안에 끄세요",
+        "오래 두면 밥이 마르고 누레져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pressing the keep-warm cancel button on the rice cooker panel, rice cooker lid closed, same counter"
+    },
+    {
+      "title": "남은 밥 소분",
+      "lines": [
+        "식기 전 1인분씩 랩에 싸 냉동",
+        "보온 없이도 갓 지은 맛이에요"
+      ],
+      "note": "",
+      "image_prompt": "Hands wrapping a flat portion of white rice in plastic wrap next to the open rice cooker, a few wrapped portions on the counter"
+    },
+    {
+      "title": "뜸 들이고 뒤적",
+      "lines": [
+        "다 되면 10분 뜸, 주걱으로 섞기",
+        "수분이 고루 퍼져 눌음이 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "A wooden rice paddle gently folding steaming white rice in the open rice cooker inner pot"
+    },
+    {
+      "title": "쌀 3~4번 헹구기",
+      "lines": [
+        "쌀은 맑아질 때까지 3~4번 헹궈요",
+        "겉 전분이 줄어 누런 색이 덜해요"
+      ],
+      "note": "",
+      "image_prompt": "A hand rinsing rice in a stainless steel bowl with cloudy water beside the rice cooker"
+    },
+    {
+      "title": "고무패킹 닦기",
+      "lines": [
+        "뚜껑 고무패킹은 주 1회 닦기",
+        "찌꺼기가 남으면 냄새가 배요"
+      ],
+      "note": "전원을 끄고 식힌 뒤 닦으세요",
+      "image_prompt": "A hand wiping the rubber gasket inside the open rice cooker lid with a damp soft cloth"
+    },
+    {
+      "title": "내솥 부드럽게",
+      "lines": [
+        "내솥은 스펀지에 중성세제로 씻기",
+        "코팅이 덜 벗겨져 밥이 안 눌어요"
+      ],
+      "note": "철수세미는 쓰지 마세요",
+      "image_prompt": "A removed rice cooker inner pot being washed with a soft yellow sponge and soap foam, wooden paddle nearby"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "밥 담은 채 며칠 보온하지 마세요",
+      "철수세미로 내솥 닦지 마세요",
+      "전원 켠 채 뚜껑 안쪽 만지지 마세요"
+    ],
+    "image_prompt": "A rice cooker with keep-warm light on and a steel wool scrubber placed beside it on the counter, a calendar-less clean kitchen, no text"
+  },
+  "save_line": "보온 밥 며칠째 먹는 친구한테 보내주세요",
+  "caption": "전기밥솥 관리법 몰라서 밥이 자꾸 누레졌어요 😅\n밥솥 밥이 노랗게 변하는 건 보온으로 열을 오래 받아 수분이 날아가기 때문이에요.\n보온 12시간 안에 끄기, 소분 냉동 등 6가지만 지켜도 달라져요.\n패킹과 내솥 관리도 같이 챙기세요.\n저장해두고 밥솥 청소할 때 꺼내보세요. 보온 밥 오래 먹는 가족·친구에게 보내주세요.\n여러분 집 밥솥은 보온을 며칠 켜 두세요?",
+  "hook": "밥솥 밥은 왜 노랗게 변해요?",
+  "hashtags": [
+    "#전기밥솥",
+    "#전기밥솥관리",
+    "#밥솥보온",
+    "#주방꿀팁",
+    "#가전꿀팁"
+  ],
+  "photo_query": "rice cooker kitchen",
+  "stake": {
+    "title": "밥이 누레지는 이유",
+    "lines": [
+      "보온 중 열에 수분이 날아가",
+      "밥알이 마르며 색이 변해요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "밥솥 밥은 왜 노랗게 변해요?",
+      "score": 88
+    },
+    {
+      "formula": 2,
+      "text": "보온 12시간 넘기지 마요",
+      "score": 80
+    },
+    {
+      "formula": 3,
+      "text": "아무도 안 알려준 밥솥 진실",
+      "score": 62
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 밥 노랗게 안 변해요",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1493,
+    "has_photo": false
+  }
+}
