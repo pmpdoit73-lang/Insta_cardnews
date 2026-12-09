@@ -2,7 +2,7 @@
   "id": "20261210-0700",
   "created_at": "2026-12-09T21:04:06.089830+09:00",
   "publish_at": "2026-12-10T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "다이소 쇼핑백 주방 재활용법",
@@ -104,5 +104,9 @@
   "message": {
     "message_id": 1477,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18461721289123413",
+  "permalink": "https://www.instagram.com/reel/Dgvmzl4PbON/",
+  "published_at": "2026-12-10T07:03:14.430907+09:00",
+  "story_error": "인스타 17841439757805918/media_publish 실패: The requested resource does not exist"
 }
