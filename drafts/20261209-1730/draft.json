@@ -1,0 +1,127 @@
+{
+  "id": "20261209-1730",
+  "created_at": "2026-12-09T14:03:25.374217+09:00",
+  "publish_at": "2026-12-09T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "겨울철 주방 식재료 실온·냉장 보관기한 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "12월 연말 장보기와 김장철에 식재료를 쟁여두는 시기라, 개봉 후 얼마나 두고 먹어도 되는지 한눈에 정리했어요",
+  "top_badge": "장보기 전 저장하세요!",
+  "title": [
+    "개봉하면 헷갈리는",
+    "냉장 보관기한 9"
+  ],
+  "highlight": "냉장 보관기한",
+  "basis": "식약처·제조사 표시 기준 · 개봉 후 냉장",
+  "items": [
+    {
+      "name": "두부",
+      "badge": "2~3일",
+      "hint": "물 채워 매일 갈기",
+      "detail": "개봉 후 물에 담가 냉장, 물은 매일 갈아요",
+      "emoji": "🧈",
+      "icon_prompt": "a block of fresh tofu in a clear container of water"
+    },
+    {
+      "name": "달걀",
+      "badge": "3~5주",
+      "hint": "뾰족한 쪽 아래로",
+      "detail": "문칸 말고 안쪽 선반에 넣으면 더 오래가요",
+      "emoji": "🥚",
+      "icon_prompt": "a carton of fresh eggs"
+    },
+    {
+      "name": "우유",
+      "badge": "3~5일",
+      "hint": "개봉 후 빨리 마시기",
+      "detail": "개봉 후엔 입 대지 말고 안쪽 칸에 보관해요",
+      "emoji": "🥛",
+      "icon_prompt": "a carton of milk"
+    },
+    {
+      "name": "시금치",
+      "badge": "3~5일",
+      "hint": "키친타월에 싸서",
+      "detail": "씻지 말고 키친타월에 싸 세워서 보관해요",
+      "emoji": "🥬",
+      "icon_prompt": "a bunch of fresh spinach"
+    },
+    {
+      "name": "대파",
+      "badge": "1~2주",
+      "hint": "썰어서 밀폐용기",
+      "detail": "물기 닦고 키친타월과 함께 밀폐해요",
+      "emoji": "🧅",
+      "icon_prompt": "a bunch of green onions"
+    },
+    {
+      "name": "두유",
+      "badge": "2~3일",
+      "hint": "개봉 후 바로 냉장",
+      "detail": "개봉하면 뚜껑 닫고 빨리 마셔요",
+      "emoji": "🧃",
+      "icon_prompt": "a carton of soy milk"
+    },
+    {
+      "name": "쌈장",
+      "badge": "1~3개월",
+      "hint": "숟가락 깨끗이",
+      "detail": "깨끗한 숟가락으로 덜고 뚜껑을 꼭 닫아요",
+      "emoji": "🫙",
+      "icon_prompt": "a small tub of ssamjang paste"
+    },
+    {
+      "name": "마요네즈",
+      "badge": "1~2개월",
+      "hint": "개봉 후 냉장",
+      "detail": "입구를 닦아 닫고 냉장 보관해요",
+      "emoji": "🥫",
+      "icon_prompt": "a bottle of mayonnaise"
+    },
+    {
+      "name": "버터",
+      "badge": "1~2개월",
+      "hint": "포장지 다시 싸서",
+      "detail": "냄새 배지 않게 밀봉해 냉장해요",
+      "emoji": "🧈",
+      "icon_prompt": "a stick of butter on wrapping paper"
+    }
+  ],
+  "save_tile": [
+    "장볼 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "보관 전 체크",
+    "lines": [
+      "표시된 기한이 우선",
+      "냄새·색 이상하면 폐기"
+    ]
+  },
+  "footer_line": "저장해두고 장보기 전 꺼내보세요",
+  "footer_highlight": "장보기 전",
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "개봉한 두부를 물 없이 두기",
+      "냄새 이상한데 끓여서 먹기",
+      "냉장고 문칸에 우유 두기"
+    ]
+  },
+  "save_line": "저장해두고 냉장고 정리할 때 보세요",
+  "caption": "개봉 후 냉장 보관기한, 매번 헷갈려서 한참 들여다봤어요 😅\n\n개봉하면 헷갈리는 냉장 보관기한 정리했어요\n\n두부: 2~3일 · 물 채워 매일 갈아주세요\n달걀: 3~5주 · 안쪽 선반에 보관해요\n우유: 3~5일 · 개봉 후 빨리 마셔요\n시금치: 3~5일 · 키친타월에 싸서 세워요\n대파: 1~2주 · 썰어서 밀폐용기에 담아요\n두유: 2~3일 · 개봉 후 바로 냉장해요\n쌈장: 1~3개월 · 깨끗한 숟가락으로 덜어요\n마요네즈: 1~2개월 · 입구 닦고 냉장해요\n버터: 1~2개월 · 포장지로 다시 싸요\n\n식약처·제조사 표시 기준이고, 제품 표시 기한이 우선이에요. 냄새나 색이 이상하면 드시지 마세요.\n\n저장해두고 장보기 전 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n\n여러분 집 냉장고에서 제일 오래 묵은 건 뭐예요?",
+  "hashtags": [
+    "#식재료보관",
+    "#냉장보관기한",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#냉장고정리"
+  ],
+  "image_note": "그림 9개 중 제미나이 9개, 캐릭터 제미나이",
+  "message": {
+    "message_id": 1463,
+    "has_photo": false
+  }
+}
