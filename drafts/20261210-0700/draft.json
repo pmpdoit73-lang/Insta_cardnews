@@ -1,0 +1,108 @@
+{
+  "id": "20261210-0700",
+  "created_at": "2026-12-09T21:04:06.089830+09:00",
+  "publish_at": "2026-12-10T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "다이소 쇼핑백 주방 재활용법",
+  "kind": "살림 꿀팁",
+  "angle": "연말 대청소와 선물 포장 쇼핑백이 쌓이는 12월, 버리던 쇼핑백을 주방 정리와 분리수거에 다시 쓰는 요령이 화제",
+  "title": [
+    "버리면 손해, 주방이",
+    "쇼핑백 활용법 7"
+  ],
+  "highlight": "쇼핑백",
+  "subtitle": "쌓인 쇼핑백, 그냥 버리셨죠?",
+  "scene": "Bright Korean home kitchen in winter morning, light wood countertop beside a window with soft warm sunlight, a sturdy paper shopping bag with no printing standing on the counter as the main subject, a small ceramic bowl and a folded dish towel in the background, clean empty counter in the lower third",
+  "cover_image_prompt": "The plain sturdy paper shopping bag standing on the sunlit wooden countertop, a few folded paper bags tucked beside it, warm cozy morning mood, no text or logos",
+  "tips": [
+    {
+      "title": "음식물 쓰레기 받침",
+      "lines": [
+        "젖은 껍질은 쇼핑백 안에 담으세요",
+        "물기를 흡수해 손이 덜 지저분해요"
+      ],
+      "note": "뜨거운 음식은 식힌 뒤 담으세요",
+      "image_prompt": "A hand placing vegetable peels into an open paper bag set on the counter, a cutting board nearby"
+    },
+    {
+      "title": "기름 닦는 종이",
+      "lines": [
+        "쇼핑백을 잘라 팬 기름을 닦아요",
+        "설거지물과 세제를 아낄 수 있어요"
+      ],
+      "note": "식은 팬에만 쓰세요",
+      "image_prompt": "A hand wiping a cooled frying pan with a cut piece of brown paper bag on the counter"
+    },
+    {
+      "title": "분리수거 정리함",
+      "lines": [
+        "큰 쇼핑백에 캔과 병을 따로 담아요",
+        "수거일에 한 번에 들고 나가요"
+      ],
+      "note": "",
+      "image_prompt": "Two paper shopping bags on the floor beside the counter, one holding clean cans and the other holding glass bottles"
+    },
+    {
+      "title": "감자·양파 보관",
+      "lines": [
+        "쇼핑백에 넣고 입구를 접어 두세요",
+        "빛을 막아 싹이 덜 나요"
+      ],
+      "note": "젖은 채소는 넣지 마세요",
+      "image_prompt": "Potatoes and onions inside an open brown paper bag on the countertop, a hand folding the top edge"
+    },
+    {
+      "title": "바나나 후숙",
+      "lines": [
+        "쇼핑백에 바나나를 넣고 하루 두세요",
+        "익는 속도가 한결 빨라져요"
+      ],
+      "note": "",
+      "image_prompt": "Green-yellow bananas being placed into a paper bag on the sunlit counter"
+    },
+    {
+      "title": "서랍 깔개",
+      "lines": [
+        "쇼핑백을 서랍 크기로 잘라 깔아요",
+        "수저 서랍의 부스러기를 막아요"
+      ],
+      "note": "젖으면 바로 교체하세요",
+      "image_prompt": "An open kitchen drawer lined with cut brown paper, a few wooden spoons arranged neatly inside"
+    },
+    {
+      "title": "에어프라이어 앞 받침",
+      "lines": [
+        "쇼핑백을 펴서 조리대에 깔아요",
+        "튀는 기름과 가루를 막아 줘요"
+      ],
+      "note": "뜨거운 기기 아래엔 깔지 마세요",
+      "image_prompt": "A flattened paper bag spread on the counter with a cooling rack and a small bowl of snacks on it"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "젖은 쇼핑백을 그대로 두지 마세요",
+      "곰팡이와 냄새가 생겨요",
+      "불 가까이에 두지 마세요"
+    ],
+    "image_prompt": "A damp crumpled paper bag and a stack of old bags left near the edge of the counter, soft morning light, no text"
+  },
+  "save_line": "저장해두고 대청소할 때 꺼내보세요",
+  "caption": "주방 쇼핑백 활용법, 저는 그동안 그냥 버렸어요 😅\n쇼핑백 하나로 음식물 받침, 기름 닦기, 채소 보관까지 됩니다.\n연말 선물과 장보기로 쌓인 쇼핑백이 주방 정리 도구가 돼요.\n젖은 쇼핑백과 불 가까이는 꼭 피하세요.\n저장해두고 대청소할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 쇼핑백 어디에 다시 쓰세요?",
+  "hook": "쇼핑백 버리면 손해예요",
+  "hashtags": [
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#쇼핑백활용",
+    "#살림정리"
+  ],
+  "photo_query": "paper bag kitchen",
+  "image_note": "9장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1477,
+    "has_photo": false
+  }
+}
