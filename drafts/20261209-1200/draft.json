@@ -2,7 +2,7 @@
   "id": "20261209-1200",
   "created_at": "2026-12-09T08:02:04.556004+09:00",
   "publish_at": "2026-12-09T12:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "skill",
   "issue": "겨울 가습기 물때 관리법",
@@ -121,5 +121,9 @@
   "message": {
     "message_id": 1458,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18221363992348947",
+  "permalink": "https://www.instagram.com/reel/DgtkS0kAsN8/",
+  "published_at": "2026-12-09T12:02:41.960570+09:00",
+  "story_id": "18124033312964099"
 }
