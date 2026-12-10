@@ -1,0 +1,126 @@
+{
+  "id": "20261211-1200",
+  "created_at": "2026-12-11T08:03:48.252573+09:00",
+  "publish_at": "2026-12-11T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "에어프라이어 연기 줄이는 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "겨울에 창문을 닫고 에어프라이어를 자주 쓰면 연기와 기름 냄새가 집 안에 오래 남아서, 연기 원인인 기름때 관리법으로 골랐어요.",
+  "title": [
+    "연기 확 줄이는",
+    "에어프라이어 관리법 6"
+  ],
+  "highlight": "연기 확",
+  "subtitle": "굽기만 하고 청소는 미루셨죠?",
+  "scene": "Bright Korean home kitchen in morning winter sunlight from a window, light wood countertop, one white air fryer with a pulled-out basket on the counter, a small dish soap bottle and a soft sponge beside it, plain clean counter in the lower third, warm cozy tone",
+  "cover_image_prompt": "A cute 3D animated character version of an air fryer with big expressive eyes, worried face and tiny arms, a thin wisp of white smoke rising from it, sitting on a light wood counter in a bright Korean kitchen with morning window light, realistic warm lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "바스켓 10분 불리기",
+      "lines": [
+        "따뜻한 물에 세제 한 방울, 10분",
+        "굳은 기름이 불어 쉽게 닦여요"
+      ],
+      "note": "",
+      "image_prompt": "Hands placing the air fryer basket into a sink basin of warm soapy water, bubbles, same sunny kitchen counter nearby"
+    },
+    {
+      "title": "식힌 뒤 닦기",
+      "lines": [
+        "플러그 뽑고 30분 식히세요",
+        "열 있을 때 닦으면 코팅 상해요"
+      ],
+      "note": "뜨거울 때 찬물은 금지",
+      "image_prompt": "Unplugged air fryer with its cord resting on the counter and the basket slightly open to cool, a clock-less simple counter, hand resting beside it"
+    },
+    {
+      "title": "히터 쪽 닦기",
+      "lines": [
+        "식은 뒤 젖은 천을 꼭 짜서 쓱",
+        "윗부분 기름 튄 곳이 연기 원인"
+      ],
+      "note": "전원 뽑고 물은 흘리지 마세요",
+      "image_prompt": "A hand wiping the inside top of the cooled air fryer with a well-wrung damp cloth, a cotton swab on the counter"
+    },
+    {
+      "title": "기름 중간에 버리기",
+      "lines": [
+        "기름 많은 고기는 절반쯤 버려요",
+        "바닥에 기름 고이면 연기 나요"
+      ],
+      "note": "바스켓이 뜨거우니 집게 사용",
+      "image_prompt": "Tongs holding a basket with sausages and bacon, a small heat-safe bowl on the counter catching drained oil"
+    },
+    {
+      "title": "부드러운 수세미",
+      "lines": [
+        "스펀지로 가볍게 문지르세요",
+        "코팅이 벗겨지지 않아 오래가요"
+      ],
+      "note": "철수세미는 쓰지 마세요",
+      "image_prompt": "A hand gently scrubbing the basket with a soft yellow sponge over the sink, light foam, same sunny counter"
+    },
+    {
+      "title": "완전 말려 보관",
+      "lines": [
+        "뚜껑 열고 1시간 말리세요",
+        "남은 물기가 냄새와 녹 원인이에요"
+      ],
+      "note": "",
+      "image_prompt": "Clean air fryer with basket pulled out and left open to air dry on a dish towel on the counter, sunlight on it"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "본체를 통째로 물에 담그기",
+      "히터와 전선에 물 들어가면 고장",
+      "뜨거울 때 찬물 붓기도 금지예요"
+    ],
+    "image_prompt": "Same sunny kitchen counter with an air fryer body next to a sink full of water, a steel wool scrubber and a cold water pitcher placed on the counter as things not to use"
+  },
+  "save_line": "에어프라이어 연기 나는 친구한테 보내주세요",
+  "caption": "에어프라이어 관리법, 연기 날 때까지 몰랐어요 😅\n쓸수록 연기가 나는 건 바닥에 고인 기름이 가열되기 때문이에요.\n바스켓 10분 불리기, 식힌 뒤 닦기, 히터 쪽 닦기까지 6가지 정리했어요.\n철수세미와 통째로 물에 담그기는 꼭 피하세요.\n저장해두고 에어프라이어 닦을 때 꺼내보세요.\n에어프라이어 연기로 고민하는 가족·친구에게 보내주세요.\n여러분 에어프라이어는 마지막으로 언제 닦으셨어요?",
+  "hook": "에어프라이어 왜 쓸수록 연기 나요?",
+  "hashtags": [
+    "#에어프라이어",
+    "#에어프라이어청소",
+    "#에어프라이어관리",
+    "#주방꿀팁",
+    "#가전꿀팁"
+  ],
+  "photo_query": "air fryer kitchen",
+  "stake": {
+    "title": "왜 연기 나는지 아세요?",
+    "lines": [
+      "바닥에 고인 기름이 가열돼서요",
+      "닦지 않으면 쓸 때마다 쌓여요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "에어프라이어 왜 쓸수록 연기 나요?",
+      "score": 88
+    },
+    {
+      "formula": 10,
+      "text": "연기 나면 바스켓 10분이면 끝",
+      "score": 80
+    },
+    {
+      "formula": 1,
+      "text": "바스켓 안 닦고 1년 썼어요",
+      "score": 76
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "에어프라이어 연기, 이제 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1540,
+    "has_photo": false
+  }
+}
