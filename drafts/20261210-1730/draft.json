@@ -2,7 +2,7 @@
   "id": "20261210-1730",
   "created_at": "2026-12-10T14:01:55.135775+09:00",
   "publish_at": "2026-12-10T17:30:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "info",
   "issue": "주방 위생용품·가전 청소 주기 총정리",
@@ -131,5 +131,9 @@
   "message": {
     "message_id": 1498,
     "has_photo": false
-  }
+  },
+  "instagram_id": "17961398313260878",
+  "permalink": "https://www.instagram.com/p/Dgwu30mG6tg/",
+  "published_at": "2026-12-10T17:32:35.457205+09:00",
+  "story_id": "18456568264181055"
 }
