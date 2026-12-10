@@ -2,7 +2,7 @@
   "id": "20261211-0700",
   "created_at": "2026-12-10T22:45:59.778381+09:00",
   "publish_at": "2026-12-11T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "겨울 닫힌 집 공기 오염 주범 줄이는 요령",
@@ -114,5 +114,9 @@
   "message": {
     "message_id": 1525,
     "has_photo": false
-  }
+  },
+  "instagram_id": "17987839124902604",
+  "permalink": "https://www.instagram.com/reel/DgyLuS6hkli/",
+  "published_at": "2026-12-11T07:04:12.886956+09:00",
+  "story_id": "17915643150568875"
 }
