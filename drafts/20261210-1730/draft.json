@@ -1,0 +1,135 @@
+{
+  "id": "20261210-1730",
+  "created_at": "2026-12-10T14:01:55.135775+09:00",
+  "publish_at": "2026-12-10T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "주방 위생용품·가전 청소 주기 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "연말 손님맞이와 대청소를 앞두고, 매일·매주·매월 단위로 관리할 것을 한눈에 정리했어요",
+  "top_badge": "대청소 전 저장하세요!",
+  "title": [
+    "깜빡하기 쉬운",
+    "주방 청소 주기 10"
+  ],
+  "highlight": "청소 주기",
+  "basis": "일반 가정 위생 관리 상식 · 제품 설명서 우선",
+  "items": [
+    {
+      "name": "행주",
+      "badge": "매일",
+      "hint": "사용 후 삶기",
+      "detail": "쓴 날 삶아서 바싹 말려요",
+      "emoji": "🧺",
+      "icon_prompt": "a folded clean white kitchen dish cloth"
+    },
+    {
+      "name": "도마",
+      "badge": "매일",
+      "hint": "쓰고 바로 세척",
+      "detail": "세제로 닦고 뜨거운 물로 헹궈요",
+      "emoji": "🔪",
+      "icon_prompt": "a wooden cutting board"
+    },
+    {
+      "name": "수세미",
+      "badge": "매일",
+      "hint": "짜서 말리기",
+      "detail": "쓴 뒤 꼭 짜서 통풍되게 걸어요",
+      "emoji": "🧽",
+      "icon_prompt": "a yellow kitchen sponge scrubber"
+    },
+    {
+      "name": "배수구망",
+      "badge": "매일",
+      "hint": "음식물 비우기",
+      "detail": "찌꺼기는 그날 버리고 헹궈요",
+      "emoji": "🚰",
+      "icon_prompt": "a sink drain strainer basket"
+    },
+    {
+      "name": "에어프라이어",
+      "badge": "매번",
+      "hint": "쓴 뒤 세척",
+      "detail": "식은 뒤 바스켓을 세제로 씻어요",
+      "emoji": "🍟",
+      "icon_prompt": "an air fryer basket"
+    },
+    {
+      "name": "밥솥 패킹",
+      "badge": "주 1회",
+      "hint": "분리해 닦기",
+      "detail": "분리해서 닦고 말려 끼워요",
+      "emoji": "🍚",
+      "icon_prompt": "an electric rice cooker"
+    },
+    {
+      "name": "전자레인지",
+      "badge": "주 1회",
+      "hint": "내부 닦기",
+      "detail": "식은 뒤 젖은 행주로 닦아요",
+      "emoji": "🔲",
+      "icon_prompt": "a microwave oven"
+    },
+    {
+      "name": "전기포트",
+      "badge": "월 1회",
+      "hint": "구연산 세척",
+      "detail": "구연산물을 끓여 물때를 없애요",
+      "emoji": "☕",
+      "icon_prompt": "an electric kettle"
+    },
+    {
+      "name": "냉장고 선반",
+      "badge": "월 1회",
+      "hint": "꺼내 닦기",
+      "detail": "선반을 빼서 물로 닦고 말려요",
+      "emoji": "🧊",
+      "icon_prompt": "a refrigerator glass shelf"
+    },
+    {
+      "name": "후드 필터",
+      "badge": "월 1회",
+      "hint": "세제 불리기",
+      "detail": "따뜻한 물에 불려 기름을 빼요",
+      "emoji": "🌀",
+      "icon_prompt": "a kitchen range hood metal filter"
+    }
+  ],
+  "save_tile": [
+    "대청소 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "청소 전 체크",
+    "lines": [
+      "전원 끄고 코드 뽑기",
+      "설명서 먼저 확인"
+    ]
+  },
+  "footer_line": "저장해두고 대청소 때 꺼내보세요",
+  "footer_highlight": "대청소",
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "전원 꽂은 채 닦지 마세요",
+      "감전 위험이 있어요",
+      "세제는 섞어 쓰지 마세요"
+    ]
+  },
+  "save_line": "저장해두고 주말마다 확인하세요",
+  "caption": "행주 삶는 걸 며칠씩 미룬 적 있어요 😅\n\n주방 청소 주기 10가지 정리했어요\n매일, 주 1회, 월 1회로 나눠 봤어요\n\n행주: 매일 · 사용 후 삶아서 바싹 말려요\n도마: 매일 · 쓰고 바로 세제로 씻어요\n수세미: 매일 · 꼭 짜서 통풍되게 말려요\n배수구망: 매일 · 음식물은 그날 비워요\n에어프라이어: 매번 · 식은 뒤 바스켓을 씻어요\n밥솥 패킹: 주 1회 · 분리해서 닦고 말려요\n전자레인지: 주 1회 · 식은 뒤 내부를 닦아요\n전기포트: 월 1회 · 구연산물을 끓여 물때를 없애요\n냉장고 선반: 월 1회 · 꺼내서 닦고 말려요\n후드 필터: 월 1회 · 따뜻한 물에 불려 씻어요\n\n일반 가정 위생 관리 기준이고, 제품 설명서를 먼저 확인하세요. 전원은 꼭 끄고 닦아야 해요.\n저장해두고 대청소 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n여러분 집에서 제일 미루는 청소는 뭐예요?",
+  "hashtags": [
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#주방청소",
+    "#대청소",
+    "#청소주기"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 Cloudflare 무료",
+  "message": {
+    "message_id": 1498,
+    "has_photo": false
+  }
+}
