@@ -1,0 +1,118 @@
+{
+  "id": "20261211-0700",
+  "created_at": "2026-12-10T22:45:59.778381+09:00",
+  "publish_at": "2026-12-11T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "겨울 닫힌 집 공기 오염 주범 줄이는 요령",
+  "kind": "살림 꿀팁",
+  "angle": "창문 꽉 닫은 12월, 집 안 공기를 흐리게 하는 주방 속 의외의 물건들을 알아보고 환기·관리 요령으로 줄이는 방법이 지금 계절에 딱 맞아서 골랐어요",
+  "title": [
+    "겨울철 공기 확 바꾸는",
+    "주방 환기 요령 8"
+  ],
+  "highlight": "공기 확 바꾸는",
+  "subtitle": "창문 꽉 닫고 요리하셨죠?",
+  "scene": "Bright Korean home kitchen in morning winter sunlight from a window, light wooden countertop, a white countertop air purifier placed at the left side, a small potted herb and a ceramic mug nearby, clean simple lower third of the frame, warm cozy tone, no people, no text",
+  "cover_image_prompt": "The white air purifier standing on the sunlit wooden countertop with soft morning light through the window, a steaming mug and a small herb pot beside it, warm and airy mood, empty countertop space in the lower third",
+  "tips": [
+    {
+      "title": "요리 전 후드 켜기",
+      "lines": [
+        "요리 시작 전에 후드를 먼저 켜세요",
+        "연기가 퍼지기 전에 빨아들여요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pressing the button of a range hood above a stove with a pan of vegetables, same sunlit kitchen"
+    },
+    {
+      "title": "요리 후 10분 더",
+      "lines": [
+        "불을 끈 뒤에도 후드는 10분 두세요",
+        "남은 냄새와 습기가 빠져나가요"
+      ],
+      "note": "",
+      "image_prompt": "A stove with a pan just removed from heat, faint steam rising toward the hood, same kitchen counter"
+    },
+    {
+      "title": "하루 세 번 환기",
+      "lines": [
+        "창문을 하루 3번, 10분씩 여세요",
+        "추워도 잠깐이면 실내 공기가 바뀌어요"
+      ],
+      "note": "",
+      "image_prompt": "A hand opening the kitchen window slightly, curtain moving, morning sunlight on the countertop"
+    },
+    {
+      "title": "맞통풍 만들기",
+      "lines": [
+        "창문 두 곳을 열어 바람길을 만드세요",
+        "공기가 한 번에 쭉 빠져나가요"
+      ],
+      "note": "",
+      "image_prompt": "Two windows open in the bright kitchen, light curtains fluttering, clean countertop in front"
+    },
+    {
+      "title": "음식물 쓰레기 비우기",
+      "lines": [
+        "음식물 쓰레기는 하루 한 번 비우세요",
+        "냄새가 배는 걸 미리 막아줘요"
+      ],
+      "note": "",
+      "image_prompt": "A small lidded food waste bin on the countertop with a hand holding the lid, same sunlit kitchen"
+    },
+    {
+      "title": "배수구 뚜껑 덮기",
+      "lines": [
+        "설거지 후 배수구 거름망을 비우세요",
+        "하수 냄새가 올라오는 걸 줄여요"
+      ],
+      "note": "",
+      "image_prompt": "A clean sink drain strainer next to a dish brush on the countertop, sunlit kitchen"
+    },
+    {
+      "title": "공기청정기 위치",
+      "lines": [
+        "벽에서 30cm 떨어뜨려 두세요",
+        "흡입구가 막히지 않아 공기가 잘 돌아요"
+      ],
+      "note": "주방 불꽃 가까이에 두지 마세요",
+      "image_prompt": "The white air purifier with space around it on the countertop, a ruler-less gap to the wall, sunlight on the surface"
+    },
+    {
+      "title": "필터 주기 점검",
+      "lines": [
+        "공기청정기 필터는 설명서 주기로 확인하세요",
+        "먼지가 쌓이면 효율이 떨어져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand holding a clean white air purifier filter beside the purifier on the countertop"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "창문 닫고 후드 없이 굽지 마세요",
+      "연기와 냄새가 집안에 그대로 남아요",
+      "방향제로 냄새만 덮지 마세요"
+    ],
+    "image_prompt": "A pan with smoke on a stove with the hood off, a spray air freshener bottle and closed window nearby, same sunlit kitchen"
+  },
+  "save_line": "저장해두고 겨울에 요리할 때 꺼내보세요",
+  "caption": "겨울 주방 환기 요령, 창문 꽉 닫고 1년째 요리만 했어요 😅\n추워서 창문 열기 싫지만 요리 연기와 냄새는 집 안에 쌓여요.\n후드를 요리 전에 켜고, 끈 뒤에도 10분 두는 것부터 해보세요.\n하루 3번 10분씩 환기하고 공기청정기 필터도 점검해요.\n음식물 쓰레기와 배수구를 비우면 냄새도 확 줄어요.\n저장해두고 겨울에 요리할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 요리할 때 후드부터 켜세요, 창문부터 여세요?",
+  "hook": "겨울 주방 환기, 아직도 안 하세요?",
+  "hashtags": [
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#겨울환기",
+    "#공기청정기",
+    "#후드사용법"
+  ],
+  "photo_query": "winter kitchen air purifier",
+  "image_note": "10장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1525,
+    "has_photo": false
+  }
+}
