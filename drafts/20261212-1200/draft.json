@@ -1,0 +1,125 @@
+{
+  "id": "20261212-1200",
+  "created_at": "2026-12-12T08:02:12.476445+09:00",
+  "publish_at": "2026-12-12T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "전기포트 물때 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "겨울엔 따뜻한 차와 물을 자주 끓여서 전기포트 바닥에 하얀 가루가 눈에 띄어요. 왜 생기는지 모르는 분이 많은 주제예요.",
+  "title": [
+    "물때 싹 지우는",
+    "전기포트 관리법 6"
+  ],
+  "highlight": "물때 싹",
+  "subtitle": "하얀 가루 둥둥, 그냥 드셨죠?",
+  "scene": "Bright Korean home kitchen in winter morning, a white stainless electric kettle on a light wood countertop near a window with soft warm sunlight, a small cup and a dish towel nearby, simple clean counter, no text, no people's faces",
+  "cover_image_prompt": "A cute 3D animated character version of a stainless electric kettle with big expressive eyes, worried face and tiny arms, white limescale flakes floating inside, standing on a light wood countertop by a sunny window, realistic warm Korean kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "구연산 끓이기",
+      "lines": [
+        "물 500ml에 구연산 1큰술",
+        "끓인 뒤 30분 두면 녹아요"
+      ],
+      "note": "",
+      "image_prompt": "Same kettle on the counter, a hand pouring a spoon of white citric acid powder into the kettle, a measuring spoon beside it"
+    },
+    {
+      "title": "두 번 헹구기",
+      "lines": [
+        "맹물 가득 끓여 버리기 2번",
+        "신맛 냄새가 남지 않아요"
+      ],
+      "note": "",
+      "image_prompt": "Same kettle on the counter, a hand tipping the kettle to pour clear water into the sink edge, steam rising softly"
+    },
+    {
+      "title": "주둥이 면봉 닦기",
+      "lines": [
+        "면봉에 식초 묻혀 1~2분 닦아요",
+        "좁은 틈 물때까지 잡아요"
+      ],
+      "note": "전원 플러그 뽑고 닦으세요",
+      "image_prompt": "Same kettle on the counter, a hand holding a cotton swab cleaning the spout, a small bowl of vinegar beside it"
+    },
+    {
+      "title": "받침 물기 닦기",
+      "lines": [
+        "마른 행주로 바닥 접점 닦기",
+        "젖은 채 두면 고장 원인이에요"
+      ],
+      "note": "플러그 뽑은 뒤 닦으세요",
+      "image_prompt": "Same kettle lifted slightly off its power base on the counter, a hand wiping the base with a dry dish towel"
+    },
+    {
+      "title": "쓰고 물 비우기",
+      "lines": [
+        "다 쓰면 남은 물 바로 비워요",
+        "뚜껑 열고 말리면 냄새 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "Same kettle with its lid open standing on the counter to air dry, a dry dish towel folded beside it"
+    },
+    {
+      "title": "필요한 만큼만",
+      "lines": [
+        "컵 2잔이면 2잔만 끓이기",
+        "전기도 아끼고 끓는 시간도 짧아요"
+      ],
+      "note": "",
+      "image_prompt": "Same kettle on the counter, two empty cups beside it, a hand pouring water into the kettle with a water level visible"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "철수세미로 박박 문지르기",
+      "내부가 긁혀 물때가 더 붙어요",
+      "락스와 식초를 섞는 것도 위험해요"
+    ],
+    "image_prompt": "Same counter with a steel wool scrubber, a bottle of bleach and a bottle of vinegar placed apart near the kettle, no text on labels"
+  },
+  "save_line": "포트 바닥이 하얀 친구한테 보내주세요",
+  "caption": "전기포트 물때 제거, 1년 동안 그냥 끓여 마셨어요 😅\n전기포트 바닥 하얀 가루는 물속 칼슘이 열에 굳은 거예요.\n물 500ml에 구연산 1큰술이면 30분 만에 녹아요.\n헹굼 2번, 면봉 닦기, 받침 물기 닦기까지 6가지 정리했어요.\n저장해두고 포트 닦을 때 꺼내보세요.\n포트 바닥이 하얀 가족·친구에게 보내주세요.\n여러분 집 전기포트는 얼마나 되셨어요?",
+  "hook": "전기포트 바닥 하얀 가루 왜 생겨요?",
+  "hashtags": [
+    "#전기포트청소",
+    "#전기포트물때",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "electric kettle kitchen",
+  "stake": {
+    "title": "하얀 가루의 정체",
+    "lines": [
+      "물속 칼슘이 열에 굳어 하얗게 남아요",
+      "그냥 두면 층이 쌓여 닦기 힘들어져요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "전기포트 바닥 하얀 가루 왜 생겨요?",
+      "score": 88
+    },
+    {
+      "formula": 4,
+      "text": "구연산 1큰술로 포트 물때 끝",
+      "score": 80
+    },
+    {
+      "formula": 10,
+      "text": "포트 물때, 30분이면 끝",
+      "score": 78
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 포트 하얀 가루 걱정 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1572,
+    "has_photo": false
+  }
+}
