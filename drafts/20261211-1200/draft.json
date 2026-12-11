@@ -2,7 +2,7 @@
   "id": "20261211-1200",
   "created_at": "2026-12-11T08:03:48.252573+09:00",
   "publish_at": "2026-12-11T12:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "skill",
   "issue": "에어프라이어 연기 줄이는 관리법",
@@ -122,5 +122,9 @@
   "message": {
     "message_id": 1540,
     "has_photo": false
-  }
+  },
+  "instagram_id": "17917221822580580",
+  "permalink": "https://www.instagram.com/reel/Dgyt5_dBlii/",
+  "published_at": "2026-12-11T12:03:08.223228+09:00",
+  "story_id": "18022452440954007"
 }
