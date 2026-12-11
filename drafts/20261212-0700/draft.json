@@ -1,0 +1,118 @@
+{
+  "id": "20261212-0700",
+  "created_at": "2026-12-11T21:03:45.876692+09:00",
+  "publish_at": "2026-12-12T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "냉동실 식재료 냉동 보관법",
+  "kind": "주방 꿀팁",
+  "angle": "겨울 김장과 장보기 뒤 냉동실이 꽉 차는 시기라, 냉동실은 만능이 아니라는 기사에 맞춰 식재료별 올바른 냉동 요령을 묶었어요",
+  "title": [
+    "맛 그대로 지키는",
+    "냉동실 보관법 8"
+  ],
+  "highlight": "맛 그대로",
+  "subtitle": "일단 냉동실에 넣고 잊으셨죠?",
+  "scene": "Bright Korean home kitchen in the morning, a white top-load freezer drawer slightly open on the left side of a light wooden countertop, warm winter sunlight from a window on the right, a few clean glass containers and a roll of zip bags on the counter, bottom third of the frame is a plain empty countertop",
+  "cover_image_prompt": "Same bright Korean kitchen with the freezer drawer open showing neatly stacked flat frozen zip bags, a wooden countertop in front with a small pile of fresh vegetables and a bag of frozen meat, warm morning sunlight, no text, no faces",
+  "tips": [
+    {
+      "title": "소분해서 납작하게",
+      "lines": [
+        "1회분씩 나눠 납작하게 펴 얼리세요",
+        "빨리 얼고 해동도 빨라져요"
+      ],
+      "note": "",
+      "image_prompt": "Hands pressing a zip bag of sliced beef flat on the countertop, a few other flat bags nearby"
+    },
+    {
+      "title": "공기 최대한 빼기",
+      "lines": [
+        "지퍼백 입구를 살짝 열고 공기를 빼세요",
+        "냉동 화상과 냄새 배임을 막아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand squeezing air out of a zip bag filled with chopped green onions on the counter"
+    },
+    {
+      "title": "뜨거운 음식 식히기",
+      "lines": [
+        "갓 지은 밥은 한 김 식혀 넣으세요",
+        "냉동실 온도가 올라가지 않아요"
+      ],
+      "note": "뜨거운 채로 넣지 마세요",
+      "image_prompt": "Steamed rice portions wrapped in plastic wrap cooling on a wooden rack on the countertop"
+    },
+    {
+      "title": "날짜 적어 두기",
+      "lines": [
+        "봉지에 얼린 날짜를 적어 두세요",
+        "먹을 순서가 보여 버리는 게 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "A hand writing on a zip bag with a marker, a stack of labeled bags beside it, no readable text"
+    },
+    {
+      "title": "채소는 데쳐서",
+      "lines": [
+        "시금치·브로콜리는 살짝 데쳐 얼리세요",
+        "색과 식감이 덜 변해요"
+      ],
+      "note": "",
+      "image_prompt": "Blanched green broccoli and spinach drained in a colander on the counter"
+    },
+    {
+      "title": "고기는 랩으로 한 번",
+      "lines": [
+        "고기는 랩으로 싼 뒤 지퍼백에 넣으세요",
+        "냉동실 냄새와 마름을 막아요"
+      ],
+      "note": "",
+      "image_prompt": "Pork slices wrapped in plastic wrap being placed in a zip bag on the counter"
+    },
+    {
+      "title": "세워서 정리하기",
+      "lines": [
+        "납작한 봉지를 책처럼 세워 꽂으세요",
+        "한눈에 보여 찾느라 문 안 열어요"
+      ],
+      "note": "",
+      "image_prompt": "Flat frozen bags standing upright like books in a small plastic bin inside the freezer drawer"
+    },
+    {
+      "title": "냉장실에서 해동",
+      "lines": [
+        "먹기 전날 냉장실로 옮겨 두세요",
+        "물이 덜 빠져 맛이 유지돼요"
+      ],
+      "note": "실온 해동은 피하세요",
+      "image_prompt": "A bag of frozen fish moved onto a plate on the lower shelf of an open refrigerator, morning light"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "한 번 해동한 고기를 다시 얼리지 마세요",
+      "맛이 떨어지고 세균이 늘기 쉬워요",
+      "냉동실을 꽉 채우면 냉기가 안 돌아요"
+    ],
+    "image_prompt": "Same kitchen with a packed overfull freezer drawer open, a thawed piece of meat on a plate on the counter, bags piled messily"
+  },
+  "save_line": "저장해두고 장보고 온 날 꺼내보세요",
+  "caption": "냉동실 보관법, 일단 넣고 잊었다가 버린 적 많아요 😅\n소분해서 납작하게, 공기는 빼고 날짜는 적어 두세요.\n뜨거운 음식은 식혀서, 채소는 데쳐서 얼리면 맛이 달라요.\n해동은 냉장실에서, 한 번 녹인 건 다시 얼리지 않기!\n저장해두고 장보고 온 날 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분 냉동실에는 가장 오래된 게 뭐가 있나요?",
+  "hook": "냉동실, 이렇게 넣으면 손해",
+  "hashtags": [
+    "#냉동보관법",
+    "#냉동실정리",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#식재료보관"
+  ],
+  "photo_query": "freezer food storage kitchen",
+  "image_note": "10장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1557,
+    "has_photo": false
+  }
+}

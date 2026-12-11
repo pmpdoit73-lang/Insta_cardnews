@@ -259,6 +259,11 @@
       "at": "2026-12-10 14:02",
       "kind": "rule",
       "detail": "warning 설명이 2~3줄이 아님"
+    },
+    {
+      "at": "2026-12-11 21:04",
+      "kind": "rule",
+      "detail": "warning 설명이 2~3줄이 아님"
     }
   ],
   "last_review": "2026-12-06"
