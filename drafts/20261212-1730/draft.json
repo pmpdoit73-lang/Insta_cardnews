@@ -1,0 +1,131 @@
+{
+  "id": "20261212-1730",
+  "created_at": "2026-12-12T14:02:32.347054+09:00",
+  "publish_at": "2026-12-12T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "겨울철 주방 세제·청소용품 섞어 쓰면 안 되는 조합과 용도별 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "연말 대청소와 김장철에 세제를 이것저것 쓰는 때라, 헷갈리는 청소용품별 올바른 쓰임을 한 장으로 정리",
+  "top_badge": "대청소 전 저장하세요!",
+  "title": [
+    "청소할 때 헷갈리는",
+    "주방 청소용품 10"
+  ],
+  "highlight": "청소용품",
+  "basis": "제품 표기 기준 · 주방 청소 상식",
+  "items": [
+    {
+      "name": "베이킹소다",
+      "badge": "기름때",
+      "hint": "가스레인지 주변",
+      "detail": "물에 개어 바르고 문질러 닦아요",
+      "emoji": "🧂",
+      "icon_prompt": "a small jar of baking soda powder"
+    },
+    {
+      "name": "구연산",
+      "badge": "물때",
+      "hint": "수전·전기포트",
+      "detail": "물에 풀어 닦으면 하얀 물때가 풀려요",
+      "emoji": "🍋",
+      "icon_prompt": "a jar of white citric acid powder"
+    },
+    {
+      "name": "식초",
+      "badge": "냄새",
+      "hint": "도마·행주 헹굼",
+      "detail": "물에 희석해 가볍게 헹궈요",
+      "emoji": "🧴",
+      "icon_prompt": "a glass bottle of white vinegar"
+    },
+    {
+      "name": "주방세제",
+      "badge": "설거지",
+      "hint": "식기·조리도구",
+      "detail": "소량만 풀어 거품 내어 쓰세요",
+      "emoji": "🫧",
+      "icon_prompt": "a bottle of dish soap with a pump"
+    },
+    {
+      "name": "과탄산소다",
+      "badge": "찌든때",
+      "hint": "행주·텀블러",
+      "detail": "따뜻한 물에 풀어 담가 두세요",
+      "emoji": "🥣",
+      "icon_prompt": "a pouch of oxygen bleach powder with a scoop"
+    },
+    {
+      "name": "락스",
+      "badge": "소독",
+      "hint": "배수구·도마",
+      "detail": "희석해서 쓰고 꼭 환기하세요",
+      "emoji": "⚠️",
+      "icon_prompt": "a bottle of household bleach with a blue cap"
+    },
+    {
+      "name": "철수세미",
+      "badge": "스텐용",
+      "hint": "코팅 팬은 금지",
+      "detail": "스텐 냄비 찌든때에만 쓰세요",
+      "emoji": "🧽",
+      "icon_prompt": "a ball of steel wool scrubber"
+    },
+    {
+      "name": "수세미",
+      "badge": "2주",
+      "hint": "교체 주기",
+      "detail": "냄새나면 기간 전에도 바꿔요",
+      "emoji": "🧼",
+      "icon_prompt": "a yellow kitchen sponge"
+    },
+    {
+      "name": "고무장갑",
+      "badge": "3개월",
+      "hint": "교체 주기",
+      "detail": "찢어지거나 끈적이면 바로 교체",
+      "emoji": "🧤",
+      "icon_prompt": "a pair of yellow rubber gloves"
+    },
+    {
+      "name": "행주",
+      "badge": "1개월",
+      "hint": "교체 주기",
+      "detail": "삶아도 냄새나면 새로 바꿔요",
+      "emoji": "🧺",
+      "icon_prompt": "a folded clean white dish cloth"
+    }
+  ],
+  "save_tile": [
+    "대청소 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "섞기 전 체크",
+    "lines": [
+      "락스와 식초 섞지 않기",
+      "환기하며 청소하기"
+    ]
+  },
+  "footer_line": "저장해두고 대청소 때 꺼내보세요",
+  "footer_highlight": "대청소",
+  "warning": {
+    "title": "이건 절대 섞지 마세요",
+    "lines": [
+      "락스와 식초·구연산은 절대 금지",
+      "유해 가스가 나와 위험해요",
+      "세제는 따로따로 쓰고 헹구세요"
+    ]
+  },
+  "save_line": "저장하고 대청소 때 확인",
+  "caption": "주방 청소용품 쓰임새, 저는 20년 넘게 대충 알고 썼어요 😅\n\n연말 대청소 전에 헷갈리는 청소용품을 정리했어요\n\n베이킹소다: 기름때 · 물에 개어 문질러요\n구연산: 물때 · 수전과 전기포트에 좋아요\n식초: 냄새 · 물에 희석해 헹궈요\n주방세제: 설거지 · 소량만 풀어 쓰세요\n과탄산소다: 찌든때 · 따뜻한 물에 담가요\n락스: 소독 · 희석해서 쓰고 환기해요\n철수세미: 스텐용 · 코팅 팬은 쓰지 마세요\n수세미: 2주 · 냄새나면 바로 교체해요\n고무장갑: 3개월 · 찢어지면 교체해요\n행주: 1개월 · 냄새나면 새로 바꿔요\n\n락스와 식초·구연산은 절대 섞지 마세요, 꼭 따로 쓰세요\n저장해두고 대청소할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n여러분 집 수세미는 얼마나 자주 바꾸세요?",
+  "hashtags": [
+    "#주방청소",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#대청소",
+    "#청소용품"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 Cloudflare 무료"
+}
