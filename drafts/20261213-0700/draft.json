@@ -2,7 +2,7 @@
   "id": "20261213-0700",
   "created_at": "2026-12-12T21:04:05.371260+09:00",
   "publish_at": "2026-12-13T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "식기세척기 사전 헹굼 없이 쓰는 법",
@@ -105,5 +105,9 @@
   "message": {
     "message_id": 1589,
     "has_photo": false
-  }
+  },
+  "instagram_id": "17928144960451439",
+  "permalink": "https://www.instagram.com/reel/Dg3VKQzvE0g/",
+  "published_at": "2026-12-13T07:03:08.408392+09:00",
+  "story_id": "18120998090042754"
 }
