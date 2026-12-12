@@ -1,0 +1,125 @@
+{
+  "id": "20261213-1200",
+  "created_at": "2026-12-13T08:02:30.259664+09:00",
+  "publish_at": "2026-12-13T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "겨울 베란다 김치냉장고 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "한겨울 베란다에서 김치냉장고가 덜 시원해 보이는 이유와 관리 요령이 지금 계절에 딱 맞아서 골랐어요.",
+  "title": [
+    "겨울 베란다 냉기 살리는",
+    "김치냉장고 관리법 6"
+  ],
+  "highlight": "냉기 살리는",
+  "subtitle": "베란다 김치냉장고, 미지근하죠?",
+  "scene": "A bright Korean home veranda kitchen corner with a cream-colored stand-type kimchi refrigerator beside a clean light wood counter, soft winter morning sunlight streaming through a window, a small plant and a folded cloth on the counter, warm cozy tone, bottom third of the frame plain counter surface",
+  "cover_image_prompt": "A cute 3D animated character version of a cream kimchi refrigerator with big expressive eyes, shivering worried face and tiny arms hugging itself, standing in a sunny Korean veranda with frosty window light, realistic warm kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "문 패킹 닦기",
+      "lines": [
+        "따뜻한 물 적신 행주로 닦으세요",
+        "틈이 깨끗해야 냉기가 안 새요"
+      ],
+      "note": "",
+      "image_prompt": "A hand wiping the rubber door gasket of the same kimchi refrigerator with a damp cloth, door slightly open"
+    },
+    {
+      "title": "벽에서 띄우기",
+      "lines": [
+        "뒷벽과 10cm 정도 띄우세요",
+        "열이 빠져야 냉각이 잘돼요"
+      ],
+      "note": "",
+      "image_prompt": "A hand holding a ruler-like gap between the back of the same kimchi refrigerator and the veranda wall"
+    },
+    {
+      "title": "70%만 채우기",
+      "lines": [
+        "김치통은 70%만 채우세요",
+        "빈틈이 있어야 냉기가 돌아요"
+      ],
+      "note": "",
+      "image_prompt": "Several kimchi containers neatly arranged with gaps inside the open same kimchi refrigerator, hand placing one container"
+    },
+    {
+      "title": "뒷면 먼지 청소",
+      "lines": [
+        "전원 뽑고 마른 천으로 닦으세요",
+        "먼지가 쌓이면 열 배출이 느려요"
+      ],
+      "note": "전원 플러그를 뽑고 하세요",
+      "image_prompt": "A hand with a dry cloth wiping dust from the lower back vent of the same kimchi refrigerator, plug unplugged and lying beside"
+    },
+    {
+      "title": "햇빛 가리기",
+      "lines": [
+        "창가 직사광선은 커튼으로 가리세요",
+        "낮에 안쪽 온도가 오르는 걸 막아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pulling a light linen curtain across the window beside the same kimchi refrigerator"
+    },
+    {
+      "title": "한 번에 꺼내기",
+      "lines": [
+        "꺼낼 김치는 한꺼번에 꺼내세요",
+        "문 열 때마다 냉기가 빠져나가요"
+      ],
+      "note": "",
+      "image_prompt": "A hand taking one container out of the same kimchi refrigerator while the door is open only a little, a small tray on the counter"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "냉기 나오는 곳을 가리지 마세요",
+      "젖은 손으로 전원 만지지 마세요",
+      "뒷면 청소 때 전원 켜두지 마세요"
+    ],
+    "image_prompt": "The same kimchi refrigerator with a blanket draped over its vents and a wet cloth near the plug on the counter, no people"
+  },
+  "save_line": "베란다에 김치냉장고 둔 친구한테 보내주세요",
+  "caption": "겨울 베란다 김치냉장고 관리법, 이제야 알았어요 😅\n김치냉장고가 덜 시원할 땐 6가지만 확인해 보세요.\n문 패킹 닦기, 벽에서 10cm 띄우기, 70%만 채우기가 핵심이에요.\n뒷면 먼지 청소, 햇빛 가리기, 문 여는 횟수 줄이기도 도움이 돼요.\n저장해두고 김치냉장고가 미지근할 때 꺼내보세요.\n베란다에 김치냉장고 둔 가족·친구에게 보내주세요.\n여러분 집 김치냉장고는 어디에 있어요?",
+  "hook": "겨울 베란다 김치냉장고 왜 덜 시원해요?",
+  "hashtags": [
+    "#김치냉장고",
+    "#김치냉장고관리",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "kimchi refrigerator veranda",
+  "stake": {
+    "title": "겨울엔 오히려 덜 차가워요",
+    "lines": [
+      "주변이 추우면 모터가 덜 돌아요",
+      "그래서 안쪽 냉기가 약해질 수 있어요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "겨울 베란다 김치냉장고 왜 덜 시원해요?",
+      "score": 90
+    },
+    {
+      "formula": 14,
+      "text": "베란다 김치냉장고면 꼭 보세요",
+      "score": 78
+    },
+    {
+      "formula": 22,
+      "text": "겨울엔 더 차가울 줄 알았죠?",
+      "score": 70
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 김치냉장고 겨울 걱정 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1603,
+    "has_photo": false
+  }
+}
