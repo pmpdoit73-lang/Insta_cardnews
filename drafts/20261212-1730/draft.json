@@ -2,7 +2,7 @@
   "id": "20261212-1730",
   "created_at": "2026-12-12T14:02:32.347054+09:00",
   "publish_at": "2026-12-12T17:30:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "info",
   "issue": "겨울철 주방 세제·청소용품 섞어 쓰면 안 되는 조합과 용도별 총정리",
@@ -127,5 +127,9 @@
     "#대청소",
     "#청소용품"
   ],
-  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 Cloudflare 무료"
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 Cloudflare 무료",
+  "instagram_id": "18042563183852491",
+  "permalink": "https://www.instagram.com/p/Dg14b73m6db/",
+  "published_at": "2026-12-12T17:32:21.714036+09:00",
+  "story_id": "18172356103472247"
 }
