@@ -1,0 +1,109 @@
+{
+  "id": "20261213-0700",
+  "created_at": "2026-12-12T21:04:05.371260+09:00",
+  "publish_at": "2026-12-13T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "식기세척기 사전 헹굼 없이 쓰는 법",
+  "kind": "가전 꿀팁",
+  "angle": "식기세척기 돌리기 전 물로 헹구면 전기와 물을 더 쓴다는 기사가 나와 화제예요. 설거지가 잦은 연말 모임 철에 맞게 배치와 사용 요령을 묶었어요.",
+  "title": [
+    "물·전기 아끼는",
+    "식기세척기 사용법 7"
+  ],
+  "highlight": "아끼는",
+  "subtitle": "헹궈서 넣느라 두 번 일하셨죠?",
+  "scene": "Bright Korean home kitchen in the morning, a built-in dishwasher with its door open and the lower rack pulled out, clean light wood countertop in the foreground, soft winter sunlight from a window on the left, a small potted herb by the window, warm and tidy atmosphere, bottom third of the frame is a plain empty countertop",
+  "cover_image_prompt": "Same kitchen scene: open dishwasher with the lower rack neatly loaded with white plates and bowls, sparkling clean, morning sunlight streaming in, plain countertop in the bottom third",
+  "tips": [
+    {
+      "title": "사전 헹굼 생략",
+      "lines": [
+        "큰 찌꺼기만 털고 바로 넣어요",
+        "미리 헹군 물과 전기를 아껴요"
+      ],
+      "note": "눌어붙은 건 살짝 불려요",
+      "image_prompt": "A hand scraping leftover food scraps from a plate into a small bin, plate on the countertop next to the open dishwasher"
+    },
+    {
+      "title": "오목한 면은 아래로",
+      "lines": [
+        "오목한 면은 아래로 향하게 놓아요",
+        "물이 고이지 않고 잘 빠져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand placing a bowl upside down in the lower rack of the dishwasher"
+    },
+    {
+      "title": "더러운 면은 안쪽",
+      "lines": [
+        "때 묻은 면은 물 나오는 쪽으로",
+        "세척수가 바로 닿아 깨끗해요"
+      ],
+      "note": "",
+      "image_prompt": "Plates standing in the lower rack all facing the center of the dishwasher, a hand adjusting one plate"
+    },
+    {
+      "title": "80%만 채우기",
+      "lines": [
+        "선반은 80%쯤 채워 돌려요",
+        "너무 빽빽하면 물이 못 닿아요"
+      ],
+      "note": "",
+      "image_prompt": "Dishwasher rack loaded about four-fifths full with dishes, a little space left between items"
+    },
+    {
+      "title": "겹치지 않게",
+      "lines": [
+        "그릇은 겹치지 않게 간격 두세요",
+        "겹치면 그 사이가 안 씻겨요"
+      ],
+      "note": "",
+      "image_prompt": "Close view of bowls and plates spaced apart in the rack, a hand moving a bowl slightly to leave a gap"
+    },
+    {
+      "title": "세제는 정량만",
+      "lines": [
+        "세제는 정량만 넣어요",
+        "많이 넣어도 더 깨끗하진 않아요"
+      ],
+      "note": "식기세척기 전용 세제만 써요",
+      "image_prompt": "A hand placing a single dishwasher detergent tablet into the detergent compartment of the open door"
+    },
+    {
+      "title": "문 열어 말리기",
+      "lines": [
+        "끝나면 문을 살짝 열어 두세요",
+        "남은 습기가 빠져 냄새 덜해요"
+      ],
+      "note": "뜨거운 김은 조심하세요",
+      "image_prompt": "Dishwasher door slightly ajar with a little steam rising, clean dishes visible inside, empty countertop in front"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "손설거지 세제는 넣지 마세요",
+      "거품이 넘쳐 고장 날 수 있어요",
+      "나무·코팅 벗겨진 팬도 빼세요"
+    ],
+    "image_prompt": "Same kitchen countertop with a bottle of hand dish soap, a wooden cutting board and a worn nonstick pan placed in front of the dishwasher"
+  },
+  "save_line": "저장해두고 설거지가 쌓일 때 꺼내보세요",
+  "caption": "식기세척기 사용법, 저는 30년 살림하고도 미리 헹궈서 넣었어요 😅\n큰 찌꺼기만 털고 바로 넣어도 충분해요.\n오목한 면은 아래로, 더러운 면은 안쪽으로 놓아요.\n선반은 80%쯤 채우고 세제는 정량만 쓰면 돼요.\n끝나면 문을 살짝 열어 습기를 날려 주세요.\n저장해두고 설거지가 쌓일 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 식기세척기 돌리기 전에 헹구세요, 그냥 넣으세요?",
+  "hook": "식기세척기, 아직도 헹궈 넣어요?",
+  "hashtags": [
+    "#식기세척기",
+    "#식기세척기사용법",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#가전꿀팁"
+  ],
+  "photo_query": "dishwasher loading kitchen",
+  "image_note": "9장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1589,
+    "has_photo": false
+  }
+}
