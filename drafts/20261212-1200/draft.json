@@ -2,7 +2,7 @@
   "id": "20261212-1200",
   "created_at": "2026-12-12T08:02:12.476445+09:00",
   "publish_at": "2026-12-12T12:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "skill",
   "issue": "전기포트 물때 관리법",
@@ -121,5 +121,9 @@
   "message": {
     "message_id": 1572,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18079889117772025",
+  "permalink": "https://www.instagram.com/reel/Dg1SvvTh3Zr/",
+  "published_at": "2026-12-12T12:03:32.832029+09:00",
+  "story_id": "18173188042470048"
 }
