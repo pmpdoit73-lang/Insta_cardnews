@@ -2,7 +2,7 @@
   "id": "20261213-1730",
   "created_at": "2026-12-13T14:03:26.852281+09:00",
   "publish_at": "2026-12-13T17:30:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "info",
   "issue": "식기세척기에 넣어도 되는 그릇·도구 총정리",
@@ -123,5 +123,9 @@
   "message": {
     "message_id": 1609,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18055372922619557",
+  "permalink": "https://www.instagram.com/p/Dg4dPMClQU9/",
+  "published_at": "2026-12-13T17:32:32.747013+09:00",
+  "story_id": "17998521168074075"
 }
