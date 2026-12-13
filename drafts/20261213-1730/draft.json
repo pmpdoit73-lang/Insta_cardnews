@@ -1,0 +1,127 @@
+{
+  "id": "20261213-1730",
+  "created_at": "2026-12-13T14:03:26.852281+09:00",
+  "publish_at": "2026-12-13T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "식기세척기에 넣어도 되는 그릇·도구 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "연말 모임으로 설거지가 쌓이는 12월, 식기세척기에 넣었다가 망가뜨리기 쉬운 주방도구를 한눈에 정리했어요",
+  "top_badge": "설거지 전 저장하세요!",
+  "title": [
+    "넣었다 후회하는 그릇",
+    "식기세척기 9종"
+  ],
+  "highlight": "식기세척기",
+  "basis": "제품 설명서 표시 확인 기준 · 일반 소재별 가이드",
+  "items": [
+    {
+      "name": "스테인리스",
+      "badge": "O 가능",
+      "hint": "수저·식판류",
+      "detail": "대부분 가능해요, 표시만 확인하세요",
+      "emoji": "🥄",
+      "icon_prompt": "a stainless steel spoon and fork"
+    },
+    {
+      "name": "유리 그릇",
+      "badge": "O 가능",
+      "hint": "강화유리 위주",
+      "detail": "얇은 유리잔은 칸막이에 고정해요",
+      "emoji": "🥣",
+      "icon_prompt": "a clear glass bowl"
+    },
+    {
+      "name": "도자기",
+      "badge": "O 가능",
+      "hint": "금테 장식 제외",
+      "detail": "금박·은박 장식은 벗겨질 수 있어요",
+      "emoji": "🍽️",
+      "icon_prompt": "a white ceramic dinner plate"
+    },
+    {
+      "name": "플라스틱통",
+      "badge": "주의",
+      "hint": "가능 표시 확인",
+      "detail": "열에 약해 밑바닥 표시를 봐요",
+      "emoji": "🥡",
+      "icon_prompt": "a plastic food storage container"
+    },
+    {
+      "name": "나무 도마",
+      "badge": "X 불가",
+      "hint": "뒤틀림·갈라짐",
+      "detail": "물과 열에 휘어 손세척이 좋아요",
+      "emoji": "🪵",
+      "icon_prompt": "a wooden cutting board"
+    },
+    {
+      "name": "나무 수저",
+      "badge": "X 불가",
+      "hint": "갈라지고 변색",
+      "detail": "열과 물에 상해 손으로 씻어요",
+      "emoji": "🥢",
+      "icon_prompt": "a wooden spoon"
+    },
+    {
+      "name": "코팅 팬",
+      "badge": "X 손세척",
+      "hint": "코팅 벗겨짐",
+      "detail": "세제와 열에 코팅이 상할 수 있어요",
+      "emoji": "🍳",
+      "icon_prompt": "a non-stick frying pan"
+    },
+    {
+      "name": "주철 팬",
+      "badge": "X 불가",
+      "hint": "녹슬 수 있어요",
+      "detail": "길들인 기름막이 벗겨져 녹이 슬어요",
+      "emoji": "🍲",
+      "icon_prompt": "a cast iron skillet"
+    },
+    {
+      "name": "식칼",
+      "badge": "X 불가",
+      "hint": "날이 무뎌져요",
+      "detail": "부딪혀 날이 상하니 손세척해요",
+      "emoji": "🔪",
+      "icon_prompt": "a kitchen knife"
+    }
+  ],
+  "save_tile": [
+    "설거지 전에",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "넣기 전 체크",
+    "lines": [
+      "바닥 표시 확인",
+      "칼·나무는 빼요"
+    ]
+  },
+  "footer_line": "저장해두고 설거지 전 꺼내보세요",
+  "footer_highlight": "저장해두고",
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "나무 도마·수저 넣지 마세요",
+      "물과 열에 갈라지고 휘어요",
+      "칼도 날이 상해 따로 씻어요"
+    ]
+  },
+  "save_line": "저장해두고 설거지 전 확인하세요",
+  "caption": "식기세척기에 나무 도마를 넣었다가 휘어버린 적 있어요 😅\n\n식기세척기에 넣어도 되는 그릇과 도구를 한 장으로 정리했어요.\n\n스테인리스: O 가능 · 수저·식판류는 대부분 가능해요\n유리 그릇: O 가능 · 얇은 유리잔은 칸막이에 고정해요\n도자기: O 가능 · 금박·은박 장식은 벗겨질 수 있어요\n플라스틱통: 주의 · 바닥의 가능 표시를 확인해요\n나무 도마: X 불가 · 물과 열에 휘어요\n나무 수저: X 불가 · 갈라지고 변색돼요\n코팅 팬: X 손세척 · 코팅이 상할 수 있어요\n주철 팬: X 불가 · 녹이 슬어요\n식칼: X 불가 · 날이 무뎌져요\n\n제품 설명서 표시 확인 기준으로 정리했어요. 같은 소재라도 제품마다 다르니 꼭 표시를 봐 주세요.\n저장해두고 설거지 전에 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 식기세척기에 뭘 제일 많이 넣으세요?",
+  "hashtags": [
+    "#식기세척기",
+    "#식기세척기꿀팁",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#설거지"
+  ],
+  "image_note": "그림 9개 중 제미나이 0개, 이모지 9개, 캐릭터 Cloudflare 무료",
+  "message": {
+    "message_id": 1609,
+    "has_photo": false
+  }
+}
