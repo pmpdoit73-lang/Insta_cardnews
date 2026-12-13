@@ -1,0 +1,126 @@
+{
+  "id": "20261214-1200",
+  "created_at": "2026-12-14T08:02:09.737612+09:00",
+  "publish_at": "2026-12-14T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "김치통 냄새·색 빼는 관리법",
+  "kind": "주방 꿀팁",
+  "angle": "김장철이라 김치통을 꺼내는 때에 맞춰, 물로 씻어도 안 빠지는 냄새와 붉은 물이 왜 배는지와 빼는 요령을 묶었어요.",
+  "title": [
+    "냄새 색 싹 빼는",
+    "김치통 관리법 6"
+  ],
+  "highlight": "냄새",
+  "subtitle": "아무리 씻어도 김치통에서 냄새 나죠?",
+  "scene": "A bright Korean home kitchen in the morning, a clean light wooden countertop by a window with warm sunlight, a medium-size plastic kimchi container with a lid in the center of the counter, a small dish towel and a dish soap bottle softly in the background",
+  "cover_image_prompt": "A cute 3D animated character version of a red-stained plastic kimchi container with big expressive eyes, embarrassed smelly face and tiny arms, sitting on a sunlit kitchen counter by a window, realistic warm kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "설탕 하룻밤 두기",
+      "lines": [
+        "빈 통에 설탕 3큰술 넣고 하룻밤",
+        "냄새를 빨아들여 줘요"
+      ],
+      "note": "통은 물기 없이 마른 상태로",
+      "image_prompt": "A hand spooning white sugar into the empty dry kimchi container on the counter, a small sugar jar beside it"
+    },
+    {
+      "title": "베이킹소다 불리기",
+      "lines": [
+        "따뜻한 물에 소다 2큰술, 30분",
+        "묵은 냄새가 쉽게 빠져요"
+      ],
+      "note": "끓는 물은 붓지 마세요",
+      "image_prompt": "The kimchi container filled with warm water and baking soda, a spoon and a small baking soda box next to it"
+    },
+    {
+      "title": "쌀뜨물 담그기",
+      "lines": [
+        "쌀뜨물을 가득 채워 하룻밤",
+        "남은 냄새를 순하게 잡아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pouring cloudy rice water into the kimchi container, a small bowl of rice nearby"
+    },
+    {
+      "title": "햇볕에 말리기",
+      "lines": [
+        "씻은 통을 뒤집어 반나절 말려요",
+        "자외선에 냄새와 색이 옅어져요"
+      ],
+      "note": "",
+      "image_prompt": "The washed kimchi container and its lid upside down on the sunny window sill to dry, bright sunbeam on it"
+    },
+    {
+      "title": "식용유 코팅",
+      "lines": [
+        "키친타월에 식용유 몇 방울 닦기",
+        "김치 담기 전 붉은 물이 덜 배요"
+      ],
+      "note": "",
+      "image_prompt": "A hand wiping the inside of the clean kimchi container with a paper towel, a small cooking oil bottle beside it"
+    },
+    {
+      "title": "커피찌꺼기 넣기",
+      "lines": [
+        "바싹 말린 찌꺼기 2큰술, 하루",
+        "남은 냄새를 흡수해 줘요"
+      ],
+      "note": "물기 있으면 곰팡이 생겨요",
+      "image_prompt": "A small bowl of dried coffee grounds beside the open kimchi container, a hand placing a spoonful inside"
+    }
+  ],
+  "warning": {
+    "title": "이건 하지 마세요",
+    "lines": [
+      "락스와 식초를 섞지 마세요",
+      "유해 가스가 나와 위험해요",
+      "철수세미는 통에 흠집을 내요"
+    ],
+    "image_prompt": "On the same counter, a bleach bottle, a vinegar bottle and a steel wool scrubber placed beside the kimchi container"
+  },
+  "save_line": "김장 앞둔 엄마한테 보내주세요",
+  "caption": "김치통 냄새, 3년 동안 물로만 씻었어요 😅\n설탕 3큰술, 베이킹소다 2큰술처럼 집에 있는 걸로 냄새 빼는 방법 6가지를 모았어요.\n식용유로 코팅하면 붉은 물도 덜 배요.\n김장 전에 저장해두고 김치통 꺼낼 때 열어보세요.\n김치통 냄새로 고민하는 가족·친구에게 보내주세요.\n여러분 집 김치통은 몇 년 쓰셨어요?",
+  "hook": "김치통 냄새는 왜 안 빠져요?",
+  "hashtags": [
+    "#김치통냄새",
+    "#김치통세척",
+    "#김장준비",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "kimchi container kitchen",
+  "stake": {
+    "title": "냄새가 배는 이유",
+    "lines": [
+      "플라스틱 틈새로 양념이 스며요",
+      "그래서 물로만 씻으면 안 빠져요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "김치통 냄새는 왜 안 빠져요?",
+      "score": 90
+    },
+    {
+      "formula": 1,
+      "text": "김치통 냄새, 설탕 3큰술로 끝",
+      "score": 80
+    },
+    {
+      "formula": 19,
+      "text": "김장 전에 김치통 이것부터",
+      "score": 72
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 김치통 냄새 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1639,
+    "has_photo": false
+  }
+}
