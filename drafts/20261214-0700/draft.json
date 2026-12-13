@@ -2,7 +2,7 @@
   "id": "20261214-0700",
   "created_at": "2026-12-13T21:02:13.465778+09:00",
   "publish_at": "2026-12-14T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "서랍 속 주방칼 안전 보관법",
@@ -105,5 +105,9 @@
   "message": {
     "message_id": 1623,
     "has_photo": false
-  }
+  },
+  "instagram_id": "17909775759354012",
+  "permalink": "https://www.instagram.com/reel/Dg558OGBcMO/",
+  "published_at": "2026-12-14T07:03:02.654696+09:00",
+  "story_id": "18045877493640783"
 }
