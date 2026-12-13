@@ -1,0 +1,109 @@
+{
+  "id": "20261214-0700",
+  "created_at": "2026-12-13T21:02:13.465778+09:00",
+  "publish_at": "2026-12-14T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "서랍 속 주방칼 안전 보관법",
+  "kind": "주방 꿀팁",
+  "angle": "버리려던 랩 상자와 골판지로 서랍 속 칼에 덮개를 만드는 요령이 화제예요. 연말 대청소와 주방 정리 시즌에 맞는 살림 꿀팁이에요.",
+  "title": [
+    "손 베임 막는",
+    "주방칼 보관법 7"
+  ],
+  "highlight": "손 베임",
+  "subtitle": "서랍 열 때마다 조마조마하셨죠?",
+  "scene": "Bright Korean home kitchen in morning winter sunlight from a side window, light wood countertop, one open kitchen drawer with a stainless steel chef knife as the main subject, small ceramic cup and a folded dish towel in the background, clean and simple lower third of the frame, warm tones, no people, no text",
+  "cover_image_prompt": "Same kitchen scene: a chef knife resting beside an open drawer, a flattened plastic wrap box folded into a simple blade sleeve on the countertop, soft morning sunlight, warm and bright, empty countertop in the lower third",
+  "tips": [
+    {
+      "title": "랩 상자 칼집",
+      "lines": [
+        "랩 상자를 칼 길이로 접어요",
+        "날이 안 닿아 손이 안전해요"
+      ],
+      "note": "칼끝이 밖으로 나오지 않게 하세요",
+      "image_prompt": "A hand sliding a chef knife into a folded cardboard wrap box sleeve on the countertop"
+    },
+    {
+      "title": "골판지 덮개",
+      "lines": [
+        "골판지를 칼 크기로 두 겹 접어요",
+        "테이프로 붙이면 날이 가려져요"
+      ],
+      "note": "",
+      "image_prompt": "Corrugated cardboard folded double and taped into a blade cover, laid next to scissors and tape roll"
+    },
+    {
+      "title": "칼날 방향",
+      "lines": [
+        "서랍 안 칼날은 한쪽으로 두세요",
+        "손을 넣을 때 베일 일이 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "Open drawer with several knives lined up, all blades facing the same direction"
+    },
+    {
+      "title": "수건 깔기",
+      "lines": [
+        "서랍에 수건 한 장을 깔아요",
+        "칼이 미끄러지지 않아 소리도 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "A folded cotton dish towel lining the bottom of an open drawer with a knife resting on it"
+    },
+    {
+      "title": "씻고 닦기",
+      "lines": [
+        "쓴 칼은 바로 씻어 물기를 닦아요",
+        "녹과 세균이 덜 생겨요"
+      ],
+      "note": "칼등 쪽으로 천을 움직이세요",
+      "image_prompt": "A hand wiping a knife dry with a clean cloth next to a drying rack"
+    },
+    {
+      "title": "아이 손 피하기",
+      "lines": [
+        "칼은 아이 손이 안 닿게 두세요",
+        "높은 칸이나 잠금 칸이 좋아요"
+      ],
+      "note": "",
+      "image_prompt": "A high kitchen cabinet shelf with a knife block placed safely, small child cup sitting low on the counter"
+    },
+    {
+      "title": "자주 쓰는 칼",
+      "lines": [
+        "자주 쓰는 칼은 도마 가까이 두세요",
+        "꺼내 오는 동안 사고가 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "A cutting board with a wooden knife block beside it at arm's reach on the countertop"
+    }
+  ],
+  "warning": {
+    "title": "칼을 이렇게 두지 마세요",
+    "lines": [
+      "서랍에 칼을 맨몸으로 넣지 마세요",
+      "젖은 칼은 서랍에 넣지 마세요",
+      "손을 더듬어 찾다 베일 수 있어요"
+    ],
+    "image_prompt": "Same kitchen: a drawer jumbled with loose bare knives, a wet knife and spoons mixed together on the countertop edge"
+  },
+  "save_line": "저장해두고 서랍 정리할 때 꺼내보세요",
+  "caption": "주방칼 보관법, 서랍에 그냥 넣어두다 손 벨 뻔했어요 😅\n버리려던 랩 상자와 골판지로 칼 덮개를 만들 수 있어요.\n칼날 방향 맞추기, 수건 깔기만 해도 훨씬 안전해요.\n쓴 칼은 바로 씻고 물기를 닦아 두세요.\n저장해두고 서랍 정리할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 칼을 어디에 보관하세요?",
+  "hook": "서랍 속 칼, 맨몸으로 두세요?",
+  "hashtags": [
+    "#주방칼보관법",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#주방정리",
+    "#칼보관"
+  ],
+  "photo_query": "kitchen knife drawer",
+  "image_note": "9장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1623,
+    "has_photo": false
+  }
+}
