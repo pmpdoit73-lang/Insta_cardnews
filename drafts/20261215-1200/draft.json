@@ -1,0 +1,125 @@
+{
+  "id": "20261215-1200",
+  "created_at": "2026-12-15T08:02:11.029957+09:00",
+  "publish_at": "2026-12-15T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "프라이팬 코팅 오래 쓰는 관리법",
+  "kind": "주방 꿀팁",
+  "angle": "연말 새 프라이팬 사기 전, 코팅이 왜 벗겨지는지 알고 오래 쓰는 법과 교체 시점을 조명에 비춰 확인하는 요령이 화제",
+  "title": [
+    "코팅 오래 쓰는",
+    "프라이팬 관리법 6"
+  ],
+  "highlight": "코팅 오래",
+  "subtitle": "코팅 벗겨질 때까지 모르셨죠?",
+  "scene": "A bright Korean home kitchen in winter morning, a black non-stick frying pan on a light wooden countertop next to a window with soft warm sunlight, a small dish rack and a wooden spoon in the background, plain empty counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a non-stick frying pan with big expressive eyes, worried face and tiny arms, standing on a light wooden counter by a sunny window, realistic warm Korean kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "빈 팬 가열 금지",
+      "lines": [
+        "재료 넣고 중약불에 켜세요",
+        "빈 팬 과열이 코팅 수명을 깎아요"
+      ],
+      "note": "",
+      "image_prompt": "A hand placing a spoonful of oil and sliced vegetables into the pan on a low-flame stove, same window light"
+    },
+    {
+      "title": "식힌 뒤 씻기",
+      "lines": [
+        "불 끄고 5분 식힌 뒤 씻으세요",
+        "급랭하면 팬이 휘고 코팅이 상해요"
+      ],
+      "note": "뜨거운 팬에 찬물은 금지",
+      "image_prompt": "The pan resting on a trivet beside the stove to cool, a hand holding a dish sponge nearby"
+    },
+    {
+      "title": "부드러운 스펀지",
+      "lines": [
+        "주방세제와 부드러운 스펀지로 닦아요",
+        "거친 수세미는 코팅에 잔흠집을 내요"
+      ],
+      "note": "철수세미는 쓰지 마세요",
+      "image_prompt": "A hand wiping the pan gently with a soft yellow sponge and soapy water in the sink area of the counter"
+    },
+    {
+      "title": "나무·실리콘 도구",
+      "lines": [
+        "나무·실리콘 도구로 뒤집으세요",
+        "쇠 도구는 긁힘 자국을 남겨요"
+      ],
+      "note": "",
+      "image_prompt": "A hand flipping a fried egg in the pan with a silicone spatula, wooden spoon lying beside"
+    },
+    {
+      "title": "겹쳐 보관하기",
+      "lines": [
+        "팬 사이에 키친타월 1장 끼우세요",
+        "포개 둬도 바닥 코팅이 안 긁혀요"
+      ],
+      "note": "",
+      "image_prompt": "Two frying pans stacked with a sheet of kitchen paper between them, hand sliding the paper in"
+    },
+    {
+      "title": "조명에 비춰보기",
+      "lines": [
+        "밝은 조명에 팬 안쪽을 비춰 보세요",
+        "긁힘·벗겨짐이 넓으면 교체 때예요"
+      ],
+      "note": "코팅 벗겨지면 바꾸는 게 좋아요",
+      "image_prompt": "A hand tilting the empty pan under a bright lamp to inspect the inside surface, light reflecting on it"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "빈 팬을 센 불에 오래 두지 마세요",
+      "뜨거운 팬에 찬물 끼얹지 마세요",
+      "코팅 벗겨진 팬은 바꿔 쓰세요"
+    ],
+    "image_prompt": "A steel scouring pad, a metal spatula and a hot empty pan placed together on the same sunny counter"
+  },
+  "save_line": "자꾸 눌어붙는 팬 쓰는 친구한테 보내주세요",
+  "caption": "프라이팬 코팅 관리법, 빈 팬을 달구며 몇 년 썼어요 😅\n코팅 오래 쓰는 요령 6가지를 모았어요.\n중약불, 5분 식힌 뒤 세척, 부드러운 스펀지만 기억하세요.\n마지막엔 조명에 비춰 교체 시점도 확인해요.\n저장해두고 새 프라이팬 사기 전에 꺼내보세요.\n눌어붙는 팬 쓰는 가족·친구에게 보내주세요.\n여러분 집 프라이팬은 몇 년 쓰셨어요?",
+  "hook": "프라이팬 코팅은 왜 벗겨져요?",
+  "hashtags": [
+    "#프라이팬관리",
+    "#프라이팬코팅",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "frying pan kitchen",
+  "stake": {
+    "title": "코팅은 왜 벗겨질까요?",
+    "lines": [
+      "센 불과 쇠 도구에 코팅이 닳아요",
+      "뜨거운 팬을 급히 식히면 팬이 휘어요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "프라이팬 코팅은 왜 벗겨져요?",
+      "score": 90
+    },
+    {
+      "formula": 7,
+      "text": "프라이팬 이렇게 쓰면 손해",
+      "score": 78
+    },
+    {
+      "formula": 2,
+      "text": "빈 팬 예열 그만! 기름 먼저",
+      "score": 72
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 프라이팬 코팅 안 벗겨요",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1674,
+    "has_photo": false
+  }
+}
