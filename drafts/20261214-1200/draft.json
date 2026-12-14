@@ -2,7 +2,7 @@
   "id": "20261214-1200",
   "created_at": "2026-12-14T08:02:09.737612+09:00",
   "publish_at": "2026-12-14T12:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "skill",
   "issue": "김치통 냄새·색 빼는 관리법",
@@ -122,5 +122,9 @@
   "message": {
     "message_id": 1639,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18142276808505254",
+  "permalink": "https://www.instagram.com/reel/Dg6cYOMBEos/",
+  "published_at": "2026-12-14T12:03:52.648674+09:00",
+  "story_id": "18363468382172266"
 }
