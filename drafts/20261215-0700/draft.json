@@ -1,0 +1,108 @@
+{
+  "id": "20261215-0700",
+  "created_at": "2026-12-14T21:02:12.903734+09:00",
+  "publish_at": "2026-12-15T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "에어프라이어 예열 요령",
+  "kind": "가전 꿀팁",
+  "angle": "'3분 예열, 꼭 해야 할까?' 기사가 방금 올라와 화제인데, 겨울엔 주방이 차가워 예열 유무에 따라 결과가 달라져 지금 딱 맞는 주제예요. 종이호일·연기·오븐형·소재 편은 이미 다뤄서 예열과 굽기 요령으로 골랐어요.",
+  "title": [
+    "겉바속촉 만드는",
+    "에어프라이어 예열법 7"
+  ],
+  "highlight": "겉바속촉",
+  "subtitle": "예열 없이 그냥 돌리고 계셨죠?",
+  "scene": "A bright Korean home kitchen in the morning with a white countertop, a black compact air fryer with its basket on the counter, warm sunlight coming through a window on the left, a small wooden cutting board and a folded linen towel nearby, a clean empty lower third of the counter, no people, no text",
+  "cover_image_prompt": "The air fryer sits on the sunlit white countertop with its basket slightly pulled open and a little steam rising, a plate of golden crispy fried chicken wings next to it, warm morning light, empty counter space in the lower third, no text, no faces",
+  "tips": [
+    {
+      "title": "예열 3분 먼저",
+      "lines": [
+        "180도로 3분 먼저 돌려 주세요",
+        "겉이 바로 익어 바삭해져요"
+      ],
+      "note": "기종마다 예열 기능이 달라요",
+      "image_prompt": "The air fryer display glowing while the empty basket is closed, a hand pressing the temperature button, no food yet"
+    },
+    {
+      "title": "냉동식품은 필수",
+      "lines": [
+        "냉동 만두는 180도 예열 후 넣어요",
+        "속까지 고르게 익어요"
+      ],
+      "note": "",
+      "image_prompt": "A hand placing frozen dumplings in a preheated air fryer basket, a bag of frozen dumplings beside it"
+    },
+    {
+      "title": "빵·떡은 생략",
+      "lines": [
+        "식빵은 예열 없이 160도 2분이면 돼요",
+        "얇아서 금방 타지 않아요"
+      ],
+      "note": "타기 쉬우니 중간에 확인하세요",
+      "image_prompt": "A hand putting a slice of bread into the basket on the counter, a small plate with butter nearby"
+    },
+    {
+      "title": "바스켓 닦고 예열",
+      "lines": [
+        "예열 전에 바스켓 물기를 닦아 주세요",
+        "물기가 있으면 연기와 냄새가 나요"
+      ],
+      "note": "",
+      "image_prompt": "A hand wiping the inside of the basket with a dry cloth, the basket on the counter"
+    },
+    {
+      "title": "겹치지 않게 담기",
+      "lines": [
+        "재료는 한 겹으로 펼쳐 넣으세요",
+        "뜨거운 바람이 골고루 닿아요"
+      ],
+      "note": "",
+      "image_prompt": "Chicken tenders arranged in a single layer in the basket, a hand spreading them apart"
+    },
+    {
+      "title": "중간에 뒤집기",
+      "lines": [
+        "절반쯤 지나면 한 번 뒤집어 주세요",
+        "한쪽만 눅눅해지지 않아요"
+      ],
+      "note": "뜨거우니 집게를 쓰세요",
+      "image_prompt": "A hand holding tongs flipping potato wedges in the open basket, steam rising"
+    },
+    {
+      "title": "남은 음식 데우기",
+      "lines": [
+        "남은 튀김은 160도로 3분 데우세요",
+        "전자레인지보다 바삭해요"
+      ],
+      "note": "",
+      "image_prompt": "A plate of leftover fried chicken next to the air fryer, a hand sliding the basket in"
+    }
+  ],
+  "warning": {
+    "title": "빈 채로 오래 돌리지 마세요",
+    "lines": [
+      "예열은 길어야 몇 분만 하세요",
+      "빈 바스켓을 오래 돌리면 코팅이 상해요",
+      "예열 중 바스켓에 기름을 붓지 마세요"
+    ],
+    "image_prompt": "The air fryer with an empty basket on the counter, a bottle of cooking oil and a metal scouring pad beside it, a cloth towel placed too close to the vent, no text"
+  },
+  "save_line": "저장해두고 튀김 데울 때 꺼내보세요",
+  "caption": "에어프라이어 예열, 몇 년 동안 안 하고 그냥 돌렸어요 😅\n예열 3분만 해도 겉은 바삭, 속은 촉촉해져요.\n냉동식품은 꼭 예열하고, 빵·떡은 생략해도 돼요.\n재료는 한 겹으로 담고, 중간에 한 번 뒤집어 주세요.\n빈 바스켓을 오래 돌리는 건 코팅에 안 좋아요.\n저장해두고 에어프라이어 쓸 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 에어프라이어 예열하세요, 안 하세요?",
+  "hook": "에어프라이어 예열, 꼭 해야 할까?",
+  "hashtags": [
+    "#에어프라이어",
+    "#에어프라이어예열",
+    "#가전꿀팁",
+    "#주방꿀팁"
+  ],
+  "photo_query": "air fryer kitchen",
+  "image_note": "9장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1658,
+    "has_photo": false
+  }
+}
