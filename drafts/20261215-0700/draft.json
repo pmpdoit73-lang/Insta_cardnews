@@ -2,7 +2,7 @@
   "id": "20261215-0700",
   "created_at": "2026-12-14T21:02:12.903734+09:00",
   "publish_at": "2026-12-15T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "에어프라이어 예열 요령",
@@ -104,5 +104,9 @@
   "message": {
     "message_id": 1658,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18124455652985896",
+  "permalink": "https://www.instagram.com/reel/Dg8evMUOU6Z/",
+  "published_at": "2026-12-15T07:03:01.165350+09:00",
+  "story_id": "18440550961144185"
 }
