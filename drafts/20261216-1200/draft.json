@@ -1,0 +1,125 @@
+{
+  "id": "20261216-1200",
+  "created_at": "2026-12-16T08:02:15.212431+09:00",
+  "publish_at": "2026-12-16T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "겨울 식기세척기 시간 줄이는 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "겨울 낮은 수온 때문에 식기세척기가 최대 10분 더 걸린다는 소식과 연결해, 한파철 관리 요령으로 묶었어요.",
+  "title": [
+    "겨울 시간 확 줄이는",
+    "식기세척기 관리법 6"
+  ],
+  "highlight": "확 줄이는",
+  "subtitle": "겨울만 되면 왜 이리 오래 돌까요?",
+  "scene": "A bright Korean home kitchen in winter morning light from a window, a built-in dishwasher with its door slightly open beside a clean light wood countertop, a small plant and a folded dish towel, warm cozy tone, simple empty counter in the bottom third",
+  "cover_image_prompt": "A cute 3D animated character version of a dishwasher with big expressive eyes, a shivering worried face and tiny arms wrapped in a little scarf, in a realistic bright Korean winter kitchen with morning window light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "온수 먼저 틀기",
+      "lines": [
+        "싱크대 온수를 1분 틀어 두세요",
+        "찬물 가열 시간이 줄어들어요"
+      ],
+      "note": "",
+      "image_prompt": "A hand turning on the kitchen sink hot water tap with steam rising, dishwasher door visible beside it"
+    },
+    {
+      "title": "급수 호스 확인",
+      "lines": [
+        "한파엔 호스가 얼지 않았나 보세요",
+        "얼면 물이 안 들어와 멈춰요"
+      ],
+      "note": "얼었다면 끓는 물은 붓지 마세요",
+      "image_prompt": "A hand touching the water supply hose behind the pulled-out dishwasher, checking it"
+    },
+    {
+      "title": "배수 필터 씻기",
+      "lines": [
+        "주 1회 필터를 빼서 헹구세요",
+        "찌꺼기가 줄어 배수가 빨라져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand holding a small round dishwasher filter under running warm water over the sink"
+    },
+    {
+      "title": "분사 팔 돌려보기",
+      "lines": [
+        "스프레이 팔을 손으로 돌려 보세요",
+        "걸리면 물줄기가 막혀 오래 걸려요"
+      ],
+      "note": "전원을 끄고 확인하세요",
+      "image_prompt": "A hand gently spinning the spray arm inside an open dishwasher rack"
+    },
+    {
+      "title": "그릇 안 겹치기",
+      "lines": [
+        "그릇을 겹치지 않게 놓으세요",
+        "물이 골고루 닿아 재세척이 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "A hand placing a white plate into a dishwasher rack with spacing between bowls and plates"
+    },
+    {
+      "title": "끝나면 문 열기",
+      "lines": [
+        "종료 후 문을 조금 열어 두세요",
+        "습기가 빠져 냄새가 덜 나요"
+      ],
+      "note": "",
+      "image_prompt": "The dishwasher door open slightly with steam escaping, clean dishes inside, morning sunlight on them"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "얼어붙은 호스에 끓는 물 붓기",
+      "급한 온도 변화로 파손될 수 있어요",
+      "전기 부품에 물이 닿게 하지 마세요"
+    ],
+    "image_prompt": "A kettle and a frosty hose lying on the countertop next to the dishwasher, nobody in the scene"
+  },
+  "save_line": "겨울마다 설거지가 오래 걸린다는 친구에게 보내주세요",
+  "caption": "겨울 식기세척기 왜 이렇게 오래 걸릴까요? 😅\n찬 수돗물을 데우느라 낮은 수온에서는 최대 10분 길어질 수 있대요.\n온수 1분 틀기, 필터 주 1회 헹구기 등 6가지만 해도 달라져요.\n저장해두고 한파가 올 때 꺼내보세요.\n겨울마다 식기세척기가 오래 도는 가족·친구에게 보내주세요.\n여러분 집 식기세척기는 몇 년 됐어요?",
+  "hook": "겨울 식기세척기 왜 더 오래 걸려요?",
+  "hashtags": [
+    "#식기세척기",
+    "#식기세척기관리",
+    "#겨울가전",
+    "#살림꿀팁"
+  ],
+  "photo_query": "dishwasher winter kitchen",
+  "stake": {
+    "title": "겨울엔 물이 차가워서예요",
+    "lines": [
+      "찬 수돗물을 데우느라 시간이 늘어요",
+      "낮은 수온에 최대 10분 걸릴 수 있어요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "겨울 식기세척기 왜 더 오래 걸려요?",
+      "score": 90
+    },
+    {
+      "formula": 7,
+      "text": "겨울 식기세척기 이러면 손해",
+      "score": 72
+    },
+    {
+      "formula": 5,
+      "text": "10분 늘어난 세척, 1분에",
+      "score": 70
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 식기세척기 오래 걸림 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1708,
+    "has_photo": false
+  }
+}
