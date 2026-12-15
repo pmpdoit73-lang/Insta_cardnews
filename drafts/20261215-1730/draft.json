@@ -2,7 +2,7 @@
   "id": "20261215-1730",
   "created_at": "2026-12-15T14:03:36.786000+09:00",
   "publish_at": "2026-12-15T17:30:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "info",
   "issue": "주방용품 교체 시기 총정리",
@@ -123,5 +123,9 @@
   "message": {
     "message_id": 1679,
     "has_photo": false
-  }
+  },
+  "instagram_id": "17956748193050997",
+  "permalink": "https://www.instagram.com/p/Dg9m0-gFunF/",
+  "published_at": "2026-12-15T17:32:25.393337+09:00",
+  "story_id": "18506599015106633"
 }
