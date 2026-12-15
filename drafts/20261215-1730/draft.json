@@ -1,0 +1,127 @@
+{
+  "id": "20261215-1730",
+  "created_at": "2026-12-15T14:03:36.786000+09:00",
+  "publish_at": "2026-12-15T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "주방용품 교체 시기 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "연말 대청소와 새해 맞이 주방 점검 철에 맞춰, 언제 바꿔야 할지 헷갈리는 주방용품 교체 시기를 한 장으로 모았어요",
+  "top_badge": "연말 주방 점검 저장!",
+  "title": [
+    "언제 바꿔야 할지 몰랐던",
+    "주방용품 교체 시기 9"
+  ],
+  "highlight": "교체 시기",
+  "basis": "제조사·일반 권장 기준 · 사용 환경별 차이",
+  "items": [
+    {
+      "name": "수세미",
+      "badge": "2주",
+      "hint": "세균 번식 빠름",
+      "detail": "매일 쓰면 2주마다 새것으로 바꿔요",
+      "emoji": "🧽",
+      "icon_prompt": "a yellow kitchen sponge scrubber"
+    },
+    {
+      "name": "행주",
+      "badge": "3개월",
+      "hint": "삶아도 냄새나면",
+      "detail": "자주 삶아 쓰고 3개월쯤 바꿔요",
+      "emoji": "🧺",
+      "icon_prompt": "a folded cotton dish cloth"
+    },
+    {
+      "name": "고무장갑",
+      "badge": "3개월",
+      "hint": "갈라짐·구멍 확인",
+      "detail": "작은 구멍이 보이면 바로 교체해요",
+      "emoji": "🧤",
+      "icon_prompt": "a pair of pink rubber dish gloves"
+    },
+    {
+      "name": "플라스틱도마",
+      "badge": "1~2년",
+      "hint": "칼자국 깊으면",
+      "detail": "홈이 깊어지면 세균이 끼어 바꿔요",
+      "emoji": "🔪",
+      "icon_prompt": "a plastic cutting board with knife marks"
+    },
+    {
+      "name": "코팅팬",
+      "badge": "2~3년",
+      "hint": "코팅 벗겨지면",
+      "detail": "긁힘·벗겨짐 있으면 교체해요",
+      "emoji": "🍳",
+      "icon_prompt": "a non-stick frying pan"
+    },
+    {
+      "name": "정수기필터",
+      "badge": "6~12개월",
+      "hint": "제품별 주기 확인",
+      "detail": "설명서의 교체 주기를 따라요",
+      "emoji": "💧",
+      "icon_prompt": "a water purifier filter cartridge"
+    },
+    {
+      "name": "냉장고탈취제",
+      "badge": "3개월",
+      "hint": "냄새 흡수력 떨어짐",
+      "detail": "3개월 지나면 새것으로 바꿔요",
+      "emoji": "🧊",
+      "icon_prompt": "a small refrigerator deodorizer box"
+    },
+    {
+      "name": "밥솥패킹",
+      "badge": "1~2년",
+      "hint": "늘어나거나 변형",
+      "detail": "증기가 새면 패킹부터 확인해요",
+      "emoji": "🍚",
+      "icon_prompt": "a rubber gasket ring for rice cooker lid"
+    },
+    {
+      "name": "소화기",
+      "badge": "10년",
+      "hint": "제조일자 확인",
+      "detail": "몸체 제조일자를 보고 교체해요",
+      "emoji": "🧯",
+      "icon_prompt": "a red fire extinguisher"
+    }
+  ],
+  "save_tile": [
+    "바꿀 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "교체 전 체크",
+    "lines": [
+      "제품 설명서 확인",
+      "상태 먼저 보기"
+    ]
+  },
+  "footer_line": "저장해두고 연말 주방 점검 때 꺼내보세요",
+  "footer_highlight": "연말 주방 점검",
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "갈라진 고무장갑 계속 쓰기",
+      "칼자국 깊은 도마 그대로 쓰기",
+      "벗겨진 코팅팬 계속 사용하기"
+    ]
+  },
+  "save_line": "저장해두고 주방 점검 때 보세요",
+  "caption": "주방용품 교체 시기, 저는 30년 살림하고도 자꾸 놓치더라고요 😅\n\n연말 주방 점검하기 전에 꼭 알아두면 좋은 교체 시기를 한 장으로 정리했어요.\n수세미부터 소화기까지 9가지를 모았어요.\n\n수세미: 2주 · 매일 쓰면 2주마다 바꿔요\n행주: 3개월 · 삶아도 냄새나면 교체해요\n고무장갑: 3개월 · 작은 구멍도 바로 교체해요\n플라스틱도마: 1~2년 · 칼자국이 깊어지면 바꿔요\n코팅팬: 2~3년 · 코팅이 벗겨지면 교체해요\n정수기필터: 6~12개월 · 설명서 주기를 따라요\n냉장고탈취제: 3개월 · 흡수력이 떨어지면 교체해요\n밥솥패킹: 1~2년 · 증기가 새면 확인해요\n소화기: 10년 · 제조일자를 보고 교체해요\n\n제조사·일반 권장 기준이라 사용 환경에 따라 달라질 수 있어요.\n저장해두고 주방 점검할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분 집 주방에서 제일 오래 쓴 물건은 뭐예요?",
+  "hashtags": [
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#주방용품교체",
+    "#연말대청소",
+    "#주방정리"
+  ],
+  "image_note": "그림 9개 중 제미나이 0개, 이모지 9개, 캐릭터 Cloudflare 무료",
+  "message": {
+    "message_id": 1679,
+    "has_photo": false
+  }
+}
