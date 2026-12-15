@@ -1,0 +1,109 @@
+{
+  "id": "20261216-0700",
+  "created_at": "2026-12-15T21:04:00.891314+09:00",
+  "publish_at": "2026-12-16T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "뉴트리불렛 믹서기 리콜 소식과 믹서기 안전 사용법",
+  "kind": "가전 소식",
+  "angle": "美에서 뉴트리불렛 반송기 3150만대 리콜 소식이 나와 믹서기를 쓰는 집이 많은 연말, 안전 사용 요령을 짚었어요",
+  "title": [
+    "폭발 위험 막는",
+    "믹서기 안전수칙 7"
+  ],
+  "highlight": "폭발 위험",
+  "subtitle": "컵 금 간 채로 그냥 쓰고 계시죠?",
+  "scene": "A bright Korean home kitchen in morning winter sunlight from a window, light wood countertop, a compact personal blender base with a clear cup sitting at the center of the counter, a small cutting board and a dish towel nearby, simple clean counter area in the lower third, warm cozy atmosphere, no people, no text",
+  "cover_image_prompt": "The same bright Korean kitchen with the personal blender standing on the counter, morning sunlight from the window, a few fresh fruits beside it, warm tone, clean empty counter space in the lower third, no text, no faces",
+  "tips": [
+    {
+      "title": "컵 금 확인",
+      "lines": [
+        "사용 전 컵을 햇빛에 비춰 보세요",
+        "실금이 있으면 압력에 깨질 수 있어요"
+      ],
+      "note": "금·변형이 있으면 쓰지 마세요",
+      "image_prompt": "A hand holding the clear blender cup up toward the window light to check it for cracks, counter below clean"
+    },
+    {
+      "title": "가득 채우지 않기",
+      "lines": [
+        "재료는 최대선 아래까지만 담아요",
+        "넘치면 압력이 차고 새기 쉬워요"
+      ],
+      "note": "",
+      "image_prompt": "A blender cup filled with chopped fruit just below the max line, a hand pointing at the level, counter below clean"
+    },
+    {
+      "title": "뜨거운 음식 식히기",
+      "lines": [
+        "갓 끓인 국물은 10분 식혀 갈아요",
+        "열기가 차면 뚜껑이 튈 수 있어요"
+      ],
+      "note": "탄산·뜨거운 음료는 넣지 마세요",
+      "image_prompt": "A small pot of soup cooling on a trivet beside the blender base on the counter, steam rising lightly"
+    },
+    {
+      "title": "날 결합 꽉 조이기",
+      "lines": [
+        "컵과 날을 멈출 때까지 돌려 끼워요",
+        "헐거우면 새거나 빠질 수 있어요"
+      ],
+      "note": "",
+      "image_prompt": "Hands twisting the blade assembly onto the blender cup on the counter, close-up of the hands and the cup"
+    },
+    {
+      "title": "끊어서 갈기",
+      "lines": [
+        "한 번에 길게 말고 10초씩 끊어요",
+        "모터 열이 줄어 수명이 늘어요"
+      ],
+      "note": "",
+      "image_prompt": "A blender with ground nuts and a hand resting near the base, a small bowl of nuts beside it"
+    },
+    {
+      "title": "전원 끄고 분리",
+      "lines": [
+        "날 닦기 전 플러그부터 뽑으세요",
+        "실수로 켜져 다치는 걸 막아요"
+      ],
+      "note": "맨손으로 날 만지지 마세요",
+      "image_prompt": "The blender base unplugged with the cord coiled on the counter, a hand holding the cup by the side with a dish brush nearby"
+    },
+    {
+      "title": "세척 후 완전 건조",
+      "lines": [
+        "컵과 고무링은 따로 씻어 말려요",
+        "물기가 남으면 곰팡이가 생겨요"
+      ],
+      "note": "",
+      "image_prompt": "The blender cup, blade and rubber ring laid out separately on a dish towel to dry on the counter"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "금 간 컵을 테이프로 붙여 쓰기",
+      "뜨거운 국물 바로 넣고 갈기",
+      "뚜껑 꽉 안 닫고 돌리기"
+    ],
+    "image_prompt": "The same kitchen counter with a cracked-looking clear cup, a steaming pot and a loose lid placed beside the blender base, no people, no text"
+  },
+  "save_line": "저장해두고 믹서기 쓸 때 꺼내보세요",
+  "caption": "믹서기 컵 금 간 걸 모르고 몇 달을 썼어요 😅\n美서 뉴트리불렛 반송기 3150만대 리콜 소식이 나왔어요.\n컵이 손상되면 위험할 수 있다고 해요.\n사용 전 컵 확인, 최대선 지키기, 끊어 갈기가 기본이에요.\n우리 집 믹서기도 한 번 살펴보세요.\n저장해두고 믹서기 쓸 때 꺼내보시고, 필요한 가족·친구에게 공유해 주세요.\n여러분 집 믹서기는 몇 년 됐어요?\n#믹서기 #믹서기안전 #가전소식 #가전꿀팁 #살림꿀팁",
+  "hook": "믹서기 컵, 금 간 거 아세요?",
+  "hashtags": [
+    "#믹서기",
+    "#믹서기안전",
+    "#가전소식",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "blender kitchen counter",
+  "image_note": "9장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1694,
+    "has_photo": false
+  }
+}
