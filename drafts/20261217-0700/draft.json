@@ -2,7 +2,7 @@
   "id": "20261217-0700",
   "created_at": "2026-12-16T21:04:05.544573+09:00",
   "publish_at": "2026-12-17T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "주방 고무줄 활용법",
@@ -105,5 +105,9 @@
   "message": {
     "message_id": 1727,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18023982731975965",
+  "permalink": "https://www.instagram.com/reel/DhBoXjXzwr-/",
+  "published_at": "2026-12-17T07:03:11.962443+09:00",
+  "story_id": "18024179963750429"
 }
