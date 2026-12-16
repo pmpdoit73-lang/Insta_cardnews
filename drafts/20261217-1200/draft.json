@@ -1,0 +1,125 @@
+{
+  "id": "20261217-1200",
+  "created_at": "2026-12-17T08:02:36.769335+09:00",
+  "publish_at": "2026-12-17T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "김치냉장고 김장김치 보관법",
+  "kind": "가전 꿀팁",
+  "angle": "김장철인 12월, 김장김치 숙성이 냉장고마다 다르니 완료 뒤 보관 모드로 바꾸라는 기사에서 출발했어요. 김장 직후라 지금 가장 쓸모 있는 요령이에요.",
+  "title": [
+    "김장김치 덜 시게 하는",
+    "김치냉장고 관리법 6"
+  ],
+  "highlight": "덜 시게",
+  "subtitle": "김장 끝내고 안심하셨죠?",
+  "scene": "Bright Korean home kitchen in morning winter sunlight from a window, light wood countertop, a slim kimchi refrigerator with its drawer slightly open beside the counter, a white-and-red kimchi container on the counter, soft warm tones, simple clean counter in the lower third, no text, no people's faces",
+  "cover_image_prompt": "A cute 3D animated character version of a kimchi container with big expressive eyes, worried sour face and tiny arms, sitting on the counter in front of the open kimchi refrigerator, realistic warm kitchen morning light from the window, Pixar-like render, close-up, face in the upper middle, bottom 40% plain light wood counter",
+  "tips": [
+    {
+      "title": "숙성 끝나면 보관 모드",
+      "lines": [
+        "숙성 완료 표시가 뜨면 보관 모드로",
+        "그대로 두면 계속 익어 시어져요"
+      ],
+      "note": "숙성 시간은 제품마다 달라요",
+      "image_prompt": "A hand pressing the mode button on the kimchi refrigerator panel, the kimchi container waiting on the counter nearby, no text visible"
+    },
+    {
+      "title": "김치통 80%만 담기",
+      "lines": [
+        "통 높이의 80%까지만 담으세요",
+        "꽉 채우면 국물이 넘치고 공기 들어요"
+      ],
+      "note": "",
+      "image_prompt": "Hands placing napa cabbage kimchi into a container filled to about four-fifths, leaving space at the top, on the counter"
+    },
+    {
+      "title": "윗면 비닐로 덮기",
+      "lines": [
+        "김치를 꾹 눌러 비닐로 덮고 닫아요",
+        "공기가 닿으면 윗면부터 시어져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pressing a clear plastic sheet flat over the top of the kimchi in the container, red kimchi juice visible"
+    },
+    {
+      "title": "소분통에 덜어 먹기",
+      "lines": [
+        "일주일 먹을 만큼만 작은 통에 덜어요",
+        "큰 통을 열 횟수가 줄어들어요"
+      ],
+      "note": "",
+      "image_prompt": "A small glass kimchi container being filled with kimchi using tongs, the large container sitting beside it on the counter"
+    },
+    {
+      "title": "통은 안쪽 깊숙이",
+      "lines": [
+        "김치통은 서랍 안쪽에 두세요",
+        "문 쪽보다 온도 변화가 적어요"
+      ],
+      "note": "",
+      "image_prompt": "A hand sliding a kimchi container deep into the kimchi refrigerator drawer, cool light inside"
+    },
+    {
+      "title": "문 고무패킹 닦기",
+      "lines": [
+        "젖은 행주로 패킹 틈을 한 달에 한 번",
+        "냉기가 새지 않아 온도가 안정돼요"
+      ],
+      "note": "전원은 켠 채 물을 뿌리지 마세요",
+      "image_prompt": "A hand wiping the rubber door gasket of the kimchi refrigerator with a damp white cloth, sunlight on the counter"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "김치통을 꽉 채워 두지 마세요",
+      "뚜껑 열린 채 오래 두지 마세요",
+      "숙성 끝난 걸 방치하지 마세요"
+    ],
+    "image_prompt": "On the same kitchen counter, an overfilled kimchi container with the lid off and juice dripping down the side, beside the kimchi refrigerator, no text"
+  },
+  "save_line": "김장 막 끝낸 엄마·친구한테 보내주세요",
+  "caption": "김치냉장고 김장김치, 숙성 모드로 계속 뒀어요 😅\n김장김치 덜 시게 하는 관리법 6가지 정리했어요.\n숙성 끝나면 보관 모드로 바꾸고, 통은 80%만 채워요.\n윗면 비닐 덮기, 소분통, 안쪽 깊숙이 두기도 효과 있어요.\n저장해두고 김치통 열기 전에 꺼내보세요.\n김장 막 끝낸 가족·친구에게 보내주세요.\n여러분 집 김장김치는 몇 포기였어요?",
+  "hook": "김장김치 왜 우리 집만 먼저 시어요?",
+  "hashtags": [
+    "#김치냉장고",
+    "#김장김치",
+    "#김치보관법",
+    "#살림꿀팁"
+  ],
+  "photo_query": "kimchi refrigerator kitchen",
+  "stake": {
+    "title": "김치가 시어지는 이유",
+    "lines": [
+      "숙성 끝나도 계속 발효가 이어져요",
+      "그래서 보관 모드를 놓치면 시어요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "김장김치 왜 우리 집만 먼저 시어요?",
+      "score": 90
+    },
+    {
+      "formula": 19,
+      "text": "김장 끝나면 냉장고 이것부터",
+      "score": 78
+    },
+    {
+      "formula": 7,
+      "text": "김치냉장고 숙성만 켜면 손해예요",
+      "score": 80
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 김장김치 시어짐 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1741,
+    "has_photo": false
+  }
+}
