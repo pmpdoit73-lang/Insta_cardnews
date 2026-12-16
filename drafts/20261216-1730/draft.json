@@ -1,0 +1,135 @@
+{
+  "id": "20261216-1730",
+  "created_at": "2026-12-16T14:02:05.513724+09:00",
+  "publish_at": "2026-12-16T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "냉장고 칸별 식재료 보관 위치 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "새 키친핏 냉장고 소식에 냉장고를 다시 보게 되는 연말, 장 본 뒤 칸마다 뭘 넣을지 헷갈리는 걸 칸별 보관 위치로 정리",
+  "top_badge": "장보고 나서 저장하세요!",
+  "title": [
+    "어디에 넣을지 헷갈리는",
+    "냉장고 보관 위치 10"
+  ],
+  "highlight": "보관 위치",
+  "basis": "식약처 냉장 0~5도 보관 원칙 · 가정용 냉장고",
+  "items": [
+    {
+      "name": "우유",
+      "badge": "안쪽 칸",
+      "hint": "문칸은 온도 변화 커요",
+      "detail": "문칸보다 온도 변화 적은 안쪽 칸이 좋아요",
+      "emoji": "🥛",
+      "icon_prompt": "a carton of milk"
+    },
+    {
+      "name": "달걀",
+      "badge": "안쪽 칸",
+      "hint": "문칸 달걀틀은 피해요",
+      "detail": "여닫을 때 흔들리지 않는 안쪽에 두세요",
+      "emoji": "🥚",
+      "icon_prompt": "a carton of fresh eggs"
+    },
+    {
+      "name": "생고기",
+      "badge": "맨 아래",
+      "hint": "용기에 담아 보관",
+      "detail": "육즙이 흘러 다른 음식에 닿지 않게 해요",
+      "emoji": "🥩",
+      "icon_prompt": "raw beef on a small tray"
+    },
+    {
+      "name": "생선",
+      "badge": "맨 아래",
+      "hint": "밀폐해서 따로",
+      "detail": "냄새와 물이 배지 않게 밀폐해 아래 칸에",
+      "emoji": "🐟",
+      "icon_prompt": "a fresh whole fish on a plate"
+    },
+    {
+      "name": "반찬통",
+      "badge": "윗칸",
+      "hint": "바로 먹을 것은 눈높이",
+      "detail": "자주 꺼내는 반찬은 눈에 잘 보이는 윗칸에",
+      "emoji": "🍱",
+      "icon_prompt": "a stack of glass food containers with side dishes"
+    },
+    {
+      "name": "두부",
+      "badge": "중간 칸",
+      "hint": "물에 담가 밀폐",
+      "detail": "물에 담가 밀폐하면 마르지 않아요",
+      "emoji": "🧈",
+      "icon_prompt": "a block of tofu in a container of water"
+    },
+    {
+      "name": "잎채소",
+      "badge": "채소칸",
+      "hint": "키친타월로 감싸기",
+      "detail": "키친타월로 싸서 넣으면 무르지 않아요",
+      "emoji": "🥬",
+      "icon_prompt": "fresh lettuce leaves wrapped in paper towel"
+    },
+    {
+      "name": "사과",
+      "badge": "채소칸",
+      "hint": "다른 과일과 분리",
+      "detail": "에틸렌 가스가 나와 따로 담아 두세요",
+      "emoji": "🍎",
+      "icon_prompt": "a red apple"
+    },
+    {
+      "name": "소스류",
+      "badge": "문칸",
+      "hint": "개봉 후 냉장 소스",
+      "detail": "온도 변화에 강한 소스·음료는 문칸에",
+      "emoji": "🧴",
+      "icon_prompt": "a bottle of ketchup"
+    },
+    {
+      "name": "버터",
+      "badge": "윗칸",
+      "hint": "밀봉해 냄새 차단",
+      "detail": "냄새가 잘 배니 포장째 밀봉해 두세요",
+      "emoji": "🧈",
+      "icon_prompt": "a block of butter on a small dish"
+    }
+  ],
+  "save_tile": [
+    "장 보고 와서",
+    "칸 확인할 때"
+  ],
+  "check": {
+    "title": "넣기 전 체크",
+    "lines": [
+      "냉장고 70%만 채워요",
+      "뜨거운 음식은 식혀요"
+    ]
+  },
+  "footer_line": "저장해두고 장 본 날 꺼내보세요",
+  "footer_highlight": "장 본 날",
+  "warning": {
+    "title": "이건 하지 마세요",
+    "lines": [
+      "문칸에 우유·달걀 두기",
+      "생고기를 맨 윗칸에 두기",
+      "빽빽하게 가득 채우기"
+    ]
+  },
+  "save_line": "저장해두고 장 본 날 확인!",
+  "caption": "냉장고 보관 위치, 매번 헷갈려서 대충 넣었어요 😅\n\n칸마다 뭘 넣어야 오래가는지 정리했어요\n\n우유: 안쪽 칸 · 문칸보다 온도 변화가 적어요\n달걀: 안쪽 칸 · 여닫을 때 흔들리지 않게\n생고기: 맨 아래 · 육즙이 다른 음식에 닿지 않게\n생선: 맨 아래 · 밀폐해서 냄새 차단\n반찬통: 윗칸 · 자주 먹는 건 눈높이에\n두부: 중간 칸 · 물에 담가 밀폐\n잎채소: 채소칸 · 키친타월로 감싸서\n사과: 채소칸 · 다른 과일과 분리\n소스류: 문칸 · 온도 변화에 강한 것만\n버터: 윗칸 · 밀봉해서 냄새 차단\n\n식약처 냉장 보관 원칙 기준이고, 냉장고 70%만 채우는 게 좋아요\n\n저장해두고 장 본 날 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n\n여러분 집 냉장고 문칸에는 뭐가 제일 많이 들어 있나요?",
+  "hashtags": [
+    "#냉장고정리",
+    "#냉장고보관법",
+    "#식재료보관",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 Cloudflare 무료",
+  "message": {
+    "message_id": 1713,
+    "has_photo": false
+  }
+}
