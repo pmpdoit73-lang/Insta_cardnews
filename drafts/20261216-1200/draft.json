@@ -2,7 +2,7 @@
   "id": "20261216-1200",
   "created_at": "2026-12-16T08:02:15.212431+09:00",
   "publish_at": "2026-12-16T12:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "skill",
   "issue": "겨울 식기세척기 시간 줄이는 관리법",
@@ -121,5 +121,9 @@
   "message": {
     "message_id": 1708,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18124277555098868",
+  "permalink": "https://www.instagram.com/reel/Dg_l71Yh9HY/",
+  "published_at": "2026-12-16T12:03:36.453177+09:00",
+  "story_id": "17919201606578674"
 }
