@@ -1,0 +1,109 @@
+{
+  "id": "20261217-0700",
+  "created_at": "2026-12-16T21:04:05.544573+09:00",
+  "publish_at": "2026-12-17T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "주방 고무줄 활용법",
+  "kind": "주방 꿀팁",
+  "angle": "버리기 쉬운 고무줄 하나로 병뚜껑 열기, 도마 미끄럼 방지, 전선 정리까지 해결하는 살림 9단 요령이 최근 화제라, 연말 주방 정리철에 저장하기 좋아서 골랐어요.",
+  "title": [
+    "주방이 편해지는",
+    "고무줄 활용법 7"
+  ],
+  "highlight": "편해지는",
+  "subtitle": "고무줄, 머리 묶을 때만 쓰셨죠?",
+  "scene": "Bright Korean home kitchen in winter morning, warm sunlight from a window on the left, light wood countertop with a white air fryer in the background, a small glass bowl of colorful rubber bands beside it, clean uncluttered lower third of the counter, no text, no people's faces",
+  "cover_image_prompt": "In the same bright Korean kitchen, a handful of colorful rubber bands spilling from the glass bowl onto the light wood counter, next to a glass jar and a wooden cutting board, soft warm morning sunlight, empty counter space in the lower third",
+  "tips": [
+    {
+      "title": "병뚜껑 열기",
+      "lines": [
+        "뚜껑에 고무줄 2~3번 감고 돌리기",
+        "미끄럽지 않아 힘이 덜 들어요"
+      ],
+      "note": "",
+      "image_prompt": "A hand wrapping a thick rubber band around the lid of a jam jar on the counter, jar of red jam, same kitchen and sunlight"
+    },
+    {
+      "title": "도마 미끄럼 방지",
+      "lines": [
+        "도마 양쪽 끝에 굵은 고무줄 감기",
+        "썰 때 도마가 덜 밀려요"
+      ],
+      "note": "고무줄이 헐거우면 바로 교체",
+      "image_prompt": "A wooden cutting board with two wide rubber bands wrapped around its ends, sliced cucumber and a knife resting beside it, same kitchen and sunlight"
+    },
+    {
+      "title": "국자 거치대",
+      "lines": [
+        "냄비 손잡이에 고무줄 한 번 감기",
+        "국자·주걱을 걸쳐 두면 깔끔해요"
+      ],
+      "note": "불 가까이엔 두지 마세요",
+      "image_prompt": "A stainless steel pot with a rubber band around its handle, a ladle resting on the band, pot on a cold stove top near the window, same sunlight"
+    },
+    {
+      "title": "컵·병 미끄럼 방지",
+      "lines": [
+        "유리병 중간에 고무줄 2개 두르기",
+        "젖은 손에도 덜 미끄러져요"
+      ],
+      "note": "",
+      "image_prompt": "A tall glass bottle with two rubber bands around its middle, a hand with wet fingertips holding it over the sink edge, same kitchen and sunlight"
+    },
+    {
+      "title": "봉지 입구 막기",
+      "lines": [
+        "과자봉지 입구를 돌려 고무줄로 묶기",
+        "공기가 덜 들어가 눅눅함이 늦어요"
+      ],
+      "note": "",
+      "image_prompt": "A half-eaten bag of snacks twisted shut and tied with a rubber band, sitting on the counter next to a bowl of crackers, same kitchen and sunlight"
+    },
+    {
+      "title": "가전 전선 정리",
+      "lines": [
+        "사용 후 전선을 말아 고무줄로 묶기",
+        "수납할 때 엉키지 않아요"
+      ],
+      "note": "플러그 뽑고 식은 뒤 정리하세요",
+      "image_prompt": "A neatly coiled power cord of the air fryer bundled with a rubber band lying on the counter, air fryer in the background, same kitchen and sunlight"
+    },
+    {
+      "title": "수저 묶음 정리",
+      "lines": [
+        "수저 한 벌씩 고무줄로 묶어 두기",
+        "도시락 챙길 때 바로 집어요"
+      ],
+      "note": "",
+      "image_prompt": "Several sets of spoon and chopsticks each bundled with a rubber band, placed in a small basket next to a lunch box on the counter, same kitchen and sunlight"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "불·오븐 근처에 고무줄을 두지 마세요",
+      "열에 녹거나 늘어져 음식에 붙어요",
+      "에어프라이어 안에도 넣지 마세요"
+    ],
+    "image_prompt": "Same kitchen counter with a rubber band lying near a gas stove burner that is off, and a pot lid and oven mitt next to it, no text, no faces"
+  },
+  "save_line": "저장해두고 주방 정리할 때 꺼내보세요",
+  "caption": "고무줄 활용법, 저도 머리 묶을 때만 쓰다가 이제 알았어요 😅\n병뚜껑 열기, 도마 미끄럼 방지, 전선 정리까지 집에 있는 고무줄 하나로 해결돼요.\n도마 양쪽 끝에 굵은 고무줄을 감으면 썰 때 덜 밀려요.\n단, 불이나 열이 있는 곳에서는 쓰지 마세요.\n저장해두고 주방 정리할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 고무줄을 어디에 가장 많이 쓰세요?",
+  "hook": "고무줄, 버리면 손해예요",
+  "hashtags": [
+    "#고무줄활용법",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#살림9단",
+    "#주방정리"
+  ],
+  "photo_query": "rubber bands kitchen",
+  "image_note": "9장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1727,
+    "has_photo": false
+  }
+}
