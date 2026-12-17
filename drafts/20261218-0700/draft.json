@@ -2,7 +2,7 @@
   "id": "20261218-0700",
   "created_at": "2026-12-17T21:02:43.323815+09:00",
   "publish_at": "2026-12-18T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "에어프라이어 종이호일 안전 사용법",
@@ -114,5 +114,9 @@
   "message": {
     "message_id": 1757,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18047649488648642",
+  "permalink": "https://www.instagram.com/reel/DhENKFTgZUj/",
+  "published_at": "2026-12-18T07:03:17.609917+09:00",
+  "story_id": "18096432551204114"
 }
