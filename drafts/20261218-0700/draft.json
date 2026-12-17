@@ -1,0 +1,118 @@
+{
+  "id": "20261218-0700",
+  "created_at": "2026-12-17T21:02:43.323815+09:00",
+  "publish_at": "2026-12-18T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "에어프라이어 종이호일 안전 사용법",
+  "kind": "가전 꿀팁",
+  "angle": "에어프라이어 안전 사용법 기사가 나올 만큼 호일 쓰는 집이 많은데, 연말 오븐 요리와 냉동식품이 늘어 호일을 자주 쓰는 지금 꼭 알아둘 요령이에요.",
+  "title": [
+    "에어프라이어 안전하게",
+    "종이호일 활용법 8"
+  ],
+  "highlight": "안전하게",
+  "subtitle": "호일 깔고 불안하셨죠?",
+  "scene": "A bright Korean home kitchen in a winter morning, a white air fryer with its basket pulled out on a light wood countertop, soft sunlight from a window on the left, a small ceramic plate and a roll of parchment paper nearby, clean and simple lower third of the counter, no text, no people",
+  "cover_image_prompt": "The white air fryer on the light wood countertop with its basket pulled out, a round sheet of parchment paper neatly fitted inside the basket, warm morning sunlight from the window, empty simple counter in the lower third",
+  "tips": [
+    {
+      "title": "바스켓보다 작게",
+      "lines": [
+        "호일을 바스켓보다 작게 잘라요",
+        "열기가 잘 돌아야 바삭해요"
+      ],
+      "note": "가장자리가 밖으로 나오면 안 돼요",
+      "image_prompt": "Hands trimming a sheet of parchment paper with scissors on the counter next to the air fryer basket"
+    },
+    {
+      "title": "예열은 호일 빼고",
+      "lines": [
+        "예열할 땐 호일을 빼요",
+        "가벼워 날리면 위험해요"
+      ],
+      "note": "빈 바스켓에 호일만 넣지 마세요",
+      "image_prompt": "The empty air fryer basket without paper sitting in the machine, a folded sheet of parchment paper set aside on the counter"
+    },
+    {
+      "title": "음식으로 눌러주기",
+      "lines": [
+        "음식을 올려 호일을 눌러요",
+        "바람에 날리는 걸 막아요"
+      ],
+      "note": "",
+      "image_prompt": "Hands placing chicken drumsticks on parchment paper inside the air fryer basket so the paper lies flat"
+    },
+    {
+      "title": "구멍 뚫린 호일",
+      "lines": [
+        "구멍 뚫린 전용 호일 써요",
+        "공기가 통해 아래도 바삭해요"
+      ],
+      "note": "",
+      "image_prompt": "A stack of perforated parchment paper sheets with small holes beside the air fryer basket, sunlight on the paper"
+    },
+    {
+      "title": "기름진 음식에",
+      "lines": [
+        "삼겹살은 호일 깔고 구워요",
+        "기름이 튀어 청소가 쉬워요"
+      ],
+      "note": "",
+      "image_prompt": "Pork belly slices arranged on parchment paper inside the air fryer basket, light sunlight on the counter"
+    },
+    {
+      "title": "양념 생선에",
+      "lines": [
+        "양념 생선은 호일 위에 구워요",
+        "눌어붙어 닦는 수고를 덜어요"
+      ],
+      "note": "",
+      "image_prompt": "A seasoned mackerel fillet resting on parchment paper inside the basket, a small dish of sauce on the side"
+    },
+    {
+      "title": "새콤한 요리엔",
+      "lines": [
+        "토마토·식초 요리는 종이로",
+        "알루미늄 호일은 산에 약해요"
+      ],
+      "note": "",
+      "image_prompt": "Cherry tomatoes and a small bowl of vinegar sauce next to a sheet of parchment paper on the counter"
+    },
+    {
+      "title": "식은 뒤 걷기",
+      "lines": [
+        "식은 뒤에 호일을 걷어요",
+        "뜨거울 때 걷으면 데일 수 있어요"
+      ],
+      "note": "집게로 잡으세요",
+      "image_prompt": "Hand holding a pair of tongs lifting a used parchment sheet from the cooled basket over a small trash bin"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "빈 바스켓에 호일만 넣지 마요",
+      "호일이 날려 열선에 닿으면",
+      "위험하니 꼭 음식을 올려요"
+    ],
+    "image_prompt": "The air fryer basket on the counter with a loose paper sheet bigger than the basket hanging over the edge, nothing else, no people"
+  },
+  "save_line": "저장해두고 호일 쓸 때 꺼내보세요",
+  "caption": "에어프라이어 종이호일, 대충 깔았다가 날릴 뻔했어요 😅\n바스켓보다 작게 자르고 음식으로 눌러주기부터 시작해 보세요.\n예열할 땐 호일을 빼고, 기름진 음식엔 구멍 뚫린 호일이 좋아요.\n식은 뒤에 걷으면 데일 일도 없어요.\n저장해두고 호일 쓸 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 에어프라이어에 호일 쓰세요, 안 쓰세요?",
+  "hook": "에어프라이어 호일, 이거 모르면 위험",
+  "hashtags": [
+    "#에어프라이어",
+    "#종이호일",
+    "#에어프라이어꿀팁",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "air fryer parchment paper",
+  "image_note": "10장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1757,
+    "has_photo": false
+  }
+}
