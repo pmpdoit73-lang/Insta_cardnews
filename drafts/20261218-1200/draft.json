@@ -1,0 +1,125 @@
+{
+  "id": "20261218-1200",
+  "created_at": "2026-12-18T08:04:03.039513+09:00",
+  "publish_at": "2026-12-18T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "전자레인지 골고루 데우는 법",
+  "kind": "가전 꿀팁",
+  "angle": "찬 음식을 데울 때 가운데만 차가운 일이 겨울에 잦은데, 접시 배치와 섞기만 바꿔도 해결돼요",
+  "title": [
+    "골고루 데우는",
+    "전자레인지 활용법 6"
+  ],
+  "highlight": "골고루",
+  "subtitle": "가운데만 차가워서 또 돌리셨죠?",
+  "scene": "A bright Korean home kitchen with a white countertop, a white microwave oven with the door slightly open on the counter, soft warm winter morning sunlight from a window on the left, a wooden cutting board and a small plant in the background, plain light counter in the lower third, no text, no people's faces",
+  "cover_image_prompt": "A cute 3D animated character version of a white microwave oven with big expressive eyes, a puzzled face and tiny arms holding a plate of food that is steaming on the edge but cold in the middle, sitting on a bright Korean kitchen counter with morning window light, realistic warm kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "가장자리에 둘러 담기",
+      "lines": [
+        "접시 가장자리에 빙 둘러 담으세요",
+        "가운데를 비워야 열이 고르게 닿아요"
+      ],
+      "note": "",
+      "image_prompt": "Hands arranging pieces of cooked food in a ring around the edge of a white plate with an empty center, next to the microwave"
+    },
+    {
+      "title": "중간에 한 번 섞기",
+      "lines": [
+        "1분 돌린 뒤 한 번 저어 주세요",
+        "뜨거운 곳과 찬 곳이 골고루 섞여요"
+      ],
+      "note": "꺼낼 때 그릇이 뜨거우니 조심하세요",
+      "image_prompt": "A hand stirring a bowl of soup with a spoon, the bowl just taken out of the open microwave, light steam rising"
+    },
+    {
+      "title": "랩은 느슨하게 덮기",
+      "lines": [
+        "랩을 느슨히 덮고 구멍을 내세요",
+        "김이 빠져나가 터지지 않아요"
+      ],
+      "note": "랩이 음식에 닿지 않게 하세요",
+      "image_prompt": "A bowl of food loosely covered with plastic wrap with a small vent hole, placed on the counter next to the microwave"
+    },
+    {
+      "title": "찬밥엔 물 1큰술",
+      "lines": [
+        "찬밥에 물 1큰술 뿌려 데우세요",
+        "수분이 보충돼 밥이 촉촉해져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand sprinkling a spoonful of water over cold cooked rice in a ceramic bowl, microwave in the background"
+    },
+    {
+      "title": "두꺼운 건 납작하게",
+      "lines": [
+        "두꺼운 음식은 납작하게 펴 주세요",
+        "두께가 고르면 속까지 데워져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand spreading leftover food flat and evenly on a wide white plate, microwave open behind it"
+    },
+    {
+      "title": "데운 뒤 1분 두기",
+      "lines": [
+        "다 돌린 뒤 1분 그대로 두세요",
+        "열이 퍼져 차가운 곳이 사라져요"
+      ],
+      "note": "꺼낼 때 김에 데지 않게 조심하세요",
+      "image_prompt": "A plate of warm food resting inside the microwave with the door open, a small kitchen timer on the counter beside it"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "은박지·금속 그릇은 넣지 마세요",
+      "불꽃이 튀어 고장·화재 위험이 있어요",
+      "밀폐 뚜껑은 닫은 채 돌리지 마세요"
+    ],
+    "image_prompt": "On the same counter beside the microwave, a metal bowl, a piece of aluminum foil and a tightly sealed lidded container placed apart as items not to use, no text"
+  },
+  "save_line": "찬밥 데우다 또 식은 가족한테 보내주세요",
+  "caption": "전자레인지 골고루 데우는 법, 가운데만 차가웠어요 🥶\n접시 가장자리에 둘러 담기, 1분 돌리고 한 번 젓기 등 6가지만 알면 가운데가 식은 채 나오는 일이 줄어요.\n찬밥엔 물 1큰술, 데운 뒤 1분 두기도 효과 있어요.\n은박지·금속 그릇은 절대 넣지 마세요.\n저장해두고 남은 음식 데울 때 꺼내보세요.\n찬밥 데우다 또 식은 가족·친구에게 보내주세요.\n여러분은 전자레인지를 몇 분 돌리세요?",
+  "hook": "전자레인지 데우면 왜 가운데만 차가워요?",
+  "hashtags": [
+    "#전자레인지",
+    "#전자레인지활용법",
+    "#가전꿀팁",
+    "#주방꿀팁"
+  ],
+  "photo_query": "microwave oven kitchen",
+  "stake": {
+    "title": "가운데만 차가운 이유",
+    "lines": [
+      "전자파가 고르지 않아 냉점이 생겨요",
+      "배치와 섞기만 바꿔도 해결돼요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "전자레인지 데우면 왜 가운데만 차가워요?",
+      "score": 90
+    },
+    {
+      "formula": 10,
+      "text": "가운데만 차가우면 1분이면 끝",
+      "score": 78
+    },
+    {
+      "formula": 2,
+      "text": "돌리기만 그만! 중간에 저어요",
+      "score": 72
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 가운데만 차가운 일 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1773,
+    "has_photo": false
+  }
+}
