@@ -1,0 +1,125 @@
+{
+  "id": "20261219-1200",
+  "created_at": "2026-12-19T08:05:05.629992+09:00",
+  "publish_at": "2026-12-19T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "냉장고 달걀 보관법",
+  "kind": "주방 꿀팁",
+  "angle": "냉장고 문칸 달걀 칸이 왜 문제인지 묻는 기사가 오늘 나왔고, 연말 베이킹·찌개 철에 달걀을 많이 사 두는 때라 딱 맞아요",
+  "title": [
+    "달걀 신선하게 지키는",
+    "냉장고 보관법 6"
+  ],
+  "highlight": "신선하게",
+  "subtitle": "달걀, 문칸에 그냥 넣어두셨죠?",
+  "scene": "A bright Korean home kitchen in the morning, light wood countertop beside a white refrigerator with its door slightly open, soft winter sunlight from a window on the left, a small white ceramic bowl and a linen cloth on the counter, simple clean countertop in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a brown egg with big expressive eyes, worried face and tiny arms, sitting on the door shelf of a refrigerator in a bright Korean home kitchen, realistic warm morning window light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain light wood counter",
+  "tips": [
+    {
+      "title": "안쪽 선반에 두기",
+      "lines": [
+        "문칸 말고 냉장고 안쪽 선반에 두세요",
+        "문을 여닫아도 온도 변화가 적어요"
+      ],
+      "note": "",
+      "image_prompt": "Hand placing a carton of eggs onto an inner refrigerator shelf, fridge door open, counter at bottom plain"
+    },
+    {
+      "title": "뾰족한 쪽 아래로",
+      "lines": [
+        "뾰족한 쪽이 아래로 가게 세워 두세요",
+        "공기집이 위에 있어 오래 가요"
+      ],
+      "note": "",
+      "image_prompt": "Several eggs standing pointy end down in an egg tray on the counter, a hand adjusting one egg"
+    },
+    {
+      "title": "씻지 않고 넣기",
+      "lines": [
+        "씻지 말고 껍데기째 넣어 두세요",
+        "겉의 보호막이 달걀을 지켜 줘요"
+      ],
+      "note": "요리하기 직전에만 씻으세요",
+      "image_prompt": "Hand holding an unwashed brown egg over a small bowl, a dry linen cloth beside it"
+    },
+    {
+      "title": "뚜껑 용기에 담기",
+      "lines": [
+        "뚜껑 있는 달걀 용기에 담으세요",
+        "다른 음식 냄새가 덜 배요"
+      ],
+      "note": "",
+      "image_prompt": "Eggs arranged in a lidded plastic egg container on the counter, hand closing the lid"
+    },
+    {
+      "title": "물에 띄워 확인",
+      "lines": [
+        "컵 물에 넣어 가라앉는지 보세요",
+        "떠오르면 오래된 달걀일 수 있어요"
+      ],
+      "note": "의심되면 깨서 냄새도 확인하세요",
+      "image_prompt": "A clear glass of water with one egg resting at the bottom and another egg floating, hand holding the glass"
+    },
+    {
+      "title": "금 간 달걀 먼저",
+      "lines": [
+        "금 간 달걀은 따로 두고 먼저 쓰세요",
+        "틈으로 세균이 들어가기 쉬워요"
+      ],
+      "note": "반드시 완전히 익혀 드세요",
+      "image_prompt": "One cracked egg placed alone on a small white plate beside an egg carton, hand pointing at it"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "달걀을 문칸에 계속 두지 마세요",
+      "온도가 자꾸 흔들려 상하기 쉬워요",
+      "실온에 오래 두는 것도 피하세요"
+    ],
+    "image_prompt": "Refrigerator door shelf holding eggs next to sauce bottles, and a few eggs left in a bowl on the sunny counter"
+  },
+  "save_line": "달걀 문칸에 두는 친구한테 보내주세요",
+  "caption": "달걀 보관법, 10년 넘게 문칸에 넣어뒀어요 😅\n냉장고 문칸은 여닫을 때마다 온도가 흔들려요.\n안쪽 선반, 뾰족한 쪽 아래, 용기 보관까지 6가지만 기억하세요.\n물에 띄워 신선도 확인하는 요령도 담았어요.\n저장해두고 달걀 사 올 때 꺼내보세요.\n달걀 문칸에 두는 가족·친구에게 보내주세요.\n여러분 집 달걀은 어디에 두세요?",
+  "hook": "냉장고 달걀 문칸에 두면 왜 안 돼요?",
+  "hashtags": [
+    "#달걀보관법",
+    "#냉장고정리",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "eggs refrigerator kitchen",
+  "stake": {
+    "title": "문칸 달걀, 손해예요",
+    "lines": [
+      "문칸은 여닫을 때마다 온도가 흔들려요",
+      "그래서 달걀이 더 빨리 상할 수 있어요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "냉장고 달걀 문칸에 두면 왜 안 돼요?",
+      "score": 90
+    },
+    {
+      "formula": 2,
+      "text": "달걀 문칸 보관 그만!",
+      "score": 78
+    },
+    {
+      "formula": 7,
+      "text": "달걀 이렇게 두면 손해예요",
+      "score": 74
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 달걀 문칸 보관 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1798,
+    "has_photo": false
+  }
+}
