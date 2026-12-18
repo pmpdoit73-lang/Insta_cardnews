@@ -1,0 +1,135 @@
+{
+  "id": "20261218-1730",
+  "created_at": "2026-12-18T14:03:45.932723+09:00",
+  "publish_at": "2026-12-18T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "전자레인지 용기·포장재별 사용 가능 여부 총정리",
+  "kind": "가전 꿀팁",
+  "angle": "연말 남은 음식 데워 먹을 일이 많은 겨울, 어떤 용기를 전자레인지에 돌려도 되는지 헷갈리는 분들이 저장해 둘 표",
+  "top_badge": "데우기 전 저장하세요!",
+  "title": [
+    "이거 돌려도 될까?",
+    "전자레인지 용기 10"
+  ],
+  "highlight": "전자레인지",
+  "basis": "식약처 안내·제품 표시 기준 · 전자레인지",
+  "items": [
+    {
+      "name": "유리 용기",
+      "badge": "O 가능",
+      "hint": "내열유리 표시 확인",
+      "detail": "내열유리면 가능, 뚜껑은 따로 확인해요",
+      "emoji": "🥣",
+      "icon_prompt": "a clear heat-resistant glass food container"
+    },
+    {
+      "name": "도자기 그릇",
+      "badge": "O 가능",
+      "hint": "금테·은테는 제외",
+      "detail": "금속 장식이 없는 그릇만 돌려요",
+      "emoji": "🍚",
+      "icon_prompt": "a plain white ceramic rice bowl"
+    },
+    {
+      "name": "PP 용기",
+      "badge": "O 가능",
+      "hint": "PP 마크 확인",
+      "detail": "바닥의 전자레인지 가능 표시를 확인해요",
+      "emoji": "🍱",
+      "icon_prompt": "a plastic food container with a lid"
+    },
+    {
+      "name": "종이컵",
+      "badge": "X 불가",
+      "hint": "코팅·접착 문제",
+      "detail": "데울 땐 컵 말고 전용 용기에 옮겨요",
+      "emoji": "🥤",
+      "icon_prompt": "a paper coffee cup"
+    },
+    {
+      "name": "스테인리스",
+      "badge": "X 불가",
+      "hint": "금속은 스파크",
+      "detail": "금속은 불꽃 위험이 있어 절대 안 돼요",
+      "emoji": "🥄",
+      "icon_prompt": "a stainless steel pot"
+    },
+    {
+      "name": "알루미늄호일",
+      "badge": "X 불가",
+      "hint": "불꽃 튈 수 있음",
+      "detail": "호일은 넣지 말고 전용 덮개를 써요",
+      "emoji": "✨",
+      "icon_prompt": "a roll of aluminum foil"
+    },
+    {
+      "name": "일회용 비닐",
+      "badge": "X 불가",
+      "hint": "녹을 수 있어요",
+      "detail": "봉지째 돌리지 말고 그릇에 옮겨요",
+      "emoji": "🛍️",
+      "icon_prompt": "a thin plastic bag"
+    },
+    {
+      "name": "스티로폼",
+      "badge": "X 불가",
+      "hint": "변형될 수 있어요",
+      "detail": "포장 용기는 접시에 옮겨 데워요",
+      "emoji": "📦",
+      "icon_prompt": "a white styrofoam food tray"
+    },
+    {
+      "name": "밀폐 뚜껑",
+      "badge": "열고 가열",
+      "hint": "증기 빠질 틈 필요",
+      "detail": "뚜껑은 살짝 열어 증기가 빠지게 해요",
+      "emoji": "♨️",
+      "icon_prompt": "a food container with a vented lid"
+    },
+    {
+      "name": "키친타월",
+      "badge": "O 가능",
+      "hint": "덮개용으로만",
+      "detail": "음식 위에 덮어 튀는 걸 막아요",
+      "emoji": "🧻",
+      "icon_prompt": "a roll of paper kitchen towel"
+    }
+  ],
+  "save_tile": [
+    "데우기 전",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "돌리기 전 체크",
+    "lines": [
+      "바닥 표시 확인",
+      "금속 장식 확인"
+    ]
+  },
+  "footer_line": "저장해두고 데우기 전 꺼내보세요",
+  "footer_highlight": "데우기 전",
+  "warning": {
+    "title": "이건 절대 넣지 마세요",
+    "lines": [
+      "금속·호일은 불꽃이 튈 수 있어요",
+      "표시 없는 용기는 돌리지 마요",
+      "빈 전자레인지는 켜지 마세요"
+    ]
+  },
+  "save_line": "저장해두고 헷갈릴 때 보세요",
+  "caption": "전자레인지 용기, 이거 돌려도 되나 매번 헷갈리셨죠? 🤔\n\n전자레인지 용기별 사용 가능 여부 정리했어요\n\n유리 용기: O 가능 · 내열유리 표시 확인해요\n도자기 그릇: O 가능 · 금테·은테는 피해요\nPP 용기: O 가능 · 바닥 표시를 확인해요\n종이컵: X 불가 · 전용 용기에 옮겨요\n스테인리스: X 불가 · 금속은 불꽃 위험이 있어요\n알루미늄호일: X 불가 · 넣지 마세요\n일회용 비닐: X 불가 · 그릇에 옮겨요\n스티로폼: X 불가 · 접시에 옮겨 데워요\n밀폐 뚜껑: 열고 가열 · 증기 빠질 틈을 만들어요\n키친타월: O 가능 · 덮개용으로만 써요\n\n제품 표시와 설명서를 꼭 먼저 확인해 주세요.\n\n저장해두고 데우기 전 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n\n여러분은 전자레인지에 제일 자주 돌리는 음식이 뭐예요?",
+  "hashtags": [
+    "#전자레인지",
+    "#전자레인지용기",
+    "#주방꿀팁",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 Cloudflare 무료",
+  "message": {
+    "message_id": 1779,
+    "has_photo": false
+  }
+}
