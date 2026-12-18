@@ -2,7 +2,7 @@
   "id": "20261219-0700",
   "created_at": "2026-12-18T21:03:02.523491+09:00",
   "publish_at": "2026-12-19T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "식기세척기 수저·그릇 배치법",
@@ -101,5 +101,9 @@
     "#가전꿀팁"
   ],
   "photo_query": "dishwasher loading kitchen",
-  "image_note": "9장 모두 Cloudflare 무료"
+  "image_note": "9장 모두 Cloudflare 무료",
+  "instagram_id": "18184799524447466",
+  "permalink": "https://www.instagram.com/reel/DhGx7yUxYJP/",
+  "published_at": "2026-12-19T07:03:09.688508+09:00",
+  "story_id": "18176962600471989"
 }
