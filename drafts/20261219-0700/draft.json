@@ -1,0 +1,105 @@
+{
+  "id": "20261219-0700",
+  "created_at": "2026-12-18T21:03:02.523491+09:00",
+  "publish_at": "2026-12-19T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "식기세척기 수저·그릇 배치법",
+  "kind": "가전 꿀팁",
+  "angle": "연말 모임 뒤 설거지가 쌓이는 겨울, 식기세척기에 넣고도 숟가락에 밥풀이 남는 문제를 배치만 바꿔 해결하는 요령",
+  "title": [
+    "깨끗이 씻기는",
+    "식기세척기 배치법 7"
+  ],
+  "highlight": "깨끗이",
+  "subtitle": "숟가락 밥풀, 또 남았죠?",
+  "scene": "Bright Korean home kitchen in morning winter sunlight from a window, light wood countertop, a white built-in style countertop dishwasher with its door open and an empty pulled-out rack, a small plant and a folded linen towel at the side, simple clean lower third of the frame",
+  "cover_image_prompt": "The countertop dishwasher open with its rack half pulled out, a few clean spoons and bowls neatly arranged inside, soft morning sunlight from the window, no people, no text",
+  "tips": [
+    {
+      "title": "숟가락 떨어뜨리기",
+      "lines": [
+        "숟가락은 수저통에 서로 떨어뜨리기",
+        "겹치면 밥풀이 끼어 남아요"
+      ],
+      "note": "",
+      "image_prompt": "Close-up of spoons spaced apart in the dishwasher cutlery basket, a hand placing one spoon, no face, no text"
+    },
+    {
+      "title": "큰 밥풀 먼저 털기",
+      "lines": [
+        "큰 밥풀은 휴지로 먼저 닦아요",
+        "배수 필터 막힘을 줄여요"
+      ],
+      "note": "",
+      "image_prompt": "Hand wiping leftover rice from a bowl with a paper towel above a small trash bin, countertop, no face, no text"
+    },
+    {
+      "title": "그릇 기울여 꽂기",
+      "lines": [
+        "그릇은 안쪽이 아래로 향하게",
+        "물줄기가 안쪽까지 닿아요"
+      ],
+      "note": "",
+      "image_prompt": "Rice bowls loaded at an angle on the lower rack, hand adjusting one bowl, no face, no text"
+    },
+    {
+      "title": "큰 접시는 양옆에",
+      "lines": [
+        "큰 접시는 랙 양옆에 세워요",
+        "가운데 물줄기를 안 막아요"
+      ],
+      "note": "",
+      "image_prompt": "Large dinner plates standing along the sides of the dishwasher rack with space in the middle, no people, no text"
+    },
+    {
+      "title": "컵은 거꾸로",
+      "lines": [
+        "컵은 입구가 아래로 향하게",
+        "물이 고이지 않고 빠져요"
+      ],
+      "note": "",
+      "image_prompt": "Glass cups placed upside down on the upper rack, a hand holding one cup, no face, no text"
+    },
+    {
+      "title": "뾰족한 건 날 아래",
+      "lines": [
+        "포크·칼은 뾰족한 쪽을 아래로",
+        "꺼낼 때 손 다칠 일이 줄어요"
+      ],
+      "note": "꺼낼 때는 손잡이부터 잡으세요",
+      "image_prompt": "Forks and a small knife in the cutlery basket with sharp ends pointing down, hand holding the handles, no face, no text"
+    },
+    {
+      "title": "손가락 간격 두기",
+      "lines": [
+        "그릇 사이는 손가락 하나 간격",
+        "물이 사이사이 잘 통해요"
+      ],
+      "note": "",
+      "image_prompt": "A hand showing a finger-width gap between bowls on the rack, no face, no text"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "식기를 빽빽이 겹쳐 채우기",
+      "세제가 안 닿아 얼룩이 남아요",
+      "수저를 한 칸에 몰아 넣기"
+    ],
+    "image_prompt": "Dishwasher rack overloaded with stacked bowls and spoons bunched together in one slot, same kitchen and sunlight, no people, no text"
+  },
+  "save_line": "저장해두고 설거지 쌓일 때 꺼내보세요",
+  "caption": "식기세척기 수저 넣는 법, 밥풀 남을 때마다 그냥 손으로 다시 씻었어요 😅\n숟가락은 서로 떨어뜨려 꽂기만 해도 달라져요.\n그릇은 안쪽이 아래로, 큰 접시는 양옆에 세워 주세요.\n컵은 거꾸로, 뾰족한 도구는 날을 아래로 두면 안전해요.\n저장해두고 설거지 쌓일 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 식기세척기를 하루에 몇 번 돌리세요?",
+  "hook": "숟가락 밥풀, 아직도?",
+  "hashtags": [
+    "#식기세척기",
+    "#식기세척기사용법",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#가전꿀팁"
+  ],
+  "photo_query": "dishwasher loading kitchen",
+  "image_note": "9장 모두 Cloudflare 무료"
+}
