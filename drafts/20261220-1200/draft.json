@@ -1,0 +1,117 @@
+{
+  "id": "20261220-1200",
+  "created_at": "2026-12-20T08:02:54.970941+09:00",
+  "publish_at": "2026-12-20T12:00:00+09:00",
+  "status": "pending",
+  "handle": "",
+  "format": "skill",
+  "issue": "남는 샴푸 주방 기름때 활용법",
+  "kind": "주방 꿀팁",
+  "angle": "유통기한 지난 샴푸를 주방에 쓰는 요령이 화제인데, 연말 대청소와 겨울 기름 요리가 늘어나는 때라 기름때 청소로 이어 붙였어요.",
+  "title": [
+    "기름때 확 지우는",
+    "남는 샴푸 활용법 5"
+  ],
+  "highlight": "기름때",
+  "subtitle": "쓰다 남은 샴푸, 버리기 아까우셨죠?",
+  "scene": "A bright Korean home kitchen in morning window light, a clean light-wood countertop with a small pump bottle of shampoo, a yellow sponge and a folded white dish towel beside a stainless sink, soft warm tones, simple empty counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a small shampoo pump bottle with big expressive eyes, curious face and tiny arms, standing on a kitchen counter next to a greasy gas stove burner and a sponge, realistic warm kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "가스레인지 기름때",
+      "lines": [
+        "따뜻한 물 1컵에 샴푸 1펌프 섞어요",
+        "5분 불린 뒤 닦으면 끈적임이 풀려요"
+      ],
+      "note": "불 끄고 완전히 식힌 뒤 닦으세요",
+      "image_prompt": "A hand wiping a cooled gas stove top with a sponge, a small bowl of foamy shampoo water beside it"
+    },
+    {
+      "title": "밀폐용기 기름기",
+      "lines": [
+        "미지근한 물에 샴푸 몇 방울, 10분",
+        "담가 두면 기름기가 쉽게 빠져요"
+      ],
+      "note": "거품 남지 않게 여러 번 헹구세요",
+      "image_prompt": "A plastic food container soaking in a bowl of soapy lukewarm water on the counter, a hand holding the pump bottle"
+    },
+    {
+      "title": "주방 타일 닦기",
+      "lines": [
+        "스펀지에 샴푸 반 펌프 묻혀 닦아요",
+        "거품이 기름을 감싸 닦기 쉬워져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand scrubbing a white kitchen wall tile with a foamy yellow sponge"
+    },
+    {
+      "title": "기름 밴 행주",
+      "lines": [
+        "미지근한 물에 샴푸 1펌프, 10분 담가요",
+        "기름 밴 행주가 한결 가벼워져요"
+      ],
+      "note": "3번 이상 헹궈 거품을 빼세요",
+      "image_prompt": "A white dish towel soaking in a basin of foamy water on the counter, hands squeezing it gently"
+    },
+    {
+      "title": "전자레인지 겉면",
+      "lines": [
+        "물 1컵에 샴푸 1방울 풀어 천을 적셔요",
+        "손자국 기름기가 말끔히 닦여요"
+      ],
+      "note": "플러그 뽑고 겉면만 닦으세요",
+      "image_prompt": "A hand wiping the outside door of a microwave with a damp cloth, a cup of soapy water on the counter"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "락스·다른 세제와 섞지 마세요",
+      "음식 닿는 그릇에 거품 남기지 마요",
+      "냄새 나거나 분리된 샴푸는 버려요"
+    ],
+    "image_prompt": "A shampoo bottle, a bleach-style cleaner bottle and a dish soap bottle placed apart on the counter with a crossed-out look made by an empty gap, no text"
+  },
+  "save_line": "주방 기름때 고민하는 친구한테 보내주세요",
+  "caption": "남는 샴푸 활용법, 1년 넘게 서랍 속에 묵혔어요 😅\n샴푸 1펌프로 가스레인지·밀폐용기·타일·행주·전자레인지 겉면 5곳 닦는 요령을 모았어요.\n물 1컵에 샴푸 1펌프, 5~10분만 불려도 기름이 잘 풀려요.\n락스나 다른 세제와는 절대 섞지 말고 꼭 여러 번 헹궈요.\n저장해두고 대청소할 때 꺼내보세요. 주방 기름때 고민하는 가족·친구에게 보내주세요.\n여러분 집엔 안 쓰는 샴푸가 몇 개 있어요?",
+  "hook": "샴푸로 주방 닦으면 왜 기름이 지워져요?",
+  "hashtags": [
+    "#샴푸활용법",
+    "#주방꿀팁",
+    "#기름때제거",
+    "#살림꿀팁",
+    "#대청소"
+  ],
+  "photo_query": "kitchen cleaning shampoo",
+  "stake": {
+    "title": "샴푸가 기름을 지우는 이유",
+    "lines": [
+      "샴푸 속 세정 성분이 기름을 감싸",
+      "물에 씻겨 나가게 해요. 설거지 세제와 비슷해요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "샴푸로 주방 닦으면 왜 기름이 지워져요?",
+      "score": 88
+    },
+    {
+      "formula": 4,
+      "text": "샴푸 1펌프로 기름때 끝",
+      "score": 80
+    },
+    {
+      "formula": 10,
+      "text": "가스레인지 끈적이면 샴푸 5분",
+      "score": 78
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 샴푸 기름때 걱정 끝",
+  "image_note": "7장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1825,
+    "has_photo": false
+  }
+}
