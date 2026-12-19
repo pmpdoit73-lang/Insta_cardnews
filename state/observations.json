@@ -299,6 +299,16 @@
       "at": "2026-12-19 21:03",
       "kind": "rule",
       "detail": "너무 긴 줄: 유통기한 지난 샴푸 1~2번 펌프를 짜 쓰세요"
+    },
+    {
+      "at": "2026-12-20 07:03",
+      "kind": "publish_failed",
+      "detail": "인스타 me 실패: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+      "draft": "20261220-0700",
+      "slot": "07:00",
+      "format": "list",
+      "title": "반짝반짝 되살리는 싱크대 관리법 7",
+      "hook": "싱크대 청소, 아직도 스펀지만?"
     }
   ],
   "last_review": "2026-12-13"
