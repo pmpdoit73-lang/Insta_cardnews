@@ -2,7 +2,7 @@
   "id": "20261220-1200",
   "created_at": "2026-12-20T08:02:54.970941+09:00",
   "publish_at": "2026-12-20T12:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "handle": "",
   "format": "skill",
   "issue": "남는 샴푸 주방 기름때 활용법",
@@ -113,5 +113,6 @@
   "message": {
     "message_id": 1825,
     "has_photo": false
-  }
+  },
+  "error": "인스타 me 실패: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
 }

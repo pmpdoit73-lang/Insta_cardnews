@@ -309,6 +309,16 @@
       "format": "list",
       "title": "반짝반짝 되살리는 싱크대 관리법 7",
       "hook": "싱크대 청소, 아직도 스펀지만?"
+    },
+    {
+      "at": "2026-12-20 12:12",
+      "kind": "publish_failed",
+      "detail": "인스타 me 실패: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+      "draft": "20261220-1200",
+      "slot": "12:00",
+      "format": "skill",
+      "title": "기름때 확 지우는 남는 샴푸 활용법 5",
+      "hook": "샴푸로 주방 닦으면 왜 기름이 지워져요?"
     }
   ],
   "last_review": "2026-12-13"
