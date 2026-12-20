@@ -329,6 +329,16 @@
       "format": "info",
       "title": "냄새나는 행주·수세미 소독 시간 정리 10",
       "hook": ""
+    },
+    {
+      "at": "2026-12-21 07:02",
+      "kind": "publish_failed",
+      "detail": "인스타 me 실패: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+      "draft": "20261221-0700",
+      "slot": "07:00",
+      "format": "list",
+      "title": "유리잔 안 깨지는 식기세척기 사용법 8",
+      "hook": "유리잔, 식세기에 넣어도 될까?"
     }
   ],
   "last_review": "2026-12-20"

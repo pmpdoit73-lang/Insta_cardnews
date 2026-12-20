@@ -2,7 +2,7 @@
   "id": "20261221-0700",
   "created_at": "2026-12-20T21:02:21.528856+09:00",
   "publish_at": "2026-12-21T07:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "handle": "",
   "format": "list",
   "issue": "식기세척기 와인잔·유리잔 안전 세척법",
@@ -114,5 +114,6 @@
   "message": {
     "message_id": 1844,
     "has_photo": false
-  }
+  },
+  "error": "인스타 me 실패: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
 }
