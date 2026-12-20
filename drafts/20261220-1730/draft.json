@@ -1,0 +1,135 @@
+{
+  "id": "20261220-1730",
+  "created_at": "2026-12-20T14:03:44.033533+09:00",
+  "publish_at": "2026-12-20T17:30:00+09:00",
+  "status": "pending",
+  "handle": "",
+  "format": "info",
+  "issue": "겨울철 주방 쓰레기·음식물 쓰레기 처리 요령 말고 — 식기세척기 세제 말고 — 주방 행주·수세미 소독 방법별 소요시간 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "연말 대청소철에 행주·수세미 위생을 방법별로 한눈에 비교, 겨울에 마르지 않아 세균이 늘기 쉬운 때라 딱 맞아요",
+  "top_badge": "행주 삶기 전 저장!",
+  "title": [
+    "냄새나는 행주·수세미",
+    "소독 시간 정리 10"
+  ],
+  "highlight": "소독 시간",
+  "basis": "일반 가정 위생 관리 상식 기준 · 도구별 권장 시간",
+  "items": [
+    {
+      "name": "면 행주",
+      "badge": "삶기 5분",
+      "hint": "끓는 물에 넣기",
+      "detail": "끓는 물에 5분 삶으면 냄새가 줄어요",
+      "emoji": "🧺",
+      "icon_prompt": "a white cotton dish cloth folded neatly"
+    },
+    {
+      "name": "행주 세탁",
+      "badge": "60도",
+      "hint": "삶음 코스 온도",
+      "detail": "세탁기 삶음 코스 쓰기 전 표시 확인",
+      "emoji": "🧼",
+      "icon_prompt": "a stack of clean white kitchen towels"
+    },
+    {
+      "name": "주방 수세미",
+      "badge": "삶기 3분",
+      "hint": "합성 수세미",
+      "detail": "내열 표시 확인 후 끓는 물에 담가요",
+      "emoji": "🧽",
+      "icon_prompt": "a yellow and green kitchen sponge"
+    },
+    {
+      "name": "천연 수세미",
+      "badge": "삶기 5분",
+      "hint": "식물성 수세미",
+      "detail": "끓는 물에 5분 삶고 바싹 말려요",
+      "emoji": "🌿",
+      "icon_prompt": "a natural loofah sponge"
+    },
+    {
+      "name": "전자레인지",
+      "badge": "1분",
+      "hint": "물 담근 스펀지",
+      "detail": "물에 흠뻑 적셔 1분만 돌리세요",
+      "emoji": "♨️",
+      "icon_prompt": "a wet kitchen sponge in a microwave safe glass bowl"
+    },
+    {
+      "name": "산소계 표백",
+      "badge": "30분",
+      "hint": "행주 담그기",
+      "detail": "미지근한 물에 풀어 30분 담가요",
+      "emoji": "🫧",
+      "icon_prompt": "a white plastic basin with a folded cloth soaking in water"
+    },
+    {
+      "name": "베이킹소다",
+      "badge": "30분",
+      "hint": "냄새 줄이기",
+      "detail": "물에 풀어 30분 담근 뒤 헹궈요",
+      "emoji": "🥄",
+      "icon_prompt": "a small jar of baking soda with a spoon"
+    },
+    {
+      "name": "햇볕 건조",
+      "badge": "반나절",
+      "hint": "창가에 널기",
+      "detail": "맑은 날 반나절 바싹 말려요",
+      "emoji": "☀️",
+      "icon_prompt": "a dish cloth hanging on a small drying rack"
+    },
+    {
+      "name": "행주 교체",
+      "badge": "1개월",
+      "hint": "낡은 행주",
+      "detail": "냄새가 안 빠지면 바꿔 주세요",
+      "emoji": "🔄",
+      "icon_prompt": "a new folded dish cloth next to a worn one"
+    },
+    {
+      "name": "수세미 교체",
+      "badge": "2주",
+      "hint": "닳은 수세미",
+      "detail": "2주 쓰면 새것으로 바꿔 주세요",
+      "emoji": "🗑️",
+      "icon_prompt": "a new kitchen sponge in a wrapper"
+    }
+  ],
+  "save_tile": [
+    "행주 소독할",
+    "때 보는 표"
+  ],
+  "check": {
+    "title": "소독 전 체크",
+    "lines": [
+      "내열 표시 확인",
+      "완전히 말리기"
+    ]
+  },
+  "footer_line": "저장해두고 행주 삶을 때 꺼내보세요",
+  "footer_highlight": "행주 삶을 때",
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "락스와 식초 섞지 마세요",
+      "젖은 수세미 건조 없이 두지 마세요",
+      "전자레인지에 마른 수세미 돌리지 마세요"
+    ]
+  },
+  "save_line": "저장해두고 대청소 때 보세요",
+  "caption": "행주 냄새, 그냥 세제로만 빨고 있었어요 😅\n\n행주·수세미 소독 시간 정리했어요\n방법별로 얼마나 걸리는지 한눈에 보세요\n\n면 행주: 삶기 5분 · 끓는 물에 넣기\n행주 세탁: 60도 · 삶음 코스 온도\n주방 수세미: 삶기 3분 · 합성 수세미\n천연 수세미: 삶기 5분 · 식물성 수세미\n전자레인지: 1분 · 물 담근 스펀지\n산소계 표백: 30분 · 행주 담그기\n베이킹소다: 30분 · 냄새 줄이기\n햇볕 건조: 반나절 · 창가에 널기\n행주 교체: 1개월 · 낡은 행주\n수세미 교체: 2주 · 닳은 수세미\n\n일반 가정 위생 관리 기준이에요. 내열 표시를 꼭 확인하세요.\n저장해두고 행주 삶을 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n\n여러분 집 행주는 얼마나 자주 삶으세요?",
+  "hashtags": [
+    "#행주소독",
+    "#수세미관리",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#주방위생"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 없음",
+  "message": {
+    "message_id": 1830,
+    "has_photo": false
+  }
+}
