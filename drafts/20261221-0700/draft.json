@@ -1,0 +1,118 @@
+{
+  "id": "20261221-0700",
+  "created_at": "2026-12-20T21:02:21.528856+09:00",
+  "publish_at": "2026-12-21T07:00:00+09:00",
+  "status": "pending",
+  "handle": "",
+  "format": "list",
+  "issue": "식기세척기 와인잔·유리잔 안전 세척법",
+  "kind": "가전 꿀팁",
+  "angle": "연말 홈파티로 와인잔·유리잔 쓸 일이 많은데, 식기세척기마다 잔 받침 위치가 달라 깨뜨리기 쉬워서 연말에 딱 맞아요",
+  "title": [
+    "유리잔 안 깨지는",
+    "식기세척기 사용법 8"
+  ],
+  "highlight": "안 깨지는",
+  "subtitle": "연말 파티 후 잔 설거지 겁나셨죠?",
+  "scene": "A bright Korean home kitchen in morning winter sunlight from a window, a built-in dishwasher with its door open and the lower rack pulled out, clean light wooden countertop in the foreground with simple props, warm cozy mood, no people, no text",
+  "cover_image_prompt": "A built-in dishwasher with its door open in a bright Korean home kitchen, a few wine glasses standing securely in the upper rack, morning sunlight from the window, empty simple countertop in the lower third, no people, no text",
+  "tips": [
+    {
+      "title": "잔은 위칸에 세우기",
+      "lines": [
+        "와인잔은 윗칸에 거꾸로 두세요",
+        "아랫칸은 물살이 세서 깨져요"
+      ],
+      "note": "",
+      "image_prompt": "Hands placing a wine glass upside down into the upper rack of the open dishwasher"
+    },
+    {
+      "title": "다리 받침 확인",
+      "lines": [
+        "잔 다리 받침 위치를 먼저 보세요",
+        "기종마다 달라 설명서가 정확해요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pointing to the stemware holder fold-down tines inside the upper rack of the dishwasher"
+    },
+    {
+      "title": "잔끼리 간격 두기",
+      "lines": [
+        "잔 사이를 손가락 한 마디 띄우세요",
+        "부딪혀 금 가는 걸 막아줘요"
+      ],
+      "note": "",
+      "image_prompt": "Several glasses spaced evenly in the upper rack with a hand showing the gap between them"
+    },
+    {
+      "title": "세척 전 음식물 털기",
+      "lines": [
+        "립스틱·찌꺼기는 키친타월로 닦으세요",
+        "필터가 막히지 않고 깨끗이 씻겨요"
+      ],
+      "note": "",
+      "image_prompt": "A hand wiping the rim of a glass with a paper towel on the countertop"
+    },
+    {
+      "title": "짧은 코스 고르기",
+      "lines": [
+        "유리잔은 표준·약한 코스로 돌리세요",
+        "고온 강세척보다 흠집이 덜 생겨요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pressing a button on the dishwasher control panel, glasses visible in the rack behind"
+    },
+    {
+      "title": "열기 빼고 꺼내기",
+      "lines": [
+        "끝나면 문 열고 10분 식히세요",
+        "뜨거운 잔을 바로 만지면 위험해요"
+      ],
+      "note": "뜨거운 잔은 맨손으로 잡지 마세요",
+      "image_prompt": "The dishwasher door slightly open with steam rising from clean glasses on the upper rack"
+    },
+    {
+      "title": "아랫칸부터 꺼내기",
+      "lines": [
+        "아랫칸을 먼저, 윗칸은 나중에 꺼내세요",
+        "윗칸 물방울이 아래로 안 떨어져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand lifting a clean plate from the lower rack while the upper rack with glasses stays in place"
+    },
+    {
+      "title": "마른 천으로 마무리",
+      "lines": [
+        "물자국은 마른 면포로 닦아 주세요",
+        "얼룩 없이 반짝반짝해져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand polishing a wine glass with a dry cotton cloth on the sunlit countertop"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "얇은 크리스털 잔을 억지로 넣지 마세요",
+      "금 간 잔은 돌리다 깨질 수 있어요",
+      "손잡이 금테 잔은 손세척이 안전해요"
+    ],
+    "image_prompt": "A cracked-looking thin crystal glass and a gold-rimmed cup placed on the countertop next to the open dishwasher, no text"
+  },
+  "save_line": "저장해두고 파티 뒤 설거지할 때 꺼내보세요",
+  "caption": "식기세척기 유리잔 세척법, 연말 파티 후에 잔 두 개 깨먹었어요 😅\n잔은 윗칸에 거꾸로, 간격은 한 마디씩 띄우는 게 기본이에요.\n받침 위치는 기종마다 달라서 설명서 확인이 먼저예요.\n끝나면 10분 식힌 뒤 아랫칸부터 꺼내세요.\n저장해두고 연말 파티 뒤에 꺼내보시고, 필요한 가족·친구에게 공유해 주세요.\n여러분은 유리잔 손세척파세요, 식기세척기파세요?",
+  "hook": "유리잔, 식세기에 넣어도 될까?",
+  "hashtags": [
+    "#식기세척기",
+    "#식기세척기꿀팁",
+    "#와인잔세척",
+    "#주방꿀팁",
+    "#가전꿀팁"
+  ],
+  "photo_query": "dishwasher wine glasses",
+  "image_note": "10장 모두 사진 준비 실패",
+  "message": {
+    "message_id": 1844,
+    "has_photo": false
+  }
+}
