@@ -1,0 +1,125 @@
+{
+  "id": "20261221-1200",
+  "created_at": "2026-12-21T08:04:02.207747+09:00",
+  "publish_at": "2026-12-21T12:00:00+09:00",
+  "status": "pending",
+  "handle": "",
+  "format": "skill",
+  "issue": "냉장고 성에 줄이는 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "문을 자주 열고 뜨거운 음식을 넣게 되는 겨울 연말, 냉동실 성에가 두꺼워지는 이유와 줄이는 요령",
+  "title": [
+    "성에 확 줄이는",
+    "냉장고 관리법 6"
+  ],
+  "highlight": "성에",
+  "subtitle": "냉동실 문이 안 열릴 때까지 두셨죠?",
+  "scene": "A bright Korean home kitchen with a clean light wood countertop, a silver two-door refrigerator in the background, a few simple ceramic dishes, soft warm morning sunlight from a window on the left, no people, plain empty counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a silver refrigerator with big expressive eyes, shivering worried face and tiny arms, frost on its freezer door, in a realistic bright Korean kitchen with warm morning window light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "문 패킹 종이 테스트",
+      "lines": [
+        "종이 한 장 끼우고 문을 닫아 당겨보세요",
+        "쓱 빠지면 틈이 벌어졌다는 신호예요"
+      ],
+      "note": "",
+      "image_prompt": "A hand slipping a sheet of white paper between the refrigerator door and its rubber gasket, door slightly ajar, same kitchen"
+    },
+    {
+      "title": "뜨거운 음식 식히기",
+      "lines": [
+        "뜨거운 국은 실온에서 식혀 넣으세요",
+        "김이 얼어붙어 성에 되는 걸 막아요"
+      ],
+      "note": "실온에 오래 두지 말고 식으면 바로 넣어요",
+      "image_prompt": "A pot of soup cooling on the counter with light steam beside the refrigerator, a hand holding a ladle"
+    },
+    {
+      "title": "밀봉해서 보관",
+      "lines": [
+        "국물·채소는 뚜껑·지퍼백에 밀봉하세요",
+        "수분이 날아가 서리 되는 걸 막아요"
+      ],
+      "note": "",
+      "image_prompt": "Hands pressing the seal of a zipper bag filled with vegetables next to a lidded glass container on the counter"
+    },
+    {
+      "title": "문 열기 전 계획",
+      "lines": [
+        "문 열기 전 꺼낼 걸 먼저 정하세요",
+        "바깥 습한 공기가 덜 들어와요"
+      ],
+      "note": "",
+      "image_prompt": "A hand holding the open refrigerator door handle, a small basket on the counter ready to hold taken-out items"
+    },
+    {
+      "title": "패킹 닦기",
+      "lines": [
+        "미지근한 물 적신 행주로 닦으세요",
+        "이물질이 끼면 문이 꽉 안 닫혀요"
+      ],
+      "note": "세제 원액은 고무가 상할 수 있어요",
+      "image_prompt": "A hand wiping the rubber gasket of the refrigerator door with a damp white cloth, close-up"
+    },
+    {
+      "title": "두꺼운 성에 녹이기",
+      "lines": [
+        "두꺼워지면 전원 뽑고 문 열어 녹이세요",
+        "녹은 물은 수건으로 받아 닦으세요"
+      ],
+      "note": "칼로 긁지 마세요, 벽면이 상해요",
+      "image_prompt": "Thick towels laid at the bottom of an open empty freezer with the plug unplugged, a bowl of items set on the counter"
+    }
+  ],
+  "warning": {
+    "title": "성에 이렇게 떼지 마세요",
+    "lines": [
+      "칼·송곳으로 긁지 마세요",
+      "냉매관이 상할 수 있어요",
+      "전원 켠 채 뜨거운 물도 위험해요"
+    ],
+    "image_prompt": "A kitchen counter with a knife, a screwdriver and a hair dryer laid out beside the refrigerator, no people"
+  },
+  "save_line": "냉동실 성에 고민하는 친구한테 보내주세요",
+  "caption": "냉장고 성에, 겨울마다 칼로 긁었어요 😅\n냉동실 성에가 자꾸 두꺼워지는 이유와 줄이는 6가지 요령을 정리했어요.\n뜨거운 음식 식히기, 밀봉, 문 패킹 종이 테스트까지 쉬워요.\n성에가 두꺼워지면 전원을 뽑고 녹이는 게 안전해요.\n저장해두고 냉장고 정리할 때 꺼내보세요, 냉동실 성에 고민하는 가족·친구에게 보내주세요.\n여러분 집 냉동실은 얼마나 자주 정리하세요?",
+  "hook": "냉동실 성에는 왜 자꾸 두꺼워져요?",
+  "hashtags": [
+    "#냉장고성에",
+    "#냉동실정리",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "refrigerator freezer frost kitchen",
+  "stake": {
+    "title": "성에는 이렇게 생겨요",
+    "lines": [
+      "문 틈으로 든 습기가 얼어붙어요",
+      "뜨거운 김도 서리로 붙어요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "냉동실 성에는 왜 자꾸 두꺼워져요?",
+      "score": 88
+    },
+    {
+      "formula": 2,
+      "text": "뜨거운 국 그대로 넣기 그만",
+      "score": 76
+    },
+    {
+      "formula": 10,
+      "text": "냉동실 성에 두꺼우면 이것부터",
+      "score": 72
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 냉동실 성에 걱정 끝",
+  "image_note": "8장 모두 사진 준비 실패",
+  "message": {
+    "message_id": 1861,
+    "has_photo": false
+  }
+}
