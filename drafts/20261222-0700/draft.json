@@ -1,0 +1,109 @@
+{
+  "id": "20261222-0700",
+  "created_at": "2026-12-21T21:04:48.245264+09:00",
+  "publish_at": "2026-12-22T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "에어프라이어 연말 홈파티 요리 활용법",
+  "kind": "주방 꿀팁",
+  "angle": "연말 홈파티 철이라 쿠쿠 등에서 에어프라이어 조리법을 제안하는 중이라, 오븐 없이 에어프라이어 하나로 손님상을 차리는 요령으로 골랐어요.",
+  "title": [
+    "연말 홈파티 손님상",
+    "에어프라이어 요리7"
+  ],
+  "highlight": "홈파티",
+  "subtitle": "홈파티 요리, 오븐 없어서 포기하셨죠?",
+  "scene": "Bright Korean home kitchen in morning winter sunlight from a window on the left, a white countertop with a medium-sized black air fryer in the center, a small wooden cutting board and a linen towel beside it, simple clean empty counter in the lower third, warm cozy mood, no people, no text",
+  "cover_image_prompt": "In the same kitchen, the air fryer basket pulled open on the counter showing golden bacon-wrapped finger foods and roasted pork belly slices, a few cherry tomatoes and a sprig of rosemary beside it, steam rising gently",
+  "tips": [
+    {
+      "title": "베이컨말이 핑거푸드",
+      "lines": [
+        "소시지에 베이컨 말아 180도 10분",
+        "한입 크기라 손님상에 딱이에요"
+      ],
+      "note": "이쑤시개는 끝을 짧게 잘라 꽂으세요",
+      "image_prompt": "Bacon-wrapped sausage bites arranged in the air fryer basket on the counter, a hand placing one with a short toothpick"
+    },
+    {
+      "title": "통삼겹 구이",
+      "lines": [
+        "소금·후추 밑간, 180도 20분 굽기",
+        "뒤집어 10분 더 구우면 겉바속촉"
+      ],
+      "note": "두께에 따라 시간을 가감하세요",
+      "image_prompt": "A thick slab of seasoned pork belly in the air fryer basket, a hand holding tongs ready to flip it"
+    },
+    {
+      "title": "새우 올리브유구이",
+      "lines": [
+        "냉동 새우 해동 후 기름 1큰술 버무리기",
+        "180도 8분이면 탱글하게 익어요"
+      ],
+      "note": "물기는 키친타월로 꼭 닦으세요",
+      "image_prompt": "Peeled shrimp tossed with olive oil in a small bowl beside the open air fryer basket, a hand holding a spoon"
+    },
+    {
+      "title": "토마토 치즈구이",
+      "lines": [
+        "방울토마토 반 갈라 치즈 올리기",
+        "180도 5분, 치즈만 녹이면 끝이에요"
+      ],
+      "note": "",
+      "image_prompt": "Halved cherry tomatoes topped with shredded mozzarella on a small heat-safe dish next to the air fryer"
+    },
+    {
+      "title": "마늘빵 토스트",
+      "lines": [
+        "바게트에 버터·다진 마늘 1큰술 바르기",
+        "160도 5분이면 바삭하게 구워져요"
+      ],
+      "note": "자리를 비우면 금방 타니 지켜보세요",
+      "image_prompt": "Sliced baguette spread with garlic butter on the counter, a hand holding a butter knife, the air fryer open nearby"
+    },
+    {
+      "title": "군고구마 사이드",
+      "lines": [
+        "고구마 씻어 180도 25분 구워 주세요",
+        "오븐 없이도 달콤하게 익어요"
+      ],
+      "note": "굵기에 따라 젓가락으로 익은 정도를 확인하세요",
+      "image_prompt": "Whole washed sweet potatoes in the air fryer basket, one cut open showing steaming orange flesh on a plate"
+    },
+    {
+      "title": "닭날개 양념구이",
+      "lines": [
+        "닭날개 소금 밑간 후 180도 15분",
+        "뒤집어 10분 더, 기름은 쏙 빠져요"
+      ],
+      "note": "속까지 완전히 익혔는지 꼭 확인하세요",
+      "image_prompt": "Seasoned chicken wings in the air fryer basket, golden and crispy, a hand with tongs turning one over"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "음식 없이 종이호일만 넣고 돌리기",
+      "가벼워서 날려 열선에 닿을 수 있어요",
+      "음식을 올려 눌러준 뒤 사용하세요"
+    ],
+    "image_prompt": "On the same counter, an empty open air fryer basket with a loose sheet of baking paper beside it and a few scattered food items, no people, no text"
+  },
+  "save_line": "저장해두고 홈파티 준비할 때 꺼내보세요",
+  "caption": "에어프라이어 홈파티 요리, 오븐 없다고 늘 포기했어요 😅\n베이컨말이부터 통삼겹, 새우, 마늘빵까지 에어프라이어 하나면 충분하더라고요.\n온도와 시간은 180도 기준으로 정리했어요.\n집마다 기기 차이가 있으니 처음엔 조금 짧게 굽고 확인해 보세요.\n호일만 넣고 돌리는 건 위험하니 꼭 피하세요.\n저장해두고 홈파티 준비할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 올해 홈파티에 어떤 메뉴 준비하세요?",
+  "hook": "홈파티 요리, 오븐 없어도 돼요",
+  "hashtags": [
+    "#에어프라이어요리",
+    "#홈파티음식",
+    "#에어프라이어활용법",
+    "#주방꿀팁",
+    "#연말파티"
+  ],
+  "photo_query": "air fryer christmas party food",
+  "image_note": "9장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1876,
+    "has_photo": false
+  }
+}
