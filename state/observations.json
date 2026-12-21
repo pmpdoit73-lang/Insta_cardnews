@@ -339,6 +339,16 @@
       "format": "list",
       "title": "유리잔 안 깨지는 식기세척기 사용법 8",
       "hook": "유리잔, 식세기에 넣어도 될까?"
+    },
+    {
+      "at": "2026-12-21 12:02",
+      "kind": "publish_failed",
+      "detail": "인스타 me 실패: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+      "draft": "20261221-1200",
+      "slot": "12:00",
+      "format": "skill",
+      "title": "성에 확 줄이는 냉장고 관리법 6",
+      "hook": "냉동실 성에는 왜 자꾸 두꺼워져요?"
     }
   ],
   "last_review": "2026-12-20"
