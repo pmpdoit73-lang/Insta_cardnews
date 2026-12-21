@@ -1,0 +1,126 @@
+{
+  "id": "20261222-1200",
+  "created_at": "2026-12-22T08:05:01.646140+09:00",
+  "publish_at": "2026-12-22T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "전기밥솥 보온 밥 누래짐 막는 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "겨울엔 밥솥 보온을 오래 켜 두기 쉬운데, 밥이 왜 누래지는지 모르는 사람이 많아서 골랐어요",
+  "title": [
+    "밥 누래짐 막는",
+    "전기밥솥 관리법 6"
+  ],
+  "highlight": "누래짐",
+  "subtitle": "보온해 둔 밥, 누렇죠?",
+  "scene": "A bright Korean home kitchen in morning winter sunlight from a window, a white electric rice cooker on a clean light wooden countertop, a wooden rice paddle and a small dish towel nearby, simple empty counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a white electric rice cooker with big expressive eyes, worried face and tiny arms, holding a small bowl of yellowish rice, on a light wooden counter by a sunny window, realistic warm Korean kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "보온은 12시간 안에",
+      "lines": [
+        "보온은 12시간 안에 끝내요",
+        "오래 두면 밥이 누렇고 말라요"
+      ],
+      "note": "",
+      "image_prompt": "Rice cooker lid open showing fresh white rice with gentle steam, a hand holding the paddle"
+    },
+    {
+      "title": "남은 밥 소분하기",
+      "lines": [
+        "식은 밥은 한 공기씩 랩에 싸요",
+        "냉동하면 냄새·누래짐이 덜해요"
+      ],
+      "note": "한 김 식힌 뒤 냉동하세요",
+      "image_prompt": "Hands wrapping a single portion of white rice in plastic wrap on the counter, a few wrapped portions beside it"
+    },
+    {
+      "title": "뜸 들인 뒤 섞기",
+      "lines": [
+        "밥이 되면 10분 뜸 들이고 섞어요",
+        "남은 수분이 날아가 고슬해져요"
+      ],
+      "note": "",
+      "image_prompt": "A paddle gently turning fluffy cooked rice inside the inner pot, steam rising"
+    },
+    {
+      "title": "고무패킹 씻기",
+      "lines": [
+        "뚜껑 고무패킹을 빼서 물로 씻어요",
+        "밥알 찌꺼기가 냄새 원인이에요"
+      ],
+      "note": "",
+      "image_prompt": "A hand holding a removed rubber gasket ring over a sink with running water, rice cooker lid on the counter"
+    },
+    {
+      "title": "스팀캡 분리 세척",
+      "lines": [
+        "스팀캡은 주 1회 분리해 씻어요",
+        "증기구가 막히면 밥맛이 떨어져요"
+      ],
+      "note": "",
+      "image_prompt": "A small steam cap removed from the rice cooker lid, held in fingertips next to a soft sponge"
+    },
+    {
+      "title": "내솥 물기 닦기",
+      "lines": [
+        "내솥 바깥 물기는 마른 행주로 닦아요",
+        "물기가 남으면 열판 고장 원인이에요"
+      ],
+      "note": "젖은 내솥은 넣지 마세요",
+      "image_prompt": "A hand wiping the outside of a clean inner pot with a dry cloth, rice cooker body open beside it"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "내솥을 철수세미로 닦지 마세요",
+      "코팅이 벗겨져 밥이 눌어붙어요",
+      "본체를 물에 담그지 마세요"
+    ],
+    "image_prompt": "A steel scouring pad and a bucket of water placed on the counter next to the rice cooker, nothing in use"
+  },
+  "save_line": "밥솥 보온만 켜 두는 친구한테 보내주세요",
+  "caption": "전기밥솥 보온 밥, 하루 넘게 둔 적 있어요 😅\n밥이 누래지는 이유와 전기밥솥 관리법 6가지를 모았어요.\n보온은 12시간 안, 남은 밥은 한 공기씩 소분해요.\n고무패킹과 스팀캡은 주 1회 씻어 주면 냄새가 줄어요.\n저장해두고 밥솥 청소할 때 꺼내보세요.\n보온 밥 자주 먹는 가족·친구에게 보내주세요.\n여러분 집 밥솥은 몇 인용이에요?",
+  "hook": "보온 밥 왜 노랗게 변해요?",
+  "hashtags": [
+    "#전기밥솥",
+    "#전기밥솥관리",
+    "#밥솥청소",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "electric rice cooker kitchen",
+  "stake": {
+    "title": "밥이 누래지는 이유",
+    "lines": [
+      "보온 중 열에 수분이 빠져 밥이 변해요",
+      "12시간 넘으면 맛도 냄새도 떨어져요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "보온 밥 왜 노랗게 변해요?",
+      "score": 90
+    },
+    {
+      "formula": 10,
+      "text": "밥솥 냄새 나면 패킹 빼세요",
+      "score": 80
+    },
+    {
+      "formula": 7,
+      "text": "전기밥솥 이렇게 쓰면 손해예요",
+      "score": 70
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 밥 누래짐 걱정 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1891,
+    "has_photo": false
+  }
+}
