@@ -1,0 +1,126 @@
+{
+  "id": "20261223-1200",
+  "created_at": "2026-12-23T08:03:04.960704+09:00",
+  "publish_at": "2026-12-23T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "인덕션 윙 소리 줄이는 사용법",
+  "kind": "가전 꿀팁",
+  "angle": "연말 홈파티로 인덕션을 오래 켜는 요즘, 누구나 듣지만 이유를 모르는 윙 소리와 상판 관리를 묶었어요",
+  "title": [
+    "윙 소리 줄이는",
+    "인덕션 사용법 6"
+  ],
+  "highlight": "윙 소리",
+  "subtitle": "고장난 줄 알고 놀라셨죠?",
+  "scene": "A bright Korean home kitchen in morning window sunlight, a black built-in induction cooktop on a clean light wooden countertop, a stainless pot nearby, a small cloth and wooden spoon as props, simple empty counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of an induction cooktop with big expressive eyes, surprised face and tiny arms, a stainless pot humming on top, realistic warm Korean kitchen with morning window sunlight, Pixar-like render, close-up, face in the upper middle, bottom 40% plain light counter",
+  "tips": [
+    {
+      "title": "냄비 바닥 자석 확인",
+      "lines": [
+        "냄비 바닥에 자석을 대 보세요",
+        "붙으면 인덕션에서 잘 데워져요"
+      ],
+      "note": "자석 안 붙는 냄비는 가열이 안 돼요",
+      "image_prompt": "A hand holding a small magnet against the bottom of a stainless pot next to the induction cooktop"
+    },
+    {
+      "title": "화구 크기 맞추기",
+      "lines": [
+        "냄비 바닥과 비슷한 화구를 쓰세요",
+        "열이 덜 새서 효율이 좋아져요"
+      ],
+      "note": "",
+      "image_prompt": "A medium pot centered on the matching ring of the induction cooktop, a hand adjusting its position"
+    },
+    {
+      "title": "끓은 뒤 화력 낮추기",
+      "lines": [
+        "끓기 시작하면 화력을 낮추세요",
+        "진동이 줄어 윙 소리가 작아져요"
+      ],
+      "note": "",
+      "image_prompt": "A finger pressing the power-level touch control on the induction cooktop while soup simmers in a pot"
+    },
+    {
+      "title": "식은 뒤 닦기",
+      "lines": [
+        "잔열 표시가 꺼진 뒤 닦으세요",
+        "뜨거울 때 닦다 데이는 걸 막아요"
+      ],
+      "note": "잔열 표시가 켜져 있으면 만지지 마세요",
+      "image_prompt": "A hand wiping the cooled black induction glass top with a soft damp cloth"
+    },
+    {
+      "title": "탄 자국 불리기",
+      "lines": [
+        "베이킹소다 1큰술에 물 조금, 5분",
+        "문지르지 않아도 자국이 풀려요"
+      ],
+      "note": "철수세미는 상판에 흠집이 나요",
+      "image_prompt": "A small bowl of baking soda paste and a spoon spreading it on a burnt spot of the induction glass top"
+    },
+    {
+      "title": "바닥 물기 닦기",
+      "lines": [
+        "냄비 바닥 물기를 닦고 올리세요",
+        "물 튀김과 얼룩이 덜 생겨요"
+      ],
+      "note": "",
+      "image_prompt": "A hand drying the bottom of a clean stainless pot with a dish towel beside the induction cooktop"
+    }
+  ],
+  "warning": {
+    "title": "상판 위에 이건 금지",
+    "lines": [
+      "금속 칼·포크를 올려두지 마세요",
+      "열이 올라 데이고 상판도 긁혀요",
+      "금이 간 상판은 쓰지 마세요"
+    ],
+    "image_prompt": "A knife, fork and metal lid lying on the black induction glass top in the same kitchen, no people"
+  },
+  "save_line": "인덕션 새로 쓰는 친구한테 보내주세요",
+  "caption": "인덕션 윙 소리, 고장인 줄 알고 놀랐어요 😅\n냄비 진동 때문에 나는 소리라 화력만 낮춰도 줄어요.\n자석 확인, 화구 크기, 베이킹소다 5분 불리기까지 6가지 요령을 모았어요.\n저장해두고 인덕션 닦을 때 꺼내보세요.\n인덕션 쓰는 가족·친구에게 보내주세요.\n여러분 집 인덕션은 몇 년 됐어요?",
+  "hook": "인덕션 켜면 왜 윙 소리 나요?",
+  "hashtags": [
+    "#인덕션",
+    "#인덕션사용법",
+    "#인덕션청소",
+    "#주방꿀팁",
+    "#가전꿀팁"
+  ],
+  "photo_query": "induction cooktop kitchen",
+  "stake": {
+    "title": "고장이 아니에요",
+    "lines": [
+      "냄비 바닥이 진동해서 나는 소리예요",
+      "화력을 낮추면 소리가 작아져요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "인덕션 켜면 왜 윙 소리 나요?",
+      "score": 88
+    },
+    {
+      "formula": 10,
+      "text": "인덕션 탄 자국, 5분이면 끝",
+      "score": 80
+    },
+    {
+      "formula": 4,
+      "text": "자석 하나로 냄비 확인 끝",
+      "score": 74
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 인덕션 윙 소리 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1927,
+    "has_photo": false
+  }
+}
