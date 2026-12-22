@@ -1,0 +1,135 @@
+{
+  "id": "20261222-1730",
+  "created_at": "2026-12-22T14:02:50.029174+09:00",
+  "publish_at": "2026-12-22T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "냉장고에 넣으면 오히려 손해인 상온 보관 식재료 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "난방으로 집이 따뜻한 겨울, 냉장고 자리가 부족해질 때 상온에 둬도 되는 식재료와 냉장하면 안 되는 식재료를 한눈에 정리",
+  "top_badge": "냉장고 자리 아끼세요!",
+  "title": [
+    "냉장고 넣으면 손해!",
+    "상온 식재료 10"
+  ],
+  "highlight": "상온 식재료",
+  "basis": "식품 보관 일반 상식 기준 · 미개봉·통째 상태",
+  "items": [
+    {
+      "name": "고구마",
+      "badge": "상온",
+      "hint": "냉장하면 딱딱해져요",
+      "detail": "추위에 약해 신문지에 싸 서늘한 곳에",
+      "emoji": "🍠",
+      "icon_prompt": "a sweet potato"
+    },
+    {
+      "name": "감자",
+      "badge": "상온",
+      "hint": "햇빛 없는 서늘한 곳",
+      "detail": "빛을 보면 싹이 나니 어둡게 보관",
+      "emoji": "🥔",
+      "icon_prompt": "a raw potato"
+    },
+    {
+      "name": "양파",
+      "badge": "상온",
+      "hint": "통풍 잘 되는 망",
+      "detail": "습하면 썩기 쉬워 망에 담아 걸어 두기",
+      "emoji": "🧅",
+      "icon_prompt": "a yellow onion"
+    },
+    {
+      "name": "바나나",
+      "badge": "상온",
+      "hint": "껍질 까매져요",
+      "detail": "냉장하면 껍질이 검게 변해 걸어서 보관",
+      "emoji": "🍌",
+      "icon_prompt": "a bunch of bananas"
+    },
+    {
+      "name": "꿀",
+      "badge": "상온",
+      "hint": "냉장하면 굳어요",
+      "detail": "뚜껑 닫아 실온에 두면 굳지 않아요",
+      "emoji": "🍯",
+      "icon_prompt": "a jar of honey"
+    },
+    {
+      "name": "통마늘",
+      "badge": "상온",
+      "hint": "껍질째 통풍",
+      "detail": "껍질째 망에 담아 통풍되는 곳에 두기",
+      "emoji": "🧄",
+      "icon_prompt": "a whole garlic bulb"
+    },
+    {
+      "name": "단호박",
+      "badge": "상온",
+      "hint": "자르기 전 통째",
+      "detail": "통째는 서늘한 곳, 자른 건 냉장",
+      "emoji": "🎃",
+      "icon_prompt": "a whole kabocha squash"
+    },
+    {
+      "name": "식용유",
+      "badge": "상온",
+      "hint": "개봉 전후 모두",
+      "detail": "햇빛·불 곁을 피해 어두운 찬장에",
+      "emoji": "🫒",
+      "icon_prompt": "a bottle of cooking oil"
+    },
+    {
+      "name": "식초",
+      "badge": "상온",
+      "hint": "뚜껑 꼭 닫기",
+      "detail": "직사광선만 피하고 찬장에 두세요",
+      "emoji": "🍶",
+      "icon_prompt": "a bottle of vinegar"
+    },
+    {
+      "name": "통조림",
+      "badge": "상온",
+      "hint": "미개봉 상태",
+      "detail": "개봉 전에는 찬장에, 개봉 후엔 옮겨 담기",
+      "emoji": "🥫",
+      "icon_prompt": "a canned food tin"
+    }
+  ],
+  "save_tile": [
+    "냉장고 정리할 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "보관 전 체크",
+    "lines": [
+      "통째·미개봉만 상온",
+      "자른 건 냉장하세요"
+    ]
+  },
+  "footer_line": "저장해두고 냉장고 정리할 때 꺼내보세요",
+  "footer_highlight": "냉장고 정리",
+  "warning": {
+    "title": "이건 하지 마세요",
+    "lines": [
+      "싹 난 감자는 드시지 마세요",
+      "상온이라도 난방 곁은 피해요",
+      "자르거나 개봉한 건 냉장하세요"
+    ]
+  },
+  "save_line": "저장해두고 장보기 전에 확인하세요",
+  "caption": "냉장고가 꽉 차서 고구마까지 넣었다가 딱딱해진 적 있어요 😅\n\n냉장고에 넣으면 손해인 상온 식재료 정리했어요\n\n고구마: 상온 · 추위에 약해서 서늘한 곳에\n감자: 상온 · 빛을 피해 어둡게 보관\n양파: 상온 · 통풍되는 망에 담기\n바나나: 상온 · 냉장하면 껍질이 검게 변해요\n꿀: 상온 · 냉장하면 굳어요\n통마늘: 상온 · 껍질째 통풍되게\n단호박: 상온 · 자르기 전 통째일 때만\n식용유: 상온 · 어두운 찬장에\n식초: 상온 · 직사광선만 피하기\n통조림: 상온 · 미개봉일 때만\n\n통째·미개봉 기준이고, 자르거나 개봉한 건 냉장하세요.\n저장해두고 냉장고 정리할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n\n여러분 냉장고에서 가장 자리 차지하는 식재료는 뭐예요?",
+  "hashtags": [
+    "#냉장고정리",
+    "#식재료보관",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#상온보관"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 Cloudflare 무료",
+  "message": {
+    "message_id": 1896,
+    "has_photo": false
+  }
+}
