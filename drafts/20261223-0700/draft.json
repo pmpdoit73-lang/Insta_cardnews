@@ -1,0 +1,118 @@
+{
+  "id": "20261223-0700",
+  "created_at": "2026-12-22T21:04:40.217439+09:00",
+  "publish_at": "2026-12-23T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "전기밥솥 내솥·패킹 청소법",
+  "kind": "가전 꿀팁",
+  "angle": "연말 홈파티와 겨울철 잦은 밥 짓기로 밥솥을 매일 쓰는 때, 패킹 냄새와 뚜껑 물때를 놓치기 쉬워 골랐어요",
+  "title": [
+    "냄새 싹 잡는",
+    "전기밥솥 청소법 8"
+  ],
+  "highlight": "냄새 싹",
+  "subtitle": "밥솥 내솥만 씻고 계셨죠?",
+  "scene": "A bright Korean home kitchen in morning winter sunlight from a window, a white electric rice cooker with its lid open on a light wood countertop, a small dish towel and a wooden spoon nearby, clean simple counter in the lower third, warm cozy tone",
+  "cover_image_prompt": "The white electric rice cooker with lid open on the light wood countertop in soft morning window light, a clean inner pot beside it, warm and bright, empty simple counter in the lower third, no text, no faces",
+  "tips": [
+    {
+      "title": "내솥 바로 불리기",
+      "lines": [
+        "밥 푼 뒤 미지근한 물 채워 10분 두세요",
+        "눌어붙은 밥알이 불어 쉽게 씻겨요"
+      ],
+      "note": "뜨거운 내솥에 찬물은 피하세요",
+      "image_prompt": "An inner pot filled with lukewarm water soaking on the countertop, steam faintly rising, a soft sponge beside it"
+    },
+    {
+      "title": "부드러운 스펀지",
+      "lines": [
+        "주방세제 한 방울에 부드러운 스펀지로 씻어요",
+        "코팅이 긁히지 않아 오래 써요"
+      ],
+      "note": "철수세미는 쓰지 마세요",
+      "image_prompt": "A hand holding a soft yellow sponge with light foam over the inner pot, bubbles on the rim"
+    },
+    {
+      "title": "고무패킹 분리",
+      "lines": [
+        "뚜껑 패킹을 빼서 따뜻한 물에 씻어요",
+        "틈새 밥풀과 냄새가 함께 빠져요"
+      ],
+      "note": "설명서대로 분리되는 모델만 하세요",
+      "image_prompt": "A removed round rubber gasket lying in a bowl of warm soapy water on the counter, rice cooker lid beside it"
+    },
+    {
+      "title": "증기구 닦기",
+      "lines": [
+        "면봉이나 칫솔로 증기구를 살살 닦아요",
+        "막히지 않아야 밥이 고르게 익어요"
+      ],
+      "note": "전원 플러그를 먼저 뽑으세요",
+      "image_prompt": "A cotton swab and an old soft toothbrush placed next to the rice cooker steam vent on the counter"
+    },
+    {
+      "title": "식초물 취사",
+      "lines": [
+        "물 3컵에 식초 1큰술, 취사 한 번 해요",
+        "잡냄새가 줄고 내부가 개운해져요"
+      ],
+      "note": "끝나면 뚜껑 열고 환기하세요",
+      "image_prompt": "A measuring cup and a small bottle of vinegar with a spoon beside the open rice cooker on the counter"
+    },
+    {
+      "title": "뚜껑 안쪽 닦기",
+      "lines": [
+        "젖은 행주로 뚜껑 안쪽을 매일 닦아요",
+        "물때와 밥풀이 굳기 전에 정리돼요"
+      ],
+      "note": "",
+      "image_prompt": "A damp cloth wiping the inside of the rice cooker lid, held open by a hand without showing a face"
+    },
+    {
+      "title": "물받이 비우기",
+      "lines": [
+        "밥 지은 뒤 물받이를 매번 비워 주세요",
+        "고인 물에 생기는 냄새를 막아요"
+      ],
+      "note": "",
+      "image_prompt": "A small removable water catcher cup being emptied into the sink edge, rice cooker in the background"
+    },
+    {
+      "title": "뚜껑 열어 말리기",
+      "lines": [
+        "청소 뒤 뚜껑 열고 30분 말려요",
+        "습기가 남지 않아 곰팡이를 막아요"
+      ],
+      "note": "",
+      "image_prompt": "The rice cooker with lid wide open drying in morning sunlight, clean inner pot dry beside it"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "본체를 통째로 물에 담그지 마세요",
+      "내솥을 식기세척기에 넣지 마세요",
+      "락스나 거친 수세미도 피하세요"
+    ],
+    "image_prompt": "The same counter with a metal scouring pad, a bleach bottle shape without label, and the rice cooker body kept far away, no text"
+  },
+  "save_line": "저장해두고 밥솥 냄새날 때 꺼내보세요",
+  "caption": "전기밥솥 청소법, 내솥만 씻고 패킹은 1년 넘게 안 빼봤어요 😅\n밥 짓고 나면 내솥만 씻기 쉬운데, 냄새는 패킹과 뚜껑 안쪽에 숨어 있더라고요.\n패킹 분리, 증기구 닦기, 물받이 비우기만 해도 달라져요.\n물 3컵에 식초 1큰술로 취사 한 번 하는 방법도 담았어요.\n저장해두고 밥솥 냄새날 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 밥솥 패킹 얼마나 자주 빼서 닦으세요?",
+  "hook": "밥솥 패킹 닦아보셨어요?",
+  "hashtags": [
+    "#전기밥솥청소",
+    "#밥솥냄새",
+    "#주방꿀팁",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "rice cooker kitchen",
+  "image_note": "10장 모두 사진 준비 실패",
+  "message": {
+    "message_id": 1912,
+    "has_photo": false
+  }
+}
