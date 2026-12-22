@@ -2,7 +2,7 @@
   "id": "20261223-0700",
   "created_at": "2026-12-22T21:04:40.217439+09:00",
   "publish_at": "2026-12-23T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "전기밥솥 내솥·패킹 청소법",
@@ -114,5 +114,9 @@
   "message": {
     "message_id": 1912,
     "has_photo": false
-  }
+  },
+  "instagram_id": "17986738668157386",
+  "permalink": "https://www.instagram.com/reel/DhRFJnuC0KE/",
+  "published_at": "2026-12-23T07:03:29.643275+09:00",
+  "story_id": "17977771611189735"
 }
