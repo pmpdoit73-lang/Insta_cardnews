@@ -1,0 +1,126 @@
+{
+  "id": "20261224-1200",
+  "created_at": "2026-12-24T08:03:08.180211+09:00",
+  "publish_at": "2026-12-24T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "가습기 물때 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "난방으로 건조한 한겨울에 가습기를 매일 켜는데, 물때가 왜 생기는지 몰라 물만 채우는 집이 많아서 골랐어요.",
+  "title": [
+    "물때 확 줄이는",
+    "가습기 관리법 6"
+  ],
+  "highlight": "물때",
+  "subtitle": "물만 채우고 세척은 미루셨죠?",
+  "scene": "A bright Korean home kitchen counter in winter morning sunlight from a window, a white ultrasonic humidifier on a light wood countertop with a clear water tank, simple clean counter, warm cozy tone, no text, no people",
+  "cover_image_prompt": "A cute 3D animated character version of a white humidifier with big expressive eyes, worried face and tiny arms, standing on a kitchen counter with a little cloudy limescale film in its water tank, soft mist rising, realistic warm winter morning kitchen light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "매일 새 물 채우기",
+      "lines": [
+        "남은 물은 버리고 새 물 채우세요",
+        "고인 물에서 물때가 빨리 생겨요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pouring leftover water from the humidifier tank into the sink next to a fresh glass pitcher of tap water on the counter"
+    },
+    {
+      "title": "물통 주 1회 닦기",
+      "lines": [
+        "물통은 주 1회 부드러운 솔로 닦아요",
+        "미끈한 막이 생기기 전에 지워요"
+      ],
+      "note": "철수세미는 쓰지 마세요",
+      "image_prompt": "A hand scrubbing the inside of the humidifier water tank with a soft long-handled bottle brush, small bubbles, on the counter"
+    },
+    {
+      "title": "구연산 불리기",
+      "lines": [
+        "구연산 1큰술 풀어 30분 불려요",
+        "하얀 석회 얼룩이 부드럽게 풀려요"
+      ],
+      "note": "충분히 헹구고 다른 세제와 섞지 마세요",
+      "image_prompt": "A tablespoon of citric acid powder beside the humidifier water tank filled with clear water, a small jar of white powder on the counter"
+    },
+    {
+      "title": "분무구 면봉 닦기",
+      "lines": [
+        "분무구는 면봉에 물 묻혀 닦아요",
+        "좁은 틈 때가 쉽게 빠져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand holding a cotton swab cleaning the small mist outlet of the humidifier, a few cotton swabs in a small dish nearby"
+    },
+    {
+      "title": "쓴 뒤 말려두기",
+      "lines": [
+        "안 쓸 땐 물을 비우고 하루 말려요",
+        "습기가 남으면 곰팡이가 생겨요"
+      ],
+      "note": "",
+      "image_prompt": "The empty humidifier water tank placed upside down on a clean dish towel to dry in the window sunlight on the counter"
+    },
+    {
+      "title": "전원 뽑고 분리",
+      "lines": [
+        "청소 전엔 전원 뽑고 분리하세요",
+        "젖은 손으로 만지면 위험해요"
+      ],
+      "note": "본체는 물에 담그지 마세요",
+      "image_prompt": "A hand unplugging the humidifier power cord from a wall socket above the counter, the water tank lifted off the base"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "락스와 식초를 섞어 닦지 마세요",
+      "유해 가스가 나와 위험해요",
+      "세제가 남은 채로 켜지 마세요"
+    ],
+    "image_prompt": "A bottle of bleach, a bottle of vinegar and a dish soap bottle placed together beside the humidifier tank on the counter, no text on labels"
+  },
+  "save_line": "가습기 매일 켜는 친구한테 보내주세요",
+  "caption": "가습기 물때, 물만 채우고 몇 달 미뤘어요 😅\n가습기 관리법 6가지만 알면 물때가 훨씬 덜 생겨요.\n매일 새 물 채우기, 주 1회 물통 닦기, 구연산 1큰술로 30분 불리기가 핵심이에요.\n쓴 뒤엔 하루 말려 두고, 청소 전엔 꼭 전원부터 뽑으세요.\n저장해두고 가습기 닦을 때 꺼내보세요. 가습기 매일 켜는 가족·친구에게 보내주세요.\n여러분 집 가습기는 마지막으로 언제 닦으셨어요?",
+  "hook": "가습기 물때는 왜 자꾸 생겨요?",
+  "hashtags": [
+    "#가습기청소",
+    "#가습기물때",
+    "#가전꿀팁",
+    "#살림꿀팁",
+    "#겨울가전"
+  ],
+  "photo_query": "humidifier kitchen winter",
+  "stake": {
+    "title": "물만 채우면 손해예요",
+    "lines": [
+      "고인 물에 먼지·석회가 쌓여",
+      "물때가 되고 분무로 퍼져요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "가습기 물때는 왜 자꾸 생겨요?",
+      "score": 90
+    },
+    {
+      "formula": 10,
+      "text": "가습기 냄새 30분이면 끝",
+      "score": 80
+    },
+    {
+      "formula": 2,
+      "text": "물 안 갈고 채우기 그만",
+      "score": 72
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 가습기 물때 끝",
+  "image_note": "8장 모두 사진 준비 실패",
+  "message": {
+    "message_id": 1962,
+    "has_photo": false
+  }
+}
