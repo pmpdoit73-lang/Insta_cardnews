@@ -1,0 +1,127 @@
+{
+  "id": "20261223-1730",
+  "created_at": "2026-12-23T14:04:41.865436+09:00",
+  "publish_at": "2026-12-23T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "연말 대청소 때 주방 청소 부위별 권장 주기 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "연말 대청소철에 어디를 얼마나 자주 닦아야 하는지 몰라 미루던 주방 곳곳을 주기 하나로 정리했어요",
+  "top_badge": "대청소 전 저장하세요!",
+  "title": [
+    "대청소 때 놓치는",
+    "주방 청소 주기 9"
+  ],
+  "highlight": "청소 주기",
+  "basis": "위생 관리 일반 권장 · 제품 설명서 기준",
+  "items": [
+    {
+      "name": "행주",
+      "badge": "매일",
+      "hint": "사용 후 삶거나 세척",
+      "detail": "쓴 뒤 바로 빨아 완전히 말려요",
+      "emoji": "🧽",
+      "icon_prompt": "a folded clean dish cloth"
+    },
+    {
+      "name": "수세미",
+      "badge": "2~4주",
+      "hint": "닳으면 교체",
+      "detail": "냄새나고 닳으면 바로 바꿔요",
+      "emoji": "🧼",
+      "icon_prompt": "a kitchen scrub sponge"
+    },
+    {
+      "name": "싱크대",
+      "badge": "매일",
+      "hint": "설거지 후 물기 제거",
+      "detail": "물기를 닦아야 물때가 덜 생겨요",
+      "emoji": "🚰",
+      "icon_prompt": "a stainless steel kitchen sink with faucet"
+    },
+    {
+      "name": "배수구",
+      "badge": "매일",
+      "hint": "거름망 음식물 비우기",
+      "detail": "거름망 찌꺼기는 그날 버려요",
+      "emoji": "🌀",
+      "icon_prompt": "a sink drain strainer basket"
+    },
+    {
+      "name": "도마",
+      "badge": "매번",
+      "hint": "쓴 뒤 세척·건조",
+      "detail": "쓸 때마다 씻고 세워서 말려요",
+      "emoji": "🔪",
+      "icon_prompt": "a wooden cutting board"
+    },
+    {
+      "name": "가스레인지",
+      "badge": "매일",
+      "hint": "식은 뒤 닦기",
+      "detail": "식은 뒤 닦아야 기름때가 안 굳어요",
+      "emoji": "🔥",
+      "icon_prompt": "a gas stove top with pot"
+    },
+    {
+      "name": "냉장고 선반",
+      "badge": "월 1회",
+      "hint": "식은 걸레로 닦기",
+      "detail": "국물 자국은 발견 즉시 닦아요",
+      "emoji": "🧊",
+      "icon_prompt": "an empty refrigerator shelf"
+    },
+    {
+      "name": "전자레인지",
+      "badge": "주 1회",
+      "hint": "내부 물기 닦기",
+      "detail": "내부를 닦고 문을 열어 말려요",
+      "emoji": "♨️",
+      "icon_prompt": "a microwave oven with door open"
+    },
+    {
+      "name": "음식물통",
+      "badge": "매일",
+      "hint": "비우고 헹구기",
+      "detail": "비운 뒤 헹궈 냄새를 줄여요",
+      "emoji": "🗑️",
+      "icon_prompt": "a small kitchen compost bin"
+    }
+  ],
+  "save_tile": [
+    "대청소할 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "청소 전 체크",
+    "lines": [
+      "전원은 끄고 닦기",
+      "세제는 섞지 않기"
+    ]
+  },
+  "footer_line": "저장해두고 대청소할 때 꺼내보세요",
+  "footer_highlight": "대청소",
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "락스와 식초 섞지 마세요",
+      "독성 가스가 나와 위험해요",
+      "전원 켠 채 가전 닦지 마세요"
+    ]
+  },
+  "save_line": "저장해두고 청소할 때 꺼내보세요",
+  "caption": "연말 대청소 때 주방 어디부터 닦을지 매번 헷갈리죠 😅\n\n주방 청소 주기를 한 장으로 정리했어요.\n\n행주: 매일 · 쓴 뒤 삶거나 세척해요\n수세미: 2~4주 · 닳으면 바로 교체해요\n싱크대: 매일 · 설거지 후 물기를 닦아요\n배수구: 매일 · 거름망 찌꺼기를 비워요\n도마: 매번 · 쓴 뒤 씻어 세워 말려요\n가스레인지: 매일 · 식은 뒤 기름때를 닦아요\n냉장고 선반: 월 1회 · 식은 걸레로 닦아요\n전자레인지: 주 1회 · 내부 물기를 닦아요\n음식물통: 매일 · 비우고 헹궈요\n\n일반적인 위생 관리 권장과 제품 설명서 기준이고, 세제는 절대 섞지 마세요.\n\n저장해두고 대청소할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n\n여러분은 주방에서 어디가 제일 닦기 싫으세요?",
+  "hashtags": [
+    "#주방청소",
+    "#연말대청소",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#청소주기"
+  ],
+  "image_note": "그림 9개 중 제미나이 0개, 이모지 9개, 캐릭터 Cloudflare 무료",
+  "message": {
+    "message_id": 1933,
+    "has_photo": false
+  }
+}
