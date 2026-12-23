@@ -2,7 +2,7 @@
   "id": "20261223-1200",
   "created_at": "2026-12-23T08:03:04.960704+09:00",
   "publish_at": "2026-12-23T12:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "skill",
   "issue": "인덕션 윙 소리 줄이는 사용법",
@@ -122,5 +122,9 @@
   "message": {
     "message_id": 1927,
     "has_photo": false
-  }
+  },
+  "instagram_id": "17960024760035897",
+  "permalink": "https://www.instagram.com/reel/DhRnkJooGBM/",
+  "published_at": "2026-12-23T12:04:12.446830+09:00",
+  "story_id": "18203885266394196"
 }
