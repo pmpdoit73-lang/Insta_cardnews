@@ -2,7 +2,7 @@
   "id": "20261223-1730",
   "created_at": "2026-12-23T14:04:41.865436+09:00",
   "publish_at": "2026-12-23T17:30:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "info",
   "issue": "연말 대청소 때 주방 청소 부위별 권장 주기 총정리",
@@ -123,5 +123,10 @@
   "message": {
     "message_id": 1933,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18139572163670469",
+  "permalink": "https://www.instagram.com/p/DhSNPg0FT8s/",
+  "published_at": "2026-12-23T17:32:54.245801+09:00",
+  "story_id": "18359352124264368",
+  "threads_promo_error": "쓰레드 me/threads 실패: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
 }
