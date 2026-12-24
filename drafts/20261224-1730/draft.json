@@ -1,0 +1,136 @@
+{
+  "id": "20261224-1730",
+  "created_at": "2026-12-24T14:03:57.584835+09:00",
+  "publish_at": "2026-12-24T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "홈파티 남은 음식 냉장 보관기한 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "크리스마스·연말 홈파티 뒤 남은 음식을 며칠까지 먹어도 되는지 헷갈리는 지금 시기에 딱 맞아요",
+  "top_badge": "버리기 전 저장하세요!",
+  "title": [
+    "홈파티 남은 음식",
+    "냉장 보관기한 10"
+  ],
+  "highlight": "보관기한",
+  "basis": "식약처·USDA 권장 기준 · 조리 후 냉장 4℃ 이하",
+  "items": [
+    {
+      "name": "치킨",
+      "badge": "냉장 3일",
+      "hint": "뼈째 밀폐 보관",
+      "detail": "식으면 바로 밀폐용기에 담아 냉장",
+      "emoji": "🍗",
+      "icon_prompt": "a roasted whole chicken on a plate"
+    },
+    {
+      "name": "피자",
+      "badge": "냉장 3일",
+      "hint": "한 조각씩 포장",
+      "detail": "조각마다 랩에 싸서 용기에 보관",
+      "emoji": "🍕",
+      "icon_prompt": "a slice of pizza"
+    },
+    {
+      "name": "스테이크",
+      "badge": "냉장 3일",
+      "hint": "조리한 고기",
+      "detail": "익힌 고기는 얇게 나눠 빨리 식혀요",
+      "emoji": "🥩",
+      "icon_prompt": "a cooked steak on a plate"
+    },
+    {
+      "name": "생선구이",
+      "badge": "냉장 3일",
+      "hint": "익힌 생선",
+      "detail": "냄새 새지 않게 뚜껑 닫아 보관",
+      "emoji": "🐟",
+      "icon_prompt": "a grilled fish fillet"
+    },
+    {
+      "name": "새우 요리",
+      "badge": "냉장 3일",
+      "hint": "익힌 해산물",
+      "detail": "조리한 해산물은 국물 없이 담아요",
+      "emoji": "🍤",
+      "icon_prompt": "cooked shrimp on a plate"
+    },
+    {
+      "name": "파스타",
+      "badge": "냉장 3일",
+      "hint": "소스에 버무린 것",
+      "detail": "소스째 밀폐용기에 담아 냉장해요",
+      "emoji": "🍝",
+      "icon_prompt": "a plate of spaghetti pasta"
+    },
+    {
+      "name": "수프·스튜",
+      "badge": "냉장 3일",
+      "hint": "끓인 뒤 식혀서",
+      "detail": "얕은 용기에 나눠 담아야 빨리 식어요",
+      "emoji": "🍲",
+      "icon_prompt": "a bowl of creamy soup"
+    },
+    {
+      "name": "구운 채소",
+      "badge": "냉장 3일",
+      "hint": "오븐에 구운 것",
+      "detail": "물기 닦고 용기에 담아 보관해요",
+      "emoji": "🥕",
+      "icon_prompt": "roasted vegetables on a tray"
+    },
+    {
+      "name": "마요 샐러드",
+      "badge": "냉장 3~5일",
+      "hint": "감자·참치 샐러드",
+      "detail": "마요네즈 버무린 건 꼭 냉장해요",
+      "emoji": "🥗",
+      "icon_prompt": "a bowl of potato salad"
+    },
+    {
+      "name": "햄 슬라이스",
+      "badge": "냉장 5일",
+      "hint": "개봉한 것",
+      "detail": "공기 닿지 않게 랩으로 싸서 보관",
+      "emoji": "🥓",
+      "icon_prompt": "sliced ham on a plate"
+    }
+  ],
+  "save_tile": [
+    "남은 음식",
+    "버리기 전에"
+  ],
+  "check": {
+    "title": "보관 전 체크",
+    "lines": [
+      "2시간 안에 냉장",
+      "밀폐용기 사용",
+      "날짜 적어두기"
+    ]
+  },
+  "footer_line": "저장해두고 남은 음식 앞에서 꺼내보세요",
+  "footer_highlight": "남은 음식",
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "상온에 2시간 넘게 두지 마세요",
+      "식히려고 뜨거운 채 방치 금지",
+      "다시 데울 땐 속까지 뜨겁게"
+    ]
+  },
+  "save_line": "저장해두고 연말 내내 쓰세요",
+  "caption": "홈파티 남은 음식 보관기한, 매번 헷갈려서 검색했어요 😅\n\n연말 파티 뒤 냉장고 속 남은 음식 정리했어요\n\n치킨: 냉장 3일 · 식으면 바로 밀폐용기에 담아요\n피자: 냉장 3일 · 조각마다 랩에 싸서 보관해요\n스테이크: 냉장 3일 · 익힌 고기는 얇게 나눠 식혀요\n생선구이: 냉장 3일 · 뚜껑 닫아 냄새 막아요\n새우 요리: 냉장 3일 · 국물 없이 담아요\n파스타: 냉장 3일 · 소스째 밀폐해요\n수프·스튜: 냉장 3일 · 얕은 용기에 나눠 담아요\n구운 채소: 냉장 3일 · 물기 닦고 보관해요\n마요 샐러드: 냉장 3~5일 · 꼭 냉장해요\n햄 슬라이스: 냉장 5일 · 개봉 후 랩으로 싸요\n\n식약처·USDA 권장 기준이고, 상온에 2시간 넘게 둔 음식은 드시지 마세요.\n\n저장해두고 남은 음식 보관할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요\n\n여러분 집은 홈파티 음식 뭐가 제일 많이 남아요?",
+  "hashtags": [
+    "#주방꿀팁",
+    "#음식보관",
+    "#남은음식보관",
+    "#냉장고정리",
+    "#살림꿀팁"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 Cloudflare 무료",
+  "message": {
+    "message_id": 1968,
+    "has_photo": false
+  }
+}
