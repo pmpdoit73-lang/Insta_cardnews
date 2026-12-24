@@ -2,7 +2,7 @@
   "id": "20261224-1730",
   "created_at": "2026-12-24T14:03:57.584835+09:00",
   "publish_at": "2026-12-24T17:30:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "info",
   "issue": "홈파티 남은 음식 냉장 보관기한 총정리",
@@ -132,5 +132,9 @@
   "message": {
     "message_id": 1968,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18135861367699345",
+  "permalink": "https://www.instagram.com/p/DhUx__rltEV/",
+  "published_at": "2026-12-24T17:32:34.957156+09:00",
+  "story_id": "17971214981981758"
 }
