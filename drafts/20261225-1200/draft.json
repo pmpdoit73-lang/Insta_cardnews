@@ -1,0 +1,126 @@
+{
+  "id": "20261225-1200",
+  "created_at": "2026-12-25T08:02:18.327153+09:00",
+  "publish_at": "2026-12-25T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "전기포트 물때 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "전기포트 안쪽 하얀 가루가 왜 생기는지 궁금했던 사람이 많고, 연말 대청소와 따뜻한 차를 자주 끓이는 겨울에 딱 맞아요",
+  "title": [
+    "하얀 물때 싹 지우는",
+    "전기포트 관리법 6"
+  ],
+  "highlight": "물때",
+  "subtitle": "포트 바닥 하얀 가루, 그냥 마셨죠?",
+  "scene": "A bright Korean home kitchen in morning winter sunlight from a window, a white stainless electric kettle on a clean light wood countertop, a small tea towel and a ceramic mug nearby, simple plain counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a stainless electric kettle with big expressive eyes, puzzled face and tiny arms, white limescale spots inside its open lid, sitting on a light wood kitchen counter, realistic warm morning window light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "구연산 끓이기",
+      "lines": [
+        "물 가득, 구연산 1큰술 넣고 끓여요",
+        "하얀 물때가 녹아 떨어져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand spooning one tablespoon of white citric acid powder into the kettle filled with water, a small bowl of powder beside it"
+    },
+    {
+      "title": "20분 불리기",
+      "lines": [
+        "끓인 뒤 뚜껑 열고 20분 두세요",
+        "물때가 말랑해져 잘 풀려요"
+      ],
+      "note": "",
+      "image_prompt": "The kettle with its lid open and steam fading, a small kitchen timer on the counter next to it"
+    },
+    {
+      "title": "식초도 가능해요",
+      "lines": [
+        "물 가득에 식초 반 컵 넣고 끓여요",
+        "구연산 없을 때 대신 쓸 수 있어요"
+      ],
+      "note": "식초 냄새가 나니 환기하세요",
+      "image_prompt": "A bottle of white vinegar and a measuring cup beside the kettle, window slightly open with sunlight"
+    },
+    {
+      "title": "주둥이 닦기",
+      "lines": [
+        "면봉에 물 묻혀 주둥이를 닦아요",
+        "틈새 물때까지 깨끗이 닦여요"
+      ],
+      "note": "전원 뽑고 식은 뒤 닦으세요",
+      "image_prompt": "A hand holding a cotton swab cleaning the spout of the unplugged kettle, a few swabs on a small dish"
+    },
+    {
+      "title": "남은 물 비우기",
+      "lines": [
+        "다 쓴 뒤 남은 물은 바로 비워요",
+        "고인 물에서 물때가 더 생겨요"
+      ],
+      "note": "",
+      "image_prompt": "A hand tilting the kettle to pour leftover water into the kitchen sink, kettle lid open"
+    },
+    {
+      "title": "헹굼 3번 끓이기",
+      "lines": [
+        "청소 뒤 물 채워 3번 끓여 버려요",
+        "구연산 냄새와 맛이 남지 않아요"
+      ],
+      "note": "",
+      "image_prompt": "The clean kettle filled with fresh water on its base, a clear glass beside it, bright and tidy counter"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "철수세미로 박박 문지르지 마세요",
+      "내부가 긁혀 물때가 더 잘 붙어요",
+      "본체 바닥을 물에 담그지 마세요"
+    ],
+    "image_prompt": "A steel wool scrubber and a dish with a kettle base sitting separately on the counter, a small sink basin with water in the background, no people"
+  },
+  "save_line": "포트 물때 고민하는 친구한테 보내주세요",
+  "caption": "전기포트 물때, 1년 넘게 그냥 끓여 마셨어요 😅\n하얀 가루는 물속 미네랄이 끓으며 굳은 거예요. 구연산 1큰술에 물 가득 끓이고 20분만 두면 대부분 녹아요. 주둥이는 면봉으로, 청소 뒤엔 3번 끓여 버리면 끝! 구연산이 없으면 식초 반 컵으로도 가능해요.\n저장해두고 포트 청소할 때 꺼내보세요. 전기포트 물때로 고민하는 가족·친구에게 보내주세요.\n여러분 집 전기포트는 몇 년 됐어요?",
+  "hook": "전기포트에 왜 하얀 가루가 생겨요?",
+  "hashtags": [
+    "#전기포트",
+    "#전기포트청소",
+    "#물때제거",
+    "#가전꿀팁",
+    "#구연산"
+  ],
+  "photo_query": "electric kettle kitchen",
+  "stake": {
+    "title": "왜 하얀 가루가 생길까",
+    "lines": [
+      "물속 칼슘이 끓으며 굳어요",
+      "쌓일수록 닦기 어려워져요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "전기포트에 왜 하얀 가루가 생겨요?",
+      "score": 88
+    },
+    {
+      "formula": 10,
+      "text": "전기포트 물때, 20분이면 끝",
+      "score": 84
+    },
+    {
+      "formula": 7,
+      "text": "전기포트 이렇게 쓰면 손해예요",
+      "score": 70
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 전기포트 하얀 가루 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1997,
+    "has_photo": false
+  }
+}
