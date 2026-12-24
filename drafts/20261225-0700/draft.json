@@ -2,7 +2,7 @@
   "id": "20261225-0700",
   "created_at": "2026-12-24T21:02:22.445507+09:00",
   "publish_at": "2026-12-25T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "list",
   "issue": "로봇청소기 아닌 정수기 말고 — 겨울 세탁기 관리법",
@@ -106,5 +106,9 @@
   "message": {
     "message_id": 1982,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18094390880284832",
+  "permalink": "https://www.instagram.com/reel/DhWOuamB-Mx/",
+  "published_at": "2026-12-25T07:03:18.877797+09:00",
+  "story_id": "17923229994558058"
 }
