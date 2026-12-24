@@ -1,0 +1,110 @@
+{
+  "id": "20261225-0700",
+  "created_at": "2026-12-24T21:02:22.445507+09:00",
+  "publish_at": "2026-12-25T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "로봇청소기 아닌 정수기 말고 — 겨울 세탁기 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "연말 대청소와 겨울철 찬 수돗물로 세탁기 통 곰팡이와 세제 찌꺼기가 쌓이기 쉬운 때라 통세척과 고무패킹 관리 요령을 골랐어요",
+  "title": [
+    "냄새 싹 잡는",
+    "세탁기 관리법 7"
+  ],
+  "highlight": "냄새 싹",
+  "subtitle": "빨래했는데 쿰쿰한 냄새 나셨죠?",
+  "scene": "A bright Korean home kitchen-laundry corner with a white front-loading washing machine with its door slightly open beside a light wood countertop, small cotton towels and a plain white plastic basket, warm morning sunlight through a window, simple clean empty countertop in the lower third",
+  "cover_image_prompt": "The white front-loading washing machine with door open in bright morning sunlight, a folded white towel and a small basket on the wooden countertop beside it, warm cozy mood, empty counter space in the lower third, no text, no people",
+  "tips": [
+    {
+      "title": "문은 열어 두기",
+      "lines": [
+        "빨래 후 문과 세제통을 열어 두세요",
+        "습기가 빠져 곰팡이가 덜 생겨요"
+      ],
+      "note": "",
+      "image_prompt": "Hand pulling the washing machine door fully open, dry white towel hanging nearby"
+    },
+    {
+      "title": "고무패킹 닦기",
+      "lines": [
+        "마른 행주로 패킹 안쪽을 한 바퀴 닦아요",
+        "고인 물기가 없어 냄새가 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "Hand wiping the rubber gasket inside the washer door with a dry white cloth"
+    },
+    {
+      "title": "세제통 빼서 씻기",
+      "lines": [
+        "한 달에 한 번 세제통을 빼 씻어요",
+        "굳은 세제가 빠져 세탁이 깔끔해요"
+      ],
+      "note": "세제통 빼기 전 전원 코드를 뽑으세요",
+      "image_prompt": "Detergent drawer taken out and placed on the countertop with a soft toothbrush beside it"
+    },
+    {
+      "title": "세제는 적당량",
+      "lines": [
+        "정량 표시선까지만 넣어 주세요",
+        "남는 세제가 없어 찌꺼기가 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "Hand holding a plastic measuring cap of liquid detergent next to the washer"
+    },
+    {
+      "title": "통세척 코스",
+      "lines": [
+        "한 달에 한 번 통세척 코스를 돌려요",
+        "통 안쪽 때가 불어 깨끗해져요"
+      ],
+      "note": "전용 세제 설명서를 꼭 따르세요",
+      "image_prompt": "Hand pressing the tub clean course button on the washing machine, empty drum visible"
+    },
+    {
+      "title": "배수필터 비우기",
+      "lines": [
+        "두 달에 한 번 배수필터를 열어 비워요",
+        "머리카락 때문에 생기는 막힘을 막아요"
+      ],
+      "note": "물이 나오니 작은 대야를 받치세요",
+      "image_prompt": "Small basin on the floor beneath the washer's lower filter cover, hand holding a cloth"
+    },
+    {
+      "title": "빨래 가득 채우지 않기",
+      "lines": [
+        "통의 70% 정도만 채워 돌려요",
+        "세제가 잘 헹궈져 냄새가 덜 남아요",
+        "미지근한 물 코스도 같이 써 보세요"
+      ],
+      "note": "",
+      "image_prompt": "Laundry basket with a modest amount of folded clothes next to the open washer drum"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "락스와 식초를 같이 쓰지 마세요",
+      "유해 가스가 생겨 위험해요",
+      "젖은 빨래를 통에 오래 두지 마세요"
+    ],
+    "image_prompt": "Plastic bottles of cleaner and a damp pile of towels on the countertop near the washer, no labels or text"
+  },
+  "save_line": "저장해두고 대청소할 때 꺼내보세요",
+  "caption": "세탁기 관리법, 냄새 나고서야 찾아봤어요 😅\n문 열어 두기, 패킹 닦기, 세제통 씻기\n배수필터와 통세척 코스까지 정리했어요.\n겨울엔 빨래가 마르기 더뎌 습기가 더 차요.\n저장해두고 연말 대청소할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분 집 세탁기는 몇 년 됐어요?",
+  "hook": "세탁기 냄새, 아직도 참아요?",
+  "hashtags": [
+    "#세탁기관리법",
+    "#세탁기청소",
+    "#살림꿀팁",
+    "#가전꿀팁",
+    "#연말대청소"
+  ],
+  "photo_query": "washing machine laundry",
+  "image_note": "9장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 1982,
+    "has_photo": false
+  }
+}
