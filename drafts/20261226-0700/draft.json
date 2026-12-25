@@ -1,0 +1,105 @@
+{
+  "id": "20261226-0700",
+  "created_at": "2026-12-25T21:02:21.446642+09:00",
+  "publish_at": "2026-12-26T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "전기장판 안전하게 쓰는 법",
+  "kind": "가전 꿀팁",
+  "angle": "한겨울 크리스마스 한파에 전기장판을 매일 켜는 시기라, 접어 보관하거나 겹쳐 쓰는 습관 같은 놓치기 쉬운 안전 요령을 짚었어요.",
+  "title": [
+    "전기료 아끼고 안전한",
+    "전기장판 사용법 7"
+  ],
+  "highlight": "전기장판",
+  "subtitle": "켜 놓고 그냥 주무시고 계시죠?",
+  "scene": "A bright Korean home kitchen with a light wood countertop by a window with warm morning winter sunlight, a neatly folded gray electric heating blanket with its temperature controller placed on the counter next to a ceramic mug and a small wooden tray, clean simple countertop, no people, no text",
+  "cover_image_prompt": "A neatly folded gray electric heating blanket with a controller on the sunlit wooden kitchen countertop beside a ceramic mug, warm morning light from the window, empty lower third of the counter, no people, no text",
+  "tips": [
+    {
+      "title": "미리 예열하기",
+      "lines": [
+        "잠들기 30분 전에 켜 두세요",
+        "이불이 따뜻해 밤새 켜둘 필요 없어요"
+      ],
+      "note": "",
+      "image_prompt": "A hand turning the dial on the electric blanket controller on the counter, a mug of tea nearby"
+    },
+    {
+      "title": "온도는 낮게",
+      "lines": [
+        "취침 때는 저온 단계로 맞추세요",
+        "땀과 건조함, 전기요금이 줄어요"
+      ],
+      "note": "",
+      "image_prompt": "The controller close-up on the counter with the dial set to a low level, soft sunlight"
+    },
+    {
+      "title": "접지 말고 펴기",
+      "lines": [
+        "사용할 땐 주름 없이 평평하게",
+        "접힌 부분만 과열되는 걸 막아요"
+      ],
+      "note": "접힌 채로 켜지 마세요",
+      "image_prompt": "Hands smoothing out the gray electric blanket flat on the counter, no wrinkles"
+    },
+    {
+      "title": "보관은 말아서",
+      "lines": [
+        "봄엔 접지 말고 둥글게 마세요",
+        "선이 꺾이지 않아 수명이 늘어요"
+      ],
+      "note": "",
+      "image_prompt": "The electric blanket loosely rolled up into a cylinder on the counter with a soft cloth strap"
+    },
+    {
+      "title": "코드 확인하기",
+      "lines": [
+        "켤 때마다 전선·플러그를 보세요",
+        "피복 손상은 빨리 발견할수록 안전해요"
+      ],
+      "note": "손상되면 바로 교체하세요",
+      "image_prompt": "A hand holding the electric blanket plug and cord, inspecting it in sunlight on the counter"
+    },
+    {
+      "title": "세탁은 겉커버만",
+      "lines": [
+        "커버는 분리해 세탁망에 넣으세요",
+        "열선이 상하지 않고 위생도 지켜져요"
+      ],
+      "note": "본체는 물세탁 금지",
+      "image_prompt": "A removable fabric cover of the heating blanket folded beside a mesh laundry bag on the counter"
+    },
+    {
+      "title": "외출 땐 끄기",
+      "lines": [
+        "나가기 전 전원을 끄고 플러그 뽑기",
+        "대기전력과 사고 위험을 함께 줄여요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pulling the plug of the blanket controller out of a power strip on the counter"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "전기장판 위에 전기담요 겹치기",
+      "접어서 쓰거나 무거운 물건 올리기",
+      "이유: 열이 갇혀 과열될 수 있어요"
+    ],
+    "image_prompt": "A folded electric blanket with a heavy cushion and a second blanket piled on top on the kitchen counter, sunlit, no people, no text"
+  },
+  "save_line": "저장해두고 한파 올 때 꺼내보세요",
+  "caption": "전기장판 사용법, 저는 30년째 접어서 보관했어요 😅\n켜는 시기엔 예열, 저온 설정, 평평하게 펴기만 지켜도 훨씬 안전해요.\n보관은 말아서, 세탁은 커버만, 외출 땐 플러그 뽑기!\n저장해두고 한파 올 때 꺼내보시고, 필요한 가족·친구에게 공유해 주세요.\n여러분 집 전기장판은 몇 년 됐어요?",
+  "hook": "전기장판, 이거 모르면 위험",
+  "hashtags": [
+    "#전기장판",
+    "#전기장판사용법",
+    "#겨울살림꿀팁",
+    "#가전꿀팁",
+    "#전기요금절약"
+  ],
+  "photo_query": "electric heating blanket",
+  "image_note": "9장 모두 Cloudflare 무료"
+}
