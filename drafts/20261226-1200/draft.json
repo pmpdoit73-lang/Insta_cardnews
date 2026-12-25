@@ -1,0 +1,125 @@
+{
+  "id": "20261226-1200",
+  "created_at": "2026-12-26T08:04:05.857107+09:00",
+  "publish_at": "2026-12-26T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "도마 냄새 제거 관리법",
+  "kind": "주방 꿀팁",
+  "angle": "연말 홈파티로 고기·생선을 많이 썰고 난 뒤 도마에 냄새가 남는 시기라, 왜 씻어도 냄새가 나는지와 관리 요령을 묶었어요",
+  "title": [
+    "냄새 확 잡는",
+    "도마 관리법 6"
+  ],
+  "highlight": "냄새",
+  "subtitle": "씻어도 냄새나는 도마, 참고 쓰셨죠?",
+  "scene": "A bright Korean home kitchen in winter morning sunlight from a window, light wooden cutting board on a clean white quartz countertop, a small bowl of coarse salt and a dish towel nearby, simple empty counter in the lower third, warm cozy tone",
+  "cover_image_prompt": "A cute 3D animated character version of a wooden cutting board with big expressive eyes, sniffing worried face and tiny arms, standing on a white kitchen counter by a sunny window, realistic warm kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "쓰고 바로 씻기",
+      "lines": [
+        "사용 후 30분 안에 세제로 씻어요",
+        "마르기 전에 씻어야 냄새가 덜 배요"
+      ],
+      "note": "",
+      "image_prompt": "Hands scrubbing the wooden cutting board with a soft sponge under running water at the sink, soap bubbles, no text, no face"
+    },
+    {
+      "title": "소금 레몬 문지르기",
+      "lines": [
+        "굵은소금 1큰술 뿌리고 레몬으로 2분",
+        "칼자국 속 냄새가 한결 빠져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand rubbing a halved lemon over coarse salt scattered on the cutting board, no text, no face"
+    },
+    {
+      "title": "베이킹소다 불리기",
+      "lines": [
+        "소다 2큰술에 물 조금, 10분 둬요",
+        "냄새 밴 자국이 부드럽게 빠져요"
+      ],
+      "note": "나무 도마는 오래 두지 말고 헹구세요",
+      "image_prompt": "A thick baking soda paste spread on the cutting board with a small spoon and bowl beside it, no text, no face"
+    },
+    {
+      "title": "세워서 말리기",
+      "lines": [
+        "씻은 뒤 세워서 2시간 말려요",
+        "바닥 습기가 빠져야 곰팡이가 덜해요"
+      ],
+      "note": "",
+      "image_prompt": "The cutting board standing upright on a drying rack near the sunny window, water drops drying, no text, no face"
+    },
+    {
+      "title": "도마 용도 나누기",
+      "lines": [
+        "생고기용·채소용 2개로 나눠요",
+        "냄새와 세균이 옮는 걸 막아요"
+      ],
+      "note": "",
+      "image_prompt": "Two cutting boards side by side, one with raw sliced vegetables and one empty, on the counter, no text, no face"
+    },
+    {
+      "title": "나무도마 기름칠",
+      "lines": [
+        "마른 도마에 식용유 1작은술 발라요",
+        "갈라짐을 줄여 오래 쓸 수 있어요"
+      ],
+      "note": "기름은 얇게만 바르세요",
+      "image_prompt": "A hand wiping a thin layer of cooking oil onto a dry wooden cutting board with a clean cloth, small oil bottle nearby, no text, no face"
+    }
+  ],
+  "warning": {
+    "title": "도마, 이건 하지 마세요",
+    "lines": [
+      "나무 도마를 물에 오래 담그기",
+      "식기세척기·건조기에 넣기",
+      "락스와 식초를 섞어 쓰기"
+    ],
+    "image_prompt": "A wooden cutting board soaking in a sink full of water next to a dish towel, bottles of cleaner kept apart, no text, no face"
+  },
+  "save_line": "도마 냄새 고민하는 친구한테 보내주세요",
+  "caption": "도마 냄새 제거, 6가지 방법을 이제야 알았어요 😅\n씻어도 냄새나는 건 칼자국 틈에 물기와 음식이 남아서예요.\n쓰고 30분 안에 씻고, 소금 1큰술+레몬 2분 문지르기가 기본이에요.\n베이킹소다 10분, 세워서 2시간 건조도 큰 차이가 나요.\n나무 도마는 식기세척기에 넣지 않는 게 좋아요.\n저장해두고 도마 냄새날 때 꺼내보세요. 도마 냄새로 고민하는 가족·친구에게 보내주세요.\n여러분 집 도마는 몇 개예요?",
+  "hook": "도마는 왜 씻어도 냄새가 나요?",
+  "hashtags": [
+    "#도마관리",
+    "#도마냄새제거",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "cutting board kitchen",
+  "stake": {
+    "title": "냄새, 칼자국 때문이에요",
+    "lines": [
+      "칼자국 틈에 물기와 음식이 끼어요",
+      "그 틈에서 냄새가 계속 올라와요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "도마는 왜 씻어도 냄새가 나요?",
+      "score": 88
+    },
+    {
+      "formula": 10,
+      "text": "도마 냄새 나면 3분이면 끝",
+      "score": 80
+    },
+    {
+      "formula": 2,
+      "text": "도마 뜨거운 물 소독 그만",
+      "score": 72
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 도마 냄새 걱정 끝",
+  "image_note": "8장 모두 사진 준비 실패",
+  "message": {
+    "message_id": 2018,
+    "has_photo": false
+  }
+}
