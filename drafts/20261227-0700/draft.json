@@ -1,0 +1,109 @@
+{
+  "id": "20261227-0700",
+  "created_at": "2026-12-26T21:02:47.514251+09:00",
+  "publish_at": "2026-12-27T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "에어프라이어 남은 음식 데우기",
+  "kind": "가전 꿀팁",
+  "angle": "연말 홈파티 뒤 남은 치킨·피자·빵을 눅눅하지 않게 되살리는 요령이라 지금 딱 필요해요",
+  "title": [
+    "눅눅함 싹 잡는",
+    "에어프라이어 활용법 7"
+  ],
+  "highlight": "눅눅함",
+  "subtitle": "남은 치킨, 전자레인지에 돌리셨죠?",
+  "scene": "A bright Korean home kitchen in morning winter sunlight from a window, a white air fryer on a light wood countertop, a small cutting board and a dish towel nearby, clean empty counter in the lower third, warm cozy mood, no people, no text",
+  "cover_image_prompt": "The white air fryer on the countertop with its basket pulled open, showing crispy golden fried chicken pieces with gentle steam, soft morning sunlight",
+  "tips": [
+    {
+      "title": "남은 치킨 데우기",
+      "lines": [
+        "180도 5분, 뒤집어 2분 더",
+        "튀김옷이 다시 바삭해져요"
+      ],
+      "note": "",
+      "image_prompt": "Basket holding leftover fried chicken pieces laid in a single layer, a hand holding tongs to flip one piece"
+    },
+    {
+      "title": "피자 한 조각씩",
+      "lines": [
+        "180도 3분, 한 조각씩 넣어요",
+        "치즈는 녹고 도우는 바삭해요"
+      ],
+      "note": "종이호일은 바스켓에 닿게 두지 마세요",
+      "image_prompt": "A single slice of pizza with melted cheese placed in the open air fryer basket, a hand placing it"
+    },
+    {
+      "title": "냉동만두 바삭하게",
+      "lines": [
+        "180도 8분, 중간에 뒤집어요",
+        "기름 없이도 겉이 바삭해요"
+      ],
+      "note": "",
+      "image_prompt": "Frozen dumplings spread in the air fryer basket, a hand using tongs to turn them over"
+    },
+    {
+      "title": "딱딱한 빵 살리기",
+      "lines": [
+        "물 한 스푼 뿌려 160도 2분",
+        "속은 촉촉, 겉은 따뜻해져요"
+      ],
+      "note": "물은 바스켓 아래로 흐르지 않게 소량만",
+      "image_prompt": "A hard bread roll on the counter, a hand sprinkling a spoonful of water on it, spoon beside the open basket"
+    },
+    {
+      "title": "삼겹살 기름 빼기",
+      "lines": [
+        "180도 12분, 중간에 뒤집어요",
+        "기름이 빠져 담백해져요"
+      ],
+      "note": "기름이 많이 고이면 중간에 비우세요",
+      "image_prompt": "Pork belly slices in the air fryer basket, sizzling and browned, a hand holding tongs"
+    },
+    {
+      "title": "튀김 다시 바삭",
+      "lines": [
+        "170도에서 4분 데워요",
+        "눅눅한 튀김옷이 되살아나요"
+      ],
+      "note": "",
+      "image_prompt": "Leftover vegetable and shrimp tempura arranged in the open basket, a small plate on the side"
+    },
+    {
+      "title": "군고구마 데우기",
+      "lines": [
+        "160도에서 5분 데워요",
+        "껍질은 쫀득, 속은 따뜻해요"
+      ],
+      "note": "",
+      "image_prompt": "Roasted sweet potatoes cut in halves in the air fryer basket, steam rising, a hand adjusting one"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "젖은 음식을 그대로 넣지 마세요",
+      "물기가 튀고 눅눅해져요",
+      "바스켓을 가득 채우지 마세요"
+    ],
+    "image_prompt": "A wet soggy plate of leftover food, a crowded overfilled air fryer basket and a damp paper towel on the counter, no people"
+  },
+  "save_line": "저장해두고 남은 음식 데울 때 보세요",
+  "caption": "에어프라이어 남은 음식 데우기, 저는 아직도 전자레인지만 돌렸어요 😅\n연말 홈파티 뒤 남은 치킨, 피자, 빵을 바삭하게 살리는 요령을 모았어요.\n치킨은 180도 5분, 피자는 한 조각씩 3분이면 충분해요.\n딱딱한 빵은 물 한 스푼으로 촉촉하게 데울 수 있어요.\n저장해두고 남은 음식 데울 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분은 남은 치킨 어떻게 데우세요?",
+  "hook": "남은 치킨, 아직도 전자레인지?",
+  "hashtags": [
+    "#에어프라이어",
+    "#에어프라이어활용법",
+    "#남은음식데우기",
+    "#주방꿀팁",
+    "#가전꿀팁"
+  ],
+  "photo_query": "air fryer fried chicken",
+  "image_note": "9장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 2035,
+    "has_photo": false
+  }
+}
