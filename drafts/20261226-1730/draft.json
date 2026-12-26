@@ -1,0 +1,135 @@
+{
+  "id": "20261226-1730",
+  "created_at": "2026-12-26T14:02:16.688883+09:00",
+  "publish_at": "2026-12-26T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "냉동실 식재료별 보관기한 총정리",
+  "kind": "주방 꿀팁",
+  "angle": "연말 홈파티와 대청소 뒤 냉동실을 비우고 정리하는 시기라, 얼려 둔 식재료를 언제까지 먹어야 하는지 한눈에 정리했어요.",
+  "top_badge": "냉동실 정리 전 저장!",
+  "title": [
+    "냉동실 깊숙이 잠든",
+    "식재료 보관기한 10"
+  ],
+  "highlight": "보관기한",
+  "basis": "냉동 -18℃ 이하 일반 권장 기준 · 밀봉 소분",
+  "items": [
+    {
+      "name": "소고기",
+      "badge": "6개월",
+      "hint": "덩어리 밀봉",
+      "detail": "덩어리째 랩과 지퍼백으로 이중 밀봉",
+      "emoji": "🥩",
+      "icon_prompt": "a raw beef steak on a small tray"
+    },
+    {
+      "name": "다진 고기",
+      "badge": "3개월",
+      "hint": "얇게 펴서",
+      "detail": "납작하게 펴 얼리면 해동이 빨라요",
+      "emoji": "🍖",
+      "icon_prompt": "a flat packet of ground meat in a freezer bag"
+    },
+    {
+      "name": "닭고기",
+      "badge": "9개월",
+      "hint": "토막 기준",
+      "detail": "토막 내서 한 번 먹을 양씩 소분해요",
+      "emoji": "🍗",
+      "icon_prompt": "raw chicken pieces in a freezer bag"
+    },
+    {
+      "name": "돼지고기",
+      "badge": "6개월",
+      "hint": "덩어리 기준",
+      "detail": "키친타월로 물기 닦고 밀봉해요",
+      "emoji": "🥓",
+      "icon_prompt": "a raw pork loin piece wrapped in plastic"
+    },
+    {
+      "name": "생선",
+      "badge": "3개월",
+      "hint": "손질해서",
+      "detail": "손질 후 물기 닦고 한 토막씩 싸요",
+      "emoji": "🐟",
+      "icon_prompt": "a whole fresh fish fillet wrapped in plastic"
+    },
+    {
+      "name": "새우",
+      "badge": "3개월",
+      "hint": "껍질째 밀봉",
+      "detail": "한 번 해동하면 다시 얼리지 마세요",
+      "emoji": "🦐",
+      "icon_prompt": "a bag of raw shrimp"
+    },
+    {
+      "name": "식빵",
+      "badge": "3개월",
+      "hint": "장씩 소분",
+      "detail": "한 장씩 랩에 싸서 지퍼백에 넣어요",
+      "emoji": "🍞",
+      "icon_prompt": "slices of sandwich bread in a bag"
+    },
+    {
+      "name": "밥",
+      "badge": "1개월",
+      "hint": "갓 지은 밥",
+      "detail": "따뜻할 때 1인분씩 랩에 싸서 얼려요",
+      "emoji": "🍚",
+      "icon_prompt": "a wrapped portion of cooked rice"
+    },
+    {
+      "name": "다진 마늘",
+      "badge": "1개월",
+      "hint": "납작하게",
+      "detail": "얇게 펴 얼린 뒤 필요한 만큼 똑 떼요",
+      "emoji": "🧄",
+      "icon_prompt": "a flat bag of minced garlic"
+    },
+    {
+      "name": "베이컨",
+      "badge": "1개월",
+      "hint": "개봉 후",
+      "detail": "먹을 만큼 나눠 밀봉해 얼려요",
+      "emoji": "🥓",
+      "icon_prompt": "a pack of sliced bacon"
+    }
+  ],
+  "save_tile": [
+    "냉동실 비울 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "얼리기 전 체크",
+    "lines": [
+      "날짜 적어 두기",
+      "한 번 해동하면 끝"
+    ]
+  },
+  "footer_line": "저장해두고 냉동실 정리할 때 꺼내보세요",
+  "footer_highlight": "냉동실 정리",
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "실온에 두고 해동하지 마세요",
+      "해동한 고기 다시 얼리지 마세요",
+      "냉동실 5개월 넘은 건 상태 먼저 보세요"
+    ]
+  },
+  "save_line": "저장해두고 냉동실 정리할 때 보세요",
+  "caption": "냉동실 식재료 보관기한, 저는 몇 달 지난 고기를 그냥 버린 적이 많아요 😅\n\n냉동실에서 언제까지 먹어야 하는지 한 장으로 정리했어요.\n\n소고기: 6개월 · 덩어리째 이중 밀봉해요\n다진 고기: 3개월 · 납작하게 펴서 얼려요\n닭고기: 9개월 · 토막 내서 소분해요\n돼지고기: 6개월 · 물기 닦고 밀봉해요\n생선: 3개월 · 손질 후 한 토막씩 싸요\n새우: 3개월 · 한 번 해동하면 다시 얼리지 않아요\n식빵: 3개월 · 한 장씩 랩에 싸요\n밥: 1개월 · 따뜻할 때 1인분씩 소분해요\n다진 마늘: 1개월 · 얇게 펴서 얼려요\n베이컨: 1개월 · 먹을 만큼 나눠 밀봉해요\n\n냉동 -18℃ 이하, 밀봉해서 소분한 일반 권장 기준이에요. 해동한 고기는 다시 얼리지 마세요.\n\n저장해두고 냉동실 정리할 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n\n여러분 냉동실에서 제일 오래 묵은 식재료는 뭐예요?",
+  "hashtags": [
+    "#냉동보관",
+    "#냉동실정리",
+    "#식재료보관",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 없음",
+  "message": {
+    "message_id": 2022,
+    "has_photo": false
+  }
+}
