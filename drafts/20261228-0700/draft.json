@@ -1,0 +1,118 @@
+{
+  "id": "20261228-0700",
+  "created_at": "2026-12-27T21:05:14.678698+09:00",
+  "publish_at": "2026-12-28T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "건조기 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "겨울엔 빨래를 실내에서 말리기 어려워 건조기 사용이 늘어요. 먼지 필터와 배수 관리만 해도 건조 시간과 전기요금이 줄어드는 시즌이에요.",
+  "title": [
+    "전기요금 확 줄이는",
+    "건조기 관리법 8"
+  ],
+  "highlight": "전기요금",
+  "subtitle": "필터는 가끔만 비우고 계셨죠?",
+  "scene": "A bright Korean home kitchen and laundry corner with a white front-load dryer beside a clean light wood countertop, soft winter morning sunlight through a window, a small wicker basket with folded towels, warm and tidy atmosphere, empty simple countertop in the lower third",
+  "cover_image_prompt": "A white front-load clothes dryer with its door open and warm fluffy towels in a wicker basket in front of it, morning sunlight from the window, clean wooden countertop in the foreground, no text, no faces",
+  "tips": [
+    {
+      "title": "먼지 필터 매번 비우기",
+      "lines": [
+        "건조 끝날 때마다 필터 먼지를 떼어내세요",
+        "먼지가 적어야 바람이 잘 통해요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pulling a gray lint filter full of fluffy lint out of the dryer, lint on the countertop, no face"
+    },
+    {
+      "title": "필터 물세척하기",
+      "lines": [
+        "한 달에 한 번 미지근한 물로 씻어 말려요",
+        "막힌 구멍이 뚫려 건조가 빨라져요"
+      ],
+      "note": "젖은 필터는 완전히 말려 끼우세요",
+      "image_prompt": "A lint filter being rinsed under a running faucet in a bright kitchen sink with a soft brush, no face"
+    },
+    {
+      "title": "빨래 가득 채우지 않기",
+      "lines": [
+        "드럼의 70% 정도만 채워 돌리세요",
+        "공기가 돌아야 골고루 말라요"
+      ],
+      "note": "",
+      "image_prompt": "A dryer drum filled about two thirds with soft towels, door open, hands placing one more towel, no face"
+    },
+    {
+      "title": "탈수 한 번 더 하기",
+      "lines": [
+        "세탁 후 탈수를 한 번 더 돌려 넣으세요",
+        "물기가 줄어 건조 시간이 짧아져요"
+      ],
+      "note": "",
+      "image_prompt": "A pile of damp towels in a laundry basket next to the dryer on the counter, a hand wringing one lightly, no face"
+    },
+    {
+      "title": "마른 수건 함께 넣기",
+      "lines": [
+        "두꺼운 빨래엔 마른 수건 1~2장 넣으세요",
+        "젖은 빨래 습기를 나눠 흡수해요"
+      ],
+      "note": "",
+      "image_prompt": "A hand tucking a dry white towel into a dryer drum with other damp clothes, no face"
+    },
+    {
+      "title": "건조 후 바로 꺼내기",
+      "lines": [
+        "끝나면 10분 안에 빨래를 꺼내 펼쳐요",
+        "주름이 덜 생기고 냄새도 없어요"
+      ],
+      "note": "",
+      "image_prompt": "Warm folded clothes stacked on the countertop beside the open dryer, a hand smoothing a shirt, no face"
+    },
+    {
+      "title": "문 열어 습기 날리기",
+      "lines": [
+        "사용 후 문을 열고 30분 환기해 주세요",
+        "내부 습기가 빠져 곰팡이를 막아요"
+      ],
+      "note": "",
+      "image_prompt": "A dryer with its door wide open and sunlight streaming into the empty drum, clean countertop, no face"
+    },
+    {
+      "title": "배수통 비우기",
+      "lines": [
+        "배수통형이면 매번 물을 비워 주세요",
+        "가득 차면 건조가 멈출 수 있어요"
+      ],
+      "note": "배수통을 뺄 땐 전원을 끄세요",
+      "image_prompt": "A hand carrying a clear water tank out of the dryer to pour it into the sink, no face"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "필터 없이 건조기를 돌리지 마세요",
+      "먼지가 쌓이면 고장과 화재 위험이 있어요",
+      "스프레이·기름 묻은 빨래도 넣지 마세요"
+    ],
+    "image_prompt": "A dryer with its lint filter removed lying on the countertop beside a laundry basket with oily rags and a spray can, no face"
+  },
+  "save_line": "저장해두고 건조기 돌릴 때 꺼내보세요",
+  "caption": "건조기 관리법, 필터는 가끔만 비우면 되는 줄 알았어요 😅\n건조기 먼지 필터는 매번 비우고\n한 달에 한 번 물세척해 주세요.\n빨래는 70%만 채우고 탈수를 한 번 더 하면\n건조 시간이 줄어 전기요금도 아낄 수 있어요.\n저장해두고 건조기 돌릴 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n여러분 집 건조기 필터는 얼마나 자주 비우세요?",
+  "hook": "건조기 필터, 아직도 가끔만?",
+  "hashtags": [
+    "#건조기관리법",
+    "#건조기꿀팁",
+    "#가전꿀팁",
+    "#살림꿀팁",
+    "#전기요금절약"
+  ],
+  "photo_query": "clothes dryer laundry",
+  "image_note": "10장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 2069,
+    "has_photo": false
+  }
+}
