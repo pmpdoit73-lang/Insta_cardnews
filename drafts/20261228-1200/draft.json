@@ -1,0 +1,126 @@
+{
+  "id": "20261228-1200",
+  "created_at": "2026-12-28T08:04:30.528625+09:00",
+  "publish_at": "2026-12-28T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "에어프라이어 바스켓 기름때 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "연말 홈파티로 에어프라이어를 많이 돌린 뒤 바스켓에 끈적하게 굳은 기름때가 안 닦여 고민하는 시기에 맞춘 관리법",
+  "title": [
+    "끈적 기름때 싹 닦는",
+    "에어프라이어 관리법 6"
+  ],
+  "highlight": "기름때",
+  "subtitle": "닦아도 끈적한 바스켓, 내 얘기죠?",
+  "scene": "A bright Korean home kitchen in the morning, a white 5L air fryer sitting on a light wood countertop beside a window with warm sunlight, a small dish rack and a plain towel nearby, clean and simple lower third of the counter",
+  "cover_image_prompt": "A cute 3D animated character version of an air fryer basket with big expressive eyes, a worried face and tiny arms, covered with sticky brown grease spots, sitting beside a white air fryer on a bright Korean kitchen counter, warm morning window light, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "식힌 뒤 바로 닦기",
+      "lines": [
+        "조리 후 5~10분 식혀서 닦아요",
+        "굳기 전 기름이라 훨씬 잘 지워져요"
+      ],
+      "note": "뜨거울 때 찬물은 코팅에 안 좋아요",
+      "image_prompt": "A hand lifting the cooled air fryer basket out of the machine, a soft cloth waiting beside it on the counter"
+    },
+    {
+      "title": "바스켓 10분 불리기",
+      "lines": [
+        "따뜻한 물에 세제 한 방울, 10분",
+        "문지르지 않아도 코팅이 오래가요"
+      ],
+      "note": "",
+      "image_prompt": "The air fryer basket soaking in a sink basin of warm soapy water with a few bubbles, a bottle of dish soap beside it"
+    },
+    {
+      "title": "말랑 스펀지 쓰기",
+      "lines": [
+        "부드러운 스펀지로 결 따라 닦아요",
+        "코팅 긁힘이 줄어 눌어붙음도 덜해요"
+      ],
+      "note": "철수세미는 코팅이 벗겨져요",
+      "image_prompt": "A hand gently wiping the inside of the basket with a soft yellow sponge, sunlight on the counter"
+    },
+    {
+      "title": "베이킹소다 반죽",
+      "lines": [
+        "소다 1큰술+물 반 큰술, 15분 두기",
+        "찌든 기름때가 부드럽게 불어나요"
+      ],
+      "note": "",
+      "image_prompt": "A small bowl of baking soda paste with a spoon, and a basket with a thin layer of paste spread on a greasy spot"
+    },
+    {
+      "title": "천장 열선 닦기",
+      "lines": [
+        "식은 본체 안쪽을 젖은 천으로 닦아요",
+        "튄 기름이 쌓이면 연기와 냄새나요"
+      ],
+      "note": "반드시 플러그를 뽑고 식힌 뒤에요",
+      "image_prompt": "A hand holding a slightly damp cloth wiping the inside top of an open, unplugged air fryer, the power cord resting on the counter"
+    },
+    {
+      "title": "바짝 말려 보관",
+      "lines": [
+        "마른 행주로 닦고 뚜껑 열어 말려요",
+        "물기가 남으면 냄새와 얼룩이 생겨요"
+      ],
+      "note": "",
+      "image_prompt": "A clean dry air fryer basket tilted on a drying rack next to the open air fryer, a folded dry towel on the counter"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "철수세미로 박박 문지르지 마세요",
+      "본체를 통째로 물에 담그지 마세요",
+      "플러그 꽂은 채 안쪽 닦지 마세요"
+    ],
+    "image_prompt": "A steel wool pad, a bucket of water and a plugged-in air fryer cord laid out on the same kitchen counter, no people"
+  },
+  "save_line": "바스켓 기름때에 지친 친구한테 보내주세요",
+  "caption": "에어프라이어 기름때, 물로만 헹구다 끈적해졌어요 😅\n연말에 에어프라이어 많이 돌리셨죠? 바스켓 기름때는 식힌 뒤 5~10분 안에 닦는 게 제일 쉬워요.\n따뜻한 물에 세제 한 방울, 10분 불리기만 해도 달라져요.\n찌든 곳은 베이킹소다 1큰술 반죽으로 15분이면 충분해요.\n천장 열선 쪽도 플러그 뽑고 식힌 뒤 닦아주세요.\n저장해두고 에어프라이어 청소할 때 꺼내보세요. 바스켓 기름때에 지친 가족·친구에게 보내주세요.\n여러분 에어프라이어 바스켓은 얼마나 자주 닦으세요?",
+  "hook": "에어프라이어 기름때는 왜 안 닦여요?",
+  "hashtags": [
+    "#에어프라이어청소",
+    "#에어프라이어관리",
+    "#주방꿀팁",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "air fryer kitchen cleaning",
+  "stake": {
+    "title": "기름때가 굳는 이유",
+    "lines": [
+      "고온에서 기름이 산화돼 끈적하게 굳어요",
+      "식기 전에 닦으면 훨씬 쉽게 지워져요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "에어프라이어 기름때는 왜 안 닦여요?",
+      "score": 90
+    },
+    {
+      "formula": 10,
+      "text": "바스켓 끈적이면 10분이면 끝",
+      "score": 80
+    },
+    {
+      "formula": 2,
+      "text": "철수세미 그만, 소다 1큰술",
+      "score": 75
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "기름때, 이제 이유 아시죠",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 2084,
+    "has_photo": false
+  }
+}
