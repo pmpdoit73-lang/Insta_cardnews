@@ -2,7 +2,7 @@
   "id": "20261227-1200",
   "created_at": "2026-12-27T08:04:19.442560+09:00",
   "publish_at": "2026-12-27T12:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "skill",
   "issue": "겨울 냉장고 전기세 줄이는 관리법",
@@ -122,5 +122,9 @@
   "message": {
     "message_id": 2051,
     "has_photo": false
-  }
+  },
+  "instagram_id": "17899207932438181",
+  "permalink": "https://www.instagram.com/reel/Dhb6qtCNCAw/",
+  "published_at": "2026-12-27T12:03:21.615917+09:00",
+  "story_id": "18136730404771017"
 }
