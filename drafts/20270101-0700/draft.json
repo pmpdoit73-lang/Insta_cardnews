@@ -1,0 +1,109 @@
+{
+  "id": "20270101-0700",
+  "created_at": "2026-12-31T21:02:31.545291+09:00",
+  "publish_at": "2027-01-01T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "레인지후드 관리법",
+  "kind": "주방 꿀팁",
+  "angle": "겨울엔 창문을 닫고 요리해 기름 연기와 냄새가 집에 오래 남는데, 후드 켜는 타이밍과 필터 관리만 바꿔도 달라져서 골랐어요.",
+  "title": [
+    "기름때 확 줄이는",
+    "후드 관리법 7"
+  ],
+  "highlight": "기름때",
+  "subtitle": "요리할 때 후드만 켜고 끝내셨죠?",
+  "scene": "Bright Korean home kitchen in winter morning light, a stainless steel range hood above a clean white countertop, soft sunlight from a side window, simple uncluttered lower third of the counter, warm tones, no people, no text",
+  "cover_image_prompt": "Bright Korean home kitchen, a stainless steel range hood above a gas stove with a small pot simmering, soft morning sunlight from the window, clean white countertop in the foreground, no text, no faces",
+  "tips": [
+    {
+      "title": "요리 전 후드 켜기",
+      "lines": [
+        "요리 시작 때 후드를 켜세요",
+        "연기가 퍼지기 전에 빨아들여요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pressing the power button on the range hood, pot on the stove below, no face"
+    },
+    {
+      "title": "요리 후 5분 더",
+      "lines": [
+        "요리 끝나고 5분 더 켜두세요",
+        "남은 냄새와 습기가 빠져요"
+      ],
+      "note": "",
+      "image_prompt": "Finished stir-fry pan on the stove with light steam rising, range hood running above, no people"
+    },
+    {
+      "title": "창문 살짝 열기",
+      "lines": [
+        "창문을 5분 열어 두세요",
+        "공기가 들어와야 흡입이 좋아요"
+      ],
+      "note": "",
+      "image_prompt": "Kitchen window slightly open with sunlight and a curtain moving gently, countertop below, no people"
+    },
+    {
+      "title": "필터 불리기",
+      "lines": [
+        "필터를 뜨거운 물에 10분 불리세요",
+        "기름이 녹아 쉽게 빠져요"
+      ],
+      "note": "분리 전 전원을 꼭 끄세요",
+      "image_prompt": "A metal hood filter soaking in a large basin of hot water in the kitchen sink, steam rising, no people"
+    },
+    {
+      "title": "부드러운 솔 세척",
+      "lines": [
+        "주방세제 풀고 부드러운 솔로 닦아요",
+        "망이 상하지 않고 깨끗해져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand holding a soft brush scrubbing a metal filter with soap foam on the counter, no face"
+    },
+    {
+      "title": "한 달에 한 번",
+      "lines": [
+        "필터는 한 달에 한 번 닦으세요",
+        "기름이 굳기 전에 관리돼요"
+      ],
+      "note": "",
+      "image_prompt": "A filter and a soft brush on a clean dish towel on the counter, a small wall calendar blurred in the background without any text"
+    },
+    {
+      "title": "겉면 닦기",
+      "lines": [
+        "겉면은 따뜻한 물수건으로 닦으세요",
+        "굳기 전 기름은 쉽게 닦여요"
+      ],
+      "note": "닦기 전 전원을 끄세요",
+      "image_prompt": "A hand wiping the stainless steel hood surface with a damp cloth, no face"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "전원 켠 채 필터 빼지 마세요",
+      "세제를 섞어 쓰지 마세요",
+      "철수세미로 문지르지 마세요"
+    ],
+    "image_prompt": "Steel wool pad, two different cleaning bottles, and a hood filter placed on the countertop, no text, no people"
+  },
+  "save_line": "저장해두고 후드 청소할 때 꺼내보세요",
+  "caption": "레인지후드 청소법, 필터를 한 번도 안 빼본 적이 있어요 😅\n요리 전에 후드부터 켜기\n요리 끝나고 5분 더 돌리기\n필터는 뜨거운 물에 10분 불리기\n한 달에 한 번 닦으면 기름때가 덜 쌓여요\n저장해두고 후드 청소할 때 꺼내보시고, 필요한 가족·친구에게 공유해 주세요.\n여러분 집 후드 필터는 언제 마지막으로 닦으셨어요?",
+  "hook": "후드 청소, 아직도 안 하세요?",
+  "hashtags": [
+    "#레인지후드",
+    "#후드청소",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#기름때제거"
+  ],
+  "photo_query": "kitchen range hood",
+  "image_note": "9장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 2118,
+    "has_photo": false
+  }
+}
