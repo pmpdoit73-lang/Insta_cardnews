@@ -1,0 +1,126 @@
+{
+  "id": "20270101-1200",
+  "created_at": "2027-01-01T08:04:19.776349+09:00",
+  "publish_at": "2027-01-01T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "냉장고 냄새 제거 관리법",
+  "kind": "가전 꿀팁",
+  "angle": "연말연시 음식으로 냉장고가 꽉 찬 지금, 청소해도 냄새가 남는 이유와 해결 요령을 묶었어요. 최근 기사에 나온 냉장고 속 휴지 팁에서도 힌트를 얻었어요.",
+  "title": [
+    "냄새 싹 잡는",
+    "냉장고 관리법 6"
+  ],
+  "highlight": "냄새 싹",
+  "subtitle": "청소했는데 또 냄새나셨죠?",
+  "scene": "A bright Korean home kitchen in the morning, a stainless steel refrigerator with its door slightly open beside a light wood countertop, warm sunlight from the window on the left, a small plant and a white dish towel as props, clean simple counter in the bottom third",
+  "cover_image_prompt": "A cute 3D animated character version of a refrigerator with big expressive eyes, a worried face and tiny arms, holding its nose, door slightly open, realistic warm Korean kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "상한 음식부터 비우기",
+      "lines": [
+        "일주일에 한 번 상한 음식을 꺼내요",
+        "냄새는 대부분 남은 음식에서 나요"
+      ],
+      "note": "",
+      "image_prompt": "A hand taking a small old food container out of the open refrigerator, other shelves neatly arranged, same kitchen and sunlight"
+    },
+    {
+      "title": "선반 분리 세척",
+      "lines": [
+        "선반은 빼서 미지근한 물에 씻어요",
+        "세제 한 방울이면 끈적임이 빠져요"
+      ],
+      "note": "유리 선반은 뜨거운 물 금지",
+      "image_prompt": "Removed refrigerator shelves in the sink being rinsed by hands with a little foam, same kitchen and sunlight"
+    },
+    {
+      "title": "베이킹소다 물 닦기",
+      "lines": [
+        "물 1컵에 베이킹소다 1큰술 풀어요",
+        "행주로 닦으면 냄새가 덜 남아요"
+      ],
+      "note": "식초와 섞지 말고 따로 쓰세요",
+      "image_prompt": "A glass measuring cup with water and a spoon of baking soda, a damp cloth beside it on the counter"
+    },
+    {
+      "title": "고무패킹 틈 닦기",
+      "lines": [
+        "면봉에 물 묻혀 문 패킹 틈을 닦아요",
+        "곰팡이와 냄새가 숨는 자리예요"
+      ],
+      "note": "닦은 뒤 마른 행주로 물기 제거",
+      "image_prompt": "A hand with a cotton swab cleaning the rubber door gasket of the open refrigerator, close-up"
+    },
+    {
+      "title": "커피찌꺼기 넣기",
+      "lines": [
+        "완전히 말린 찌꺼기 2큰술을 종이컵에",
+        "냉장고 안 냄새를 흡수해 줘요"
+      ],
+      "note": "덜 마르면 곰팡이가 생겨요",
+      "image_prompt": "A small paper cup of dried coffee grounds placed on a refrigerator shelf, same kitchen and sunlight"
+    },
+    {
+      "title": "70%만 채우기",
+      "lines": [
+        "칸마다 70% 정도만 채워 두세요",
+        "찬 공기가 돌아야 냄새도 덜 배요"
+      ],
+      "note": "",
+      "image_prompt": "An open refrigerator with shelves only partly filled with neatly arranged containers and vegetables, space between items"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "락스와 식초를 섞어 닦지 마세요",
+      "유독가스가 나와 위험해요",
+      "뜨거운 음식은 식혀서 넣으세요"
+    ],
+    "image_prompt": "On the same kitchen counter, a bottle of bleach and a bottle of vinegar placed apart with a steaming pot of food beside the refrigerator"
+  },
+  "save_line": "냉장고 냄새로 고민하는 친구한테 보내주세요",
+  "caption": "냉장고 냄새 제거, 청소해도 왜 또 날까요 😅\n냉장고 냄새 잡는 관리법 6가지를 모았어요.\n상한 음식 비우기, 선반 세척, 베이킹소다 1큰술 닦기가 기본이에요.\n패킹 틈 닦기, 말린 커피찌꺼기 2큰술, 70%만 채우기도 도움 돼요.\n저장해두고 냉장고 청소할 때 꺼내보세요.\n냉장고 냄새로 고민하는 가족·친구에게 보내주세요.\n여러분 집 냉장고는 어떤 냄새가 제일 나요?",
+  "hook": "냉장고 청소해도 왜 냄새 나요?",
+  "hashtags": [
+    "#냉장고냄새제거",
+    "#냉장고청소",
+    "#주방꿀팁",
+    "#살림꿀팁",
+    "#가전꿀팁"
+  ],
+  "photo_query": "refrigerator kitchen cleaning",
+  "stake": {
+    "title": "청소해도 냄새나는 이유",
+    "lines": [
+      "패킹 틈과 선반에 낀 찌꺼기가 원인",
+      "닦지 않으면 냄새가 계속 배요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "냉장고 청소해도 왜 냄새 나요?",
+      "score": 90
+    },
+    {
+      "formula": 10,
+      "text": "냉장고 냄새나면 10분이면 끝",
+      "score": 78
+    },
+    {
+      "formula": 2,
+      "text": "냉장고 냄새, 방향제 그만!",
+      "score": 72
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 냉장고 냄새 끝",
+  "image_note": "8장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 2135,
+    "has_photo": false
+  }
+}
