@@ -1,0 +1,121 @@
+{
+  "id": "20270102-1200",
+  "created_at": "2027-01-02T08:04:59.042607+09:00",
+  "publish_at": "2027-01-02T12:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "skill",
+  "issue": "두루마리 휴지 냉장고 활용법",
+  "kind": "주방 꿀팁",
+  "angle": "겨울철 냉장고 습기와 냄새, 채소 물러짐이 잦은 때에 휴지 한 롤로 해결하는 요령",
+  "title": [
+    "냉장고 습기 잡는",
+    "휴지 활용법 6"
+  ],
+  "highlight": "습기",
+  "subtitle": "채소 칸이 자꾸 물러지셨죠?",
+  "scene": "A bright Korean home kitchen in the morning, a white refrigerator with its door open beside a light wood countertop, a roll of plain white toilet paper nearby, soft winter sunlight from the window, simple clean counter in the lower third",
+  "cover_image_prompt": "A cute 3D animated character version of a toilet paper roll with big expressive eyes, worried face and tiny arms, sitting on a refrigerator shelf next to fresh vegetables, realistic warm kitchen lighting, Pixar-like render, close-up, face in the upper middle, bottom 40% plain counter",
+  "tips": [
+    {
+      "title": "채소 칸 바닥에 깔기",
+      "lines": [
+        "휴지 2~3겹을 채소 칸 바닥에 깔아요",
+        "남는 물기를 먹어 채소가 덜 물러요"
+      ],
+      "note": "젖으면 바로 새것으로 갈아 주세요",
+      "image_prompt": "Hands laying folded sheets of toilet paper on the bottom of an open refrigerator vegetable drawer with fresh lettuce beside it"
+    },
+    {
+      "title": "쌈채소 감싸 보관",
+      "lines": [
+        "상추는 휴지로 감싸 밀폐용기에 넣어요",
+        "물기를 흡수해 무르는 걸 늦춰요"
+      ],
+      "note": "",
+      "image_prompt": "Hands wrapping green lettuce leaves in toilet paper and placing them into a clear airtight container on the counter"
+    },
+    {
+      "title": "버섯 습기 막기",
+      "lines": [
+        "버섯은 휴지를 덮어 용기에 담아요",
+        "물기가 고이지 않아 눅눅함이 줄어요"
+      ],
+      "note": "씻지 말고 그대로 보관하세요",
+      "image_prompt": "A container of mushrooms covered with a sheet of toilet paper on the counter, hand placing the lid"
+    },
+    {
+      "title": "파 손질해 보관",
+      "lines": [
+        "썬 대파는 휴지를 깐 용기에 담아요",
+        "물기가 빠져 무르지 않고 오래가요"
+      ],
+      "note": "",
+      "image_prompt": "Hand placing chopped green onions onto toilet paper lined in a food container on the counter"
+    },
+    {
+      "title": "냉장고 선반 닦기",
+      "lines": [
+        "마른 휴지로 선반 물기를 먼저 닦아요",
+        "남은 물기가 없어 곰팡이가 덜 생겨요"
+      ],
+      "note": "전원 플러그는 건드리지 마세요",
+      "image_prompt": "Hand wiping an empty refrigerator glass shelf with a sheet of toilet paper, vegetables set aside on the counter"
+    },
+    {
+      "title": "교체는 주 1회",
+      "lines": [
+        "깔아 둔 휴지는 일주일에 한 번 바꿔요",
+        "젖은 채 두면 냄새와 곰팡이가 생겨요"
+      ],
+      "note": "",
+      "image_prompt": "Hand replacing a damp used tissue sheet with a fresh dry one in a vegetable drawer, a small trash bin beside the counter"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "젖은 휴지를 그대로 두지 마세요",
+      "곰팡이가 생겨 채소가 더 상해요",
+      "냉각 팬·통풍구는 막지 마세요"
+    ],
+    "image_prompt": "A soaked crumpled tissue left in a refrigerator drawer with limp vegetables, sitting on the same kitchen counter"
+  },
+  "save_line": "채소 자주 버리는 친구한테 보내주세요",
+  "caption": "냉장고 습기 잡는 휴지 활용법, 몰라서 채소 다 버렸어요 😅\n휴지 한 롤로 채소 칸 습기를 줄이는 6가지 요령을 모았어요.\n채소 칸 바닥에 2~3겹, 쌈채소는 감싸서, 주 1회 교체가 핵심이에요.\n젖은 휴지를 그대로 두면 오히려 곰팡이가 생기니 꼭 갈아 주세요.\n저장해두고 장 본 날 꺼내보세요. 채소 자주 버리는 가족·친구에게 보내주세요.\n여러분 냉장고 채소 칸에는 지금 뭐가 들어 있나요?",
+  "hook": "냉장고에 휴지 넣으면 왜 채소가 안 물러요?",
+  "hashtags": [
+    "#냉장고꿀팁",
+    "#채소보관",
+    "#주방꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "refrigerator vegetables tissue",
+  "stake": {
+    "title": "채소가 무르는 이유",
+    "lines": [
+      "채소에서 나온 물기가 바닥에 고여요",
+      "그 물기를 휴지가 빨아들여요"
+    ]
+  },
+  "hook_options": [
+    {
+      "formula": 27,
+      "text": "냉장고에 휴지 넣으면 왜 채소가 안 물러요?",
+      "score": 88
+    },
+    {
+      "formula": 1,
+      "text": "채소 버렸어요, 물기 하나 때문에",
+      "score": 76
+    },
+    {
+      "formula": 2,
+      "text": "채소 칸 그냥 두기 그만, 휴지 2겹",
+      "score": 72
+    }
+  ],
+  "hook_formula": 27,
+  "loop_line": "이제 채소 물러짐 끝, 휴지 2겹",
+  "image_note": "8장 모두 Cloudflare 무료"
+}
