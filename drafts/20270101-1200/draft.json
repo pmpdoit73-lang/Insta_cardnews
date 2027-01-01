@@ -2,7 +2,7 @@
   "id": "20270101-1200",
   "created_at": "2027-01-01T08:04:19.776349+09:00",
   "publish_at": "2027-01-01T12:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "skill",
   "issue": "냉장고 냄새 제거 관리법",
@@ -122,5 +122,9 @@
   "message": {
     "message_id": 2135,
     "has_photo": false
-  }
+  },
+  "instagram_id": "18142549441810516",
+  "permalink": "https://www.instagram.com/reel/DhoyyFISi1t/",
+  "published_at": "2027-01-01T12:04:40.058200+09:00",
+  "story_id": "18069556625550642"
 }
