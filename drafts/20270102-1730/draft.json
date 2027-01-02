@@ -1,0 +1,135 @@
+{
+  "id": "20270102-1730",
+  "created_at": "2027-01-02T14:04:01.415679+09:00",
+  "publish_at": "2027-01-02T17:30:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "info",
+  "issue": "가전별 권장 교체 주기 총정리",
+  "kind": "가전 꿀팁",
+  "angle": "새해 첫 주, 가전 상태를 점검하고 올해 교체·구매 계획을 세우기 좋은 시기",
+  "top_badge": "새해 가전 점검표!",
+  "title": [
+    "언제 바꿔야 할지 헷갈린",
+    "가전 교체 주기 10"
+  ],
+  "highlight": "교체 주기",
+  "basis": "한국소비자원·제조사 안내 평균 사용연수 기준",
+  "items": [
+    {
+      "name": "냉장고",
+      "badge": "약 10년",
+      "hint": "소음·냉기 약해지면",
+      "detail": "10년 넘으면 전기요금 비교해 보세요",
+      "emoji": "🧊",
+      "icon_prompt": "a white refrigerator"
+    },
+    {
+      "name": "김치냉장고",
+      "badge": "약 10년",
+      "hint": "문 패킹 점검",
+      "detail": "패킹이 헐거우면 냉기가 샙니다",
+      "emoji": "🥬",
+      "icon_prompt": "a kimchi refrigerator with lid"
+    },
+    {
+      "name": "세탁기",
+      "badge": "약 10년",
+      "hint": "진동·소음 커지면",
+      "detail": "탈수 때 심하게 떨리면 점검하세요",
+      "emoji": "🧺",
+      "icon_prompt": "a front load washing machine"
+    },
+    {
+      "name": "전자레인지",
+      "badge": "약 8년",
+      "hint": "데워지는 속도 확인",
+      "detail": "오래 걸리면 수명 신호예요",
+      "emoji": "♨️",
+      "icon_prompt": "a microwave oven"
+    },
+    {
+      "name": "전기밥솥",
+      "badge": "약 6년",
+      "hint": "내솥 코팅 벗겨지면",
+      "detail": "코팅이 벗겨지면 내솥부터 교체하세요",
+      "emoji": "🍚",
+      "icon_prompt": "an electric rice cooker"
+    },
+    {
+      "name": "에어프라이어",
+      "badge": "약 5년",
+      "hint": "바스켓 코팅 확인",
+      "detail": "코팅이 벗겨지면 바꾸는 게 좋아요",
+      "emoji": "🍟",
+      "icon_prompt": "an air fryer"
+    },
+    {
+      "name": "식기세척기",
+      "badge": "약 10년",
+      "hint": "세척력·배수 확인",
+      "detail": "물이 고이거나 얼룩이 남으면 점검해요",
+      "emoji": "🍽️",
+      "icon_prompt": "a built-in dishwasher"
+    },
+    {
+      "name": "청소기",
+      "badge": "약 7년",
+      "hint": "흡입력 떨어지면",
+      "detail": "필터 청소 후에도 약하면 배터리를 확인해요",
+      "emoji": "🧹",
+      "icon_prompt": "a cordless vacuum cleaner"
+    },
+    {
+      "name": "전기포트",
+      "badge": "약 5년",
+      "hint": "바닥 물때·녹 확인",
+      "detail": "바닥이 변색되면 교체를 고려하세요",
+      "emoji": "🫖",
+      "icon_prompt": "an electric kettle"
+    },
+    {
+      "name": "공기청정기",
+      "badge": "약 8년",
+      "hint": "센서·팬 소음 점검",
+      "detail": "필터 교체해도 냄새가 나면 점검해요",
+      "emoji": "🌬️",
+      "icon_prompt": "a tall air purifier"
+    }
+  ],
+  "save_tile": [
+    "바꿀 때",
+    "꺼내 보는 표"
+  ],
+  "check": {
+    "title": "교체 전 체크",
+    "lines": [
+      "고장·수리비 비교",
+      "에너지등급 확인"
+    ]
+  },
+  "footer_line": "저장해두고 가전 바꿀 때 꺼내보세요",
+  "footer_highlight": "가전 바꿀 때",
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "이상한 냄새·연기 나면 계속 쓰기 ✗",
+      "코드 타는 냄새는 바로 전원 끄기",
+      "전원 켠 채 직접 분해하지 마세요"
+    ]
+  },
+  "save_line": "저장해두고 올해 가전 점검해요",
+  "caption": "가전 교체 주기, 언제가 맞는지 늘 헷갈렸어요 🤔\n\n새해 첫 주에 집 가전 점검하기 좋게 정리했어요.\n가전별 평균 사용연수와 교체 신호를 한눈에 모았어요.\n\n냉장고: 약 10년 · 소음·냉기 약해지면 점검\n김치냉장고: 약 10년 · 문 패킹 점검\n세탁기: 약 10년 · 진동·소음 커지면 점검\n전자레인지: 약 8년 · 데워지는 속도 확인\n전기밥솥: 약 6년 · 내솥 코팅 벗겨지면 교체\n에어프라이어: 약 5년 · 바스켓 코팅 확인\n식기세척기: 약 10년 · 세척력·배수 확인\n청소기: 약 7년 · 흡입력 떨어지면 점검\n전기포트: 약 5년 · 바닥 물때·녹 확인\n공기청정기: 약 8년 · 센서·팬 소음 점검\n\n한국소비자원·제조사 안내 평균 기준이에요. 사용 환경에 따라 다르고, 이상한 냄새나 연기가 나면 바로 전원을 끄세요.\n\n저장해두고 가전 바꿀 때 꺼내보세요, 필요한 가족·친구에게 공유해 주세요.\n\n여러분 집에서 제일 오래 쓴 가전은 뭐예요?",
+  "hashtags": [
+    "#가전교체주기",
+    "#가전꿀팁",
+    "#살림꿀팁",
+    "#주방가전",
+    "#새해가전점검"
+  ],
+  "image_note": "그림 10개 중 제미나이 0개, 이모지 10개, 캐릭터 없음",
+  "message": {
+    "message_id": 2157,
+    "has_photo": false
+  }
+}
