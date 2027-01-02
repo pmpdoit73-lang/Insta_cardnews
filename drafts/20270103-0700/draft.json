@@ -1,0 +1,109 @@
+{
+  "id": "20270103-0700",
+  "created_at": "2027-01-02T21:04:27.779948+09:00",
+  "publish_at": "2027-01-03T07:00:00+09:00",
+  "status": "pending",
+  "handle": "@salim.kkultip",
+  "format": "list",
+  "issue": "김치냉장고 김치 맛 지키는 활용법",
+  "kind": "가전 꿀팁",
+  "angle": "한겨울 김장김치가 한창 익어 가는 1월, 김치냉장고를 제대로 쓰면 신맛을 늦추고 전기 낭비도 줄일 수 있어서",
+  "title": [
+    "김치 맛 오래 지키는",
+    "김치냉장고 꿀팁 7"
+  ],
+  "highlight": "김치 맛",
+  "subtitle": "김장김치 벌써 시어지고 있나요?",
+  "scene": "A bright Korean home kitchen in winter morning sunlight from a side window, a silver stand-type kimchi refrigerator beside a clean light wood countertop, simple white tile wall, a few neat kitchen items, warm cozy mood, empty simple countertop in the lower third",
+  "cover_image_prompt": "The silver kimchi refrigerator with its door slightly open showing neatly stacked kimchi containers, a red-tinted kimchi container on the countertop in front, soft morning sunlight",
+  "tips": [
+    {
+      "title": "통 80%만 채우기",
+      "lines": [
+        "김치통은 80%만 채우세요",
+        "발효 가스가 찰 공간이 생겨요"
+      ],
+      "note": "가득 채우면 국물이 넘칠 수 있어요",
+      "image_prompt": "A kimchi container filled to about four fifths with red kimchi, a hand holding the lid beside it on the countertop"
+    },
+    {
+      "title": "겉잎으로 덮기",
+      "lines": [
+        "김치 위를 겉잎으로 꾹 덮으세요",
+        "공기에 덜 닿아 덜 시어져요"
+      ],
+      "note": "",
+      "image_prompt": "A hand pressing a large cabbage outer leaf over the top of kimchi in a container"
+    },
+    {
+      "title": "작은 통에 덜기",
+      "lines": [
+        "일주일 먹을 양만 작은 통에 덜어요",
+        "큰 통을 자주 안 열어 맛이 유지돼요"
+      ],
+      "note": "",
+      "image_prompt": "A hand using tongs to move kimchi from a large container into a small glass container on the countertop"
+    },
+    {
+      "title": "문 패킹 닦기",
+      "lines": [
+        "미지근한 물 행주로 닦아 주세요",
+        "틈이 없어야 냉기가 새지 않아요"
+      ],
+      "note": "전원 끄고 마른행주로 마무리해요",
+      "image_prompt": "A hand wiping the rubber door gasket of the open kimchi refrigerator with a damp white cloth"
+    },
+    {
+      "title": "벽과 간격 띄우기",
+      "lines": [
+        "벽과 5cm 이상 띄워 두세요",
+        "열이 잘 빠져 전기 낭비가 줄어요"
+      ],
+      "note": "정확한 간격은 설명서를 확인해요",
+      "image_prompt": "A hand holding a small ruler measuring the gap between the back of the kimchi refrigerator and the tile wall"
+    },
+    {
+      "title": "익으면 모드 바꾸기",
+      "lines": [
+        "적당히 익으면 장기저장으로 바꿔요",
+        "신맛이 더 올라오는 걸 늦춰요"
+      ],
+      "note": "모드 이름은 모델마다 달라요",
+      "image_prompt": "A finger touching the control panel buttons on the front of the kimchi refrigerator, without readable text, kimchi container nearby"
+    },
+    {
+      "title": "자주 쓰는 칸 나누기",
+      "lines": [
+        "자주 꺼내는 김치는 윗칸에 두세요",
+        "문 여는 시간이 짧아져 좋아요"
+      ],
+      "note": "",
+      "image_prompt": "Hands placing a small kimchi container on the top shelf inside the open kimchi refrigerator with larger containers below"
+    }
+  ],
+  "warning": {
+    "title": "이건 절대 하지 마세요",
+    "lines": [
+      "뜨거운 음식을 바로 넣지 마세요",
+      "내부 온도가 올라 김치가 상해요",
+      "문을 오래 열어 두는 것도 금물"
+    ],
+    "image_prompt": "A steaming hot pot on the countertop next to the closed kimchi refrigerator, a cooling rack and a kimchi container nearby"
+  },
+  "save_line": "저장해두고 김장김치 꺼낼 때 보세요",
+  "caption": "김치냉장고 김치 맛, 그냥 넣어 두기만 했어요 😅\n김치통은 80%만 채우고 겉잎으로 덮기\n작은 통에 덜어 쓰며 문 여는 횟수 줄이기\n패킹 닦고 벽과 간격 띄우기\n익으면 장기저장 모드로 바꾸기\n저장해두고 김치 꺼낼 때 보세요, 필요한 가족·친구에게 공유해 주세요\n여러분 집 김치냉장고에는 김치가 몇 통 들어 있나요?",
+  "hook": "김치냉장고, 이거 모르면 손해",
+  "hashtags": [
+    "#김치냉장고",
+    "#김치보관법",
+    "#김장김치",
+    "#가전꿀팁",
+    "#살림꿀팁"
+  ],
+  "photo_query": "kimchi refrigerator kitchen",
+  "image_note": "9장 모두 Cloudflare 무료",
+  "message": {
+    "message_id": 2171,
+    "has_photo": false
+  }
+}
