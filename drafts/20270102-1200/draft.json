@@ -2,7 +2,7 @@
   "id": "20270102-1200",
   "created_at": "2027-01-02T08:04:59.042607+09:00",
   "publish_at": "2027-01-02T12:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "handle": "@salim.kkultip",
   "format": "skill",
   "issue": "두루마리 휴지 냉장고 활용법",
@@ -117,5 +117,9 @@
   ],
   "hook_formula": 27,
   "loop_line": "이제 채소 물러짐 끝, 휴지 2겹",
-  "image_note": "8장 모두 Cloudflare 무료"
+  "image_note": "8장 모두 Cloudflare 무료",
+  "instagram_id": "18126900920049154",
+  "permalink": "https://www.instagram.com/reel/DhrXf3cRl3p/",
+  "published_at": "2027-01-02T12:04:01.225780+09:00",
+  "story_id": "18125658968051844"
 }
